@@ -4414,6 +4414,531 @@ const SENTENCES = {
     {s: "He gave his wife a tawdry diamond worth $80,000.", why: "Tawdry means cheap-looking and worthless, so it doesn't suit a fine jewel.", fit: "magnificent"},
     {s: "The leather was old and tawdry, a lovely shade of brown.", why: "Tawdry means cheap and gaudy, not a warm brown colour.", fit: "tawny"}
   ]
+},
+
+"Mellifluous": {
+  gap: [
+    "Her ___ voice could make the terms and conditions sound like a lullaby.",
+    "The magpie's ___ warble drifted in through the window with the smell of toast.",
+    "He reads audiobooks in a ___ Welsh accent that listeners describe as warm honey.",
+    "The crowd loved the commentator's ___ calls, as smooth and sweet on a wicket as on a tea break.",
+    "The flute's ___ solo was spoilt by somebody unwrapping a lolly in row three.",
+    "The station announcer in Kyoto was so ___ that we let two trains go by just to listen."
+  ],
+  right: [
+    "The choir's mellifluous harmonies filled the old stone church.",
+    "She speaks a mellifluous Italian that makes even ordering a coffee sound romantic.",
+    "The late-night DJ's mellifluous tones have sent half the city to sleep."
+  ],
+  wrong: [
+    {s: "The cake was so mellifluous that one slice was enough.", why: "Mellifluous describes sweet, flowing sounds, not sugary food.", fit: "sickly"},
+    {s: "The drill's mellifluous scream went right through my skull.", why: "Mellifluous sounds are sweet and smooth. A drill's scream is the opposite.", fit: "piercing"},
+    {s: "There's a mellifluous smell of jasmine by the back door.", why: "Mellifluous is for the ears, not the nose.", fit: "fragrant"}
+  ]
+},
+
+"Saccharine": {
+  gap: [
+    "The film is so ___ that even the dog gets a wedding.",
+    "The card had a ___ verse about angels and rainbows, and two kittens holding hands.",
+    "She greeted us with a ___ smile and a \"Hello, my darlings!\" that fooled nobody.",
+    "The airline's ___ ad, all hugs at arrivals and tinkling piano, has been on every break this week.",
+    "The club's ___ tribute video had slow-motion puppies, a choir and a crying mascot.",
+    "Our yoga teacher signs off with ___ messages like \"You are the universe's favourite sunrise\"."
+  ],
+  right: [
+    "The song's saccharine lyrics have made it a favourite at weddings and a punishment everywhere else.",
+    "The ending is a bit saccharine, but I cried anyway.",
+    "He read out a saccharine poem about his ex, and the room went quiet with embarrassment."
+  ],
+  wrong: [
+    {s: "His saccharine comments about my cooking had me in tears, because he called it dog food.", why: "Saccharine means sickly sweet, not cutting.", fit: "sarcastic"},
+    {s: "The documentary is a saccharine look at the war that doesn't spare you a single body.", why: "Saccharine means overly sweet and sentimental. This film is the reverse.", fit: "harrowing"},
+    {s: "It was saccharine of you to drive Mum to the hospital.", why: "Saccharine means fake or sickly sweet, so it's no way to thank someone.", fit: "kind"}
+  ]
+},
+
+"Operatic": {
+  gap: [
+    "He reacted to the parking ticket with ___ despair, sinking to his knees and shaking his fists at the sky.",
+    "The toddler's meltdown was ___, with a swoon, a shriek and a final collapse in aisle seven.",
+    "The defender fell with an ___ scream, rolled four times and then jogged away.",
+    "The chief executive's exit was ___: a slammed door, a flung lanyard and a speech from the fire escape.",
+    "In Naples even an argument over a parking spot is ___, with both men singing to the balconies.",
+    "The family feud took an ___ turn when Aunt Bev threw her wedding ring into the gravy."
+  ],
+  right: [
+    "The villain dies an operatic death that lasts a full eleven minutes.",
+    "Her operatic sighs could be heard from the other end of the house.",
+    "The novel has an operatic plot full of curses, duels and long-lost twins."
+  ],
+  wrong: [
+    {s: "The lift isn't operatic today, so please take the stairs.", why: "Operatic means wildly dramatic, not working.", fit: "operational"},
+    {s: "The mood of the meeting was operatic, just three people nodding over a spreadsheet.", why: "Operatic means grand and over the top. This was anything but.", fit: "subdued"},
+    {s: "Her operatic scar has almost faded since they took out her appendix.", why: "Operatic means extremely dramatic. It has nothing to do with medical operations.", fit: "surgical"}
+  ]
+},
+
+"Gesticulate": {
+  gap: [
+    "Italians ___ so much on the phone that you can follow the whole call from across the street.",
+    "She began to ___ wildly with a loaded fork, and a prawn landed in my lap.",
+    "The coach would ___ from the sideline like a man fighting off bees.",
+    "Newsreaders are trained not to ___, so their hands stay folded on the desk.",
+    "With no French at all, I had to ___ at the chemist until she worked out it was a blister.",
+    "Our lecturer tends to ___ as she talks, and has knocked over three glasses of water this term."
+  ],
+  right: [
+    "He can't tell a story without using both arms to gesticulate.",
+    "Traffic police gesticulate from a little box in the middle of the intersection.",
+    "I saw two drivers leap out and gesticulate at each other over a dented door."
+  ],
+  wrong: [
+    {s: "The seeds will gesticulate in about ten days if you keep them warm.", why: "To gesticulate is to wave your hands as you speak, not to sprout.", fit: "germinate"},
+    {s: "Cows gesticulate their calves for around nine months.", why: "To gesticulate is to make signs with your hands, not to carry a baby.", fit: "carry"},
+    {s: "He sat perfectly still and began to gesticulate with one raised eyebrow.", why: "To gesticulate is to move your hands and arms about, not to hint with your face.", fit: "communicate"}
+  ]
+},
+
+"Effaced": {
+  gap: [
+    "Centuries of wind had ___ the names on the gravestones, and nobody knew who was buried there.",
+    "The new regime ___ every trace of the old king, chiselling his face off the coins.",
+    "The tide had ___ our footprints before we'd even reached the car park.",
+    "One bad final ___ the memory of a season in which they'd won 18 games.",
+    "A takeover meant a new logo, and by Monday the old company's name had been ___ from every door and mug.",
+    "Years of thumbs had ___ the numbers on my grandmother's oven, so we cooked by guesswork."
+  ],
+  right: [
+    "The mural was effaced overnight by a council worker with a tin of grey paint.",
+    "Time has effaced most of the carvings, but you can still make out a lion.",
+    "The old border had been so thoroughly effaced that farmers on both sides had forgotten it."
+  ],
+  wrong: [
+    {s: "She effaced a serious charge of fraud in the High Court.", why: "Effaced means rubbed out, not confronted.", fit: "faced"},
+    {s: "The painting was effaced with great care, and now looks as bright as the day it was made.", why: "Effaced means wiped away. This painting was brought back to life.", fit: "restored"},
+    {s: "The house was effaced by fire, and two people were hurt.", why: "Effaced suggests something slowly rubbed out, not burnt down.", fit: "gutted"}
+  ]
+},
+
+"Gauche": {
+  gap: [
+    "He felt ___ at the embassy dinner, having drunk from the bowl that was meant for washing his fingers.",
+    "Asking how much the ring cost was a bit ___, even by Uncle Terry's standards.",
+    "As a ___ nineteen-year-old, I shook the queen's hand and told her she was shorter than I'd thought.",
+    "It's considered ___ to talk about salaries at work, which suits the people who set them.",
+    "Wearing the rival team's scarf to the awards night was a ___ mistake by the new sponsor.",
+    "In Tokyo I realised, mid-sentence, how ___ it was to blow my nose at the table."
+  ],
+  right: [
+    "He was sweet but gauche, and brought carnations to a man with hay fever.",
+    "Her gauche attempt at small talk began with a question about funerals.",
+    "It seemed gauche to check my phone during the speeches."
+  ],
+  wrong: [
+    {s: "The bandage is made of sterile gauche, and should be changed every day.", why: "Gauche means socially awkward, not a thin fabric.", fit: "gauze"},
+    {s: "I'm rather gauche on planes and grip the armrest from take-off to landing.", why: "Gauche means clumsy in company, not scared.", fit: "nervous"},
+    {s: "It was gauche of the dictator to bomb the hospital.", why: "Gauche is for small social slips. It's shockingly mild for a war crime.", fit: "barbaric"}
+  ]
+},
+
+"Furtive": {
+  gap: [
+    "He took a ___ look over his shoulder and slipped the last Tim Tam into his pocket.",
+    "They exchanged ___ glances across the table, and I knew they'd already told Mum.",
+    "The batter's ___ rub of the ball with sandpaper was caught by three cameras.",
+    "A man in dark glasses made a ___ detour past the minister's car and slid an envelope under the wiper.",
+    "On the night bus I felt a ___ hand inching towards my bag, while its owner pretended to be asleep.",
+    "There's a lot of ___ online shopping in our office, and screens change when the boss walks past."
+  ],
+  right: [
+    "The fox made a furtive dash across the lawn towards the chickens.",
+    "She had a furtive cigarette behind the church hall.",
+    "Their furtive phone calls stopped as soon as I came into the room."
+  ],
+  wrong: [
+    {s: "The soil here is so furtive that you can grow anything.", why: "Furtive means secretive, not good for crops.", fit: "fertile"},
+    {s: "His attempts to start the car were furtive, and in the end we walked.", why: "Furtive means sly and hidden, not without success.", fit: "futile"},
+    {s: "The couple had a furtive kiss on the big screen in front of 50,000 people.", why: "Furtive means hoping not to be seen, and 50,000 people saw this.", fit: "public"}
+  ]
+},
+
+"Colloquialisms": {
+  gap: [
+    "Exchange students learn that ___ like \"no worries\" and \"arvo\" aren't in the textbook.",
+    "The judge asked the witness to avoid ___, after nobody could agree on what \"a few bevvies\" meant.",
+    "My grandfather's ___ are pure 1950s, and everything good is still \"bonzer\".",
+    "Her novel is packed with Kiwi ___, from \"sweet as\" to \"yeah, nah\", and needed a glossary for American readers.",
+    "The style guide bans ___ in formal reports, so \"heaps of complaints\" became \"numerous complaints\".",
+    "Half the coach's half-time talk was ___, and the new French striker hadn't understood a word of it."
+  ],
+  right: [
+    "The translator struggled with colloquialisms such as \"flat out like a lizard drinking\".",
+    "I love the colloquialisms you pick up in country pubs.",
+    "Text messages are full of colloquialisms that you'd never use in a job application."
+  ],
+  wrong: [
+    {s: "The contract is full of colloquialisms such as \"heretofore\" and \"the party of the first part\".", why: "Colloquialisms are everyday, casual expressions. These are the stiffest kind.", fit: "legalisms"},
+    {s: "The professors will meet at two academic colloquialisms this year.", why: "Colloquialisms are informal words, not meetings of experts.", fit: "conferences"},
+    {s: "Chemists use colloquialisms like NaCl for salt.", why: "Colloquialisms are casual, spoken words, not scientific shorthand.", fit: "formulas"}
+  ]
+},
+
+"Discursively": {
+  gap: [
+    "He answered ___, touching on his childhood, the price of fish and, in the end, the actual question.",
+    "She writes ___, so a chapter on tea will wander off to pirates and dentists before it gets back to the pot.",
+    "The senator spoke so ___ that the interpreter gave up somewhere between the dams and his dog.",
+    "Our guide chatted ___ as we walked, and we learnt more about his divorce than the castle.",
+    "Meetings run ___ when Phil's in the chair, drifting from sales to cricket to his knee.",
+    "The old coach talked ___ for an hour, one story leading to another, and never did name the team."
+  ],
+  right: [
+    "The essay moves discursively from wine to war to the author's mother.",
+    "He tends to lecture discursively, which is charming until the week before the exam.",
+    "She told the tale discursively, with long detours through the lives of minor cousins."
+  ],
+  wrong: [
+    {s: "He spoke discursively to the cleaner, as though she were beneath him.", why: "Discursively means in a rambling way, not rudely.", fit: "dismissively"},
+    {s: "The two sides met discursively, so nobody in the press found out.", why: "Discursively means wandering from topic to topic, not without drawing attention.", fit: "discreetly"},
+    {s: "She answered discursively with a single word.", why: "Discursively means at rambling length. One word is the opposite.", fit: "bluntly"}
+  ]
+},
+
+"Farcical": {
+  gap: [
+    "The trial became ___ when the star witness turned out to be a parrot.",
+    "We had four weddings booked into one hall on the same day, and the result was ___.",
+    "The match was ___ by the end, with both goalkeepers sent off and a winger in the wrong shirt.",
+    "It's ___ that I need photo ID to collect the card I need in order to get photo ID.",
+    "Our airport transfer was ___: two drivers, three wrong hotels and a goat in the boot.",
+    "The launch was ___, with the app crashing each time the boss said \"reliable\"."
+  ],
+  right: [
+    "The election descended into a farcical scene as ballot boxes were chased down the river.",
+    "Security was so farcical that a man dressed as a banana got into the palace.",
+    "The play has a farcical second act full of slammed doors and mistaken identities."
+  ],
+  wrong: [
+    {s: "It was farcical that the climbers died so close to the hut.", why: "Farcical means laughably absurd. It's a cruel word for a real loss.", fit: "tragic"},
+    {s: "The car's design is farcical, and it uses half the fuel of anything else on the road.", why: "Farcical means ridiculous, and this design works brilliantly.", fit: "ingenious"},
+    {s: "Her farcical good looks landed her on the cover of three magazines.", why: "Farcical means laughably absurd. It isn't a compliment.", fit: "striking"}
+  ]
+},
+
+"Pellucid": {
+  gap: [
+    "The lagoon was so ___ that we could count the fish from the jetty.",
+    "She explains quantum physics in ___ prose that a twelve-year-old could follow.",
+    "The air was ___ after the rain, and you could see every ridge on the far mountains.",
+    "The judge's ruling was ___, and for once both sides agreed on exactly what it meant.",
+    "Thanks to the coach's ___ instructions, even I knew where to stand.",
+    "Unlike most manuals, this one is ___, and we had the cot built in ten minutes."
+  ],
+  right: [
+    "We drank from a pellucid stream high above the tree line.",
+    "The soprano hit one pellucid high note after another.",
+    "His pellucid translation makes a 2,000-year-old poem feel new."
+  ],
+  wrong: [
+    {s: "The old curtains were so thick and pellucid that the room stayed dark at noon.", why: "Pellucid means clear enough to let the light through. These curtains block it.", fit: "opaque"},
+    {s: "The contract was so pellucid that it took three lawyers to work out what it said.", why: "Pellucid means easy to understand, which is the opposite of this contract.", fit: "murky"},
+    {s: "It was pellucid that he was going to be late again, so we started without him.", why: "Pellucid describes clear water or writing. It isn't used for something you can easily guess.", fit: "obvious"}
+  ]
+},
+
+"Cadence": {
+  gap: [
+    "You could tell from the ___ of her speech, rising at the end of every line, that she came from Cork.",
+    "The rowers fell into an easy ___, and the boat began to glide.",
+    "The preacher's ___ carried the crowd along, each phrase building on the last like waves.",
+    "He reads his poems with a slow, rocking ___ that suits the sea stories.",
+    "I can't follow the words when my neighbours argue, but I know the ___ by heart: low, low, loud, door.",
+    "The office has its own ___, a tap of keys, a sigh, a kettle, and I missed it when I worked from home."
+  ],
+  right: [
+    "The train's steady cadence put the whole carriage to sleep.",
+    "Her prose has a cadence that begs to be read aloud.",
+    "Soldiers sang to keep the cadence of the march."
+  ],
+  wrong: [
+    {s: "He finished the speech in a lower cadence, almost a whisper, but no slower.", why: "Cadence is rhythm and flow. How loud or quiet a voice is needs another word.", fit: "volume"},
+    {s: "Each group of medical students was given a cadence to dissect.", why: "A cadence is a rhythm, not a dead body.", fit: "cadaver"},
+    {s: "The cadence of the soup was perfect, not too thick and not too runny.", why: "Cadence is the rhythm of sound or movement, not how thick something is.", fit: "consistency"}
+  ]
+},
+
+"Lachrymose": {
+  gap: [
+    "Two glasses of sherry make Aunt Pam ___, and she'll weep over photos of dogs she's never met.",
+    "He gave a ___ farewell speech, stopping every few words to blow his nose.",
+    "The ballad is so ___ that the jukebox should come with a box of tissues.",
+    "The retiring champion was ___ at the press conference, dabbing her eyes with the towel.",
+    "Airport arrivals halls are ___ places, all sobbing grandmothers and damp cardboard signs.",
+    "The jury wasn't moved by the defendant's ___ testimony, since the tears seemed to arrive on cue."
+  ],
+  right: [
+    "The last chapter is a lachrymose goodbye between mother and daughter.",
+    "He becomes lachrymose whenever the national anthem is played.",
+    "My sister sent a lachrymose voicemail after the break-up, mostly sniffing."
+  ],
+  wrong: [
+    {s: "She's been lachrymose since the operation and sleeps 16 hours a day.", why: "Lachrymose means tearful, not short of energy.", fit: "lethargic"},
+    {s: "I can't have the milkshake, because I'm lachrymose intolerant.", why: "Lachrymose means weepy. It has nothing to do with milk.", fit: "lactose"},
+    {s: "The comedian was so lachrymose that the audience couldn't stop laughing.", why: "Lachrymose means tearful and mournful, not very funny.", fit: "hilarious"}
+  ]
+},
+
+"Stentorian": {
+  gap: [
+    "The sergeant's ___ bark carried across the parade ground and woke a baby two streets away.",
+    "\"Who ate my sandwich?\" came a ___ bellow from the office kitchen.",
+    "The town crier's ___ voice needs no microphone, and neither does his wife's.",
+    "From the back of the grandstand a ___ fan told the referee exactly where to get his eyes tested.",
+    "Our guide had a ___ voice and could round up forty tourists from the far side of the Colosseum.",
+    "The Speaker's ___ \"Order!\" silenced the whole chamber."
+  ],
+  right: [
+    "He was a small man with a surprisingly stentorian voice.",
+    "The auctioneer's stentorian tones rang out over the cattle yards.",
+    "Dad's stentorian singing in the shower is how we all wake up."
+  ],
+  wrong: [
+    {s: "He whispered a stentorian goodnight and tiptoed out.", why: "Stentorian means loud and booming, so it can't go with a whisper.", fit: "hushed"},
+    {s: "The stentorian staircase leads up to a marble hall.", why: "Stentorian describes a powerful voice, not an impressive building.", fit: "imposing"},
+    {s: "She has a stentorian grip and nearly broke my hand.", why: "Stentorian is about the strength of a voice, not a hand.", fit: "crushing"}
+  ]
+},
+
+"Efface": {
+  gap: [
+    "The regime tried to ___ every record of the massacre, but one photograph survived.",
+    "Nothing could ___ the memory of that last-minute goal.",
+    "It takes the sea about an hour to ___ a whole day's sandcastles.",
+    "At parties he tends to ___ himself, standing behind the tallest pot plant.",
+    "She asked the tattooist to ___ her ex's name, or at least turn it into a dolphin.",
+    "A good assistant learns to ___ herself in meetings, so that the minister gets all the credit."
+  ],
+  right: [
+    "Vandals tried to efface the plaque with a hammer.",
+    "Time will efface most of these carvings unless they're moved indoors.",
+    "He did his best to efface himself during the family argument and studied the wallpaper."
+  ],
+  wrong: [
+    {s: "Turn around and efface me when I'm speaking to you.", why: "To efface is to rub out or make unnoticeable, not to look towards someone.", fit: "face"},
+    {s: "The new owners plan to efface the building with sandstone to make it look grander.", why: "To efface is to wipe something away, not to add a covering.", fit: "clad"},
+    {s: "She likes to efface her talents, telling everyone she meets about her medals.", why: "To efface is to make less noticeable. She's doing the opposite.", fit: "advertise"}
+  ]
+},
+
+"Pulchritude": {
+  gap: [
+    "The judges said the contest was about talent, not ___, but the swimsuit round suggested otherwise.",
+    "He spent so long admiring his own ___ in the shop window that he missed his bus.",
+    "The poet wrote 40 sonnets to her ___, praising her eyes, her neck and, oddly, her elbows.",
+    "The model joked that her ___ was mostly good lighting and a very patient make-up artist.",
+    "The captain's ___ has sold more underwear than his goals have sold shirts.",
+    "Tourists gathered on the beach to admire the ___ of the lifeguards."
+  ],
+  right: [
+    "Hollywood has always valued pulchritude over acting ability.",
+    "For a word that means beauty, pulchritude is surprisingly ugly.",
+    "The magazine's editor denied that it only cared about pulchritude."
+  ],
+  wrong: [
+    {s: "The swamp was known for its pulchritude, and we held our noses as we drove past.", why: "Pulchritude means beauty, not a bad smell.", fit: "stench"},
+    {s: "We admired the pulchritude of her argument, which had no weak points.", why: "Pulchritude is physical beauty. It isn't used for ideas.", fit: "elegance"},
+    {s: "He showed great pulchritude in facing down the gunman.", why: "Pulchritude is good looks, not bravery.", fit: "courage"}
+  ]
+},
+
+"Apotheosis": {
+  gap: [
+    "Winning gold in front of her home crowd was the ___ of her career, and she retired the next morning.",
+    "The nine-layer, flaming, singing cake was the ___ of my mother's baking.",
+    "Many critics see the Sydney Opera House as the ___ of modern design.",
+    "After his death the singer's ___ was complete, with shrines, candles and people praying to his jacket.",
+    "A private train carriage with its own bath is the ___ of luxury travel.",
+    "The new headquarters, with its slides and nap pods, is the ___ of start-up silliness."
+  ],
+  right: [
+    "In the ceiling painting, the emperor's apotheosis shows him being carried up to join the gods.",
+    "For many fans, the 1977 album is the apotheosis of disco.",
+    "Her appointment to the High Court was the apotheosis of 40 years of hard work."
+  ],
+  wrong: [
+    {s: "Losing his job, his house and his dog in a week was the apotheosis of his life.", why: "An apotheosis is the highest point, not the lowest.", fit: "nadir"},
+    {s: "Her apotheosis was that the fish were dying of cold, so she tested the water for a month.", why: "An apotheosis is a glorious peak, not an unproven idea.", fit: "hypothesis"},
+    {s: "Put an apotheosis before the \"s\" in \"dog's\".", why: "An apotheosis is the height of something, not a punctuation mark.", fit: "apostrophe"}
+  ]
+},
+
+"Espoused": {
+  gap: [
+    "He ___ the simple life in his books, which he wrote on a yacht.",
+    "The party had long ___ free trade, so the new tariffs came as a shock.",
+    "Most of the ideas she ___ at uni she'd dropped by the time she had a mortgage.",
+    "The coach ___ an attacking style, and his teams either won 5-4 or lost 5-4.",
+    "The guru ___ a diet of raw onions and moonlight, and we left the retreat a day early.",
+    "The company's ___ values are on the wall in the foyer, and nowhere else."
+  ],
+  right: [
+    "Gandhi espoused non-violence and inspired movements around the world.",
+    "The theory was first espoused by a Scottish doctor in the 1820s.",
+    "She espoused the cause of prison reform long before it was popular."
+  ],
+  wrong: [
+    {s: "The plan espoused him to a lot of risk, and he lost his savings.", why: "Espoused means supported or adopted a cause, not left open to harm.", fit: "exposed"},
+    {s: "He espoused his shock by dropping the tray.", why: "You espouse a belief or cause, not an emotion.", fit: "expressed"},
+    {s: "The minister espoused the policy and voted against it every time.", why: "Espoused means publicly supported, and these votes say the opposite.", fit: "rejected"}
+  ]
+},
+
+"Pantomime": {
+  gap: [
+    "The safety inspection was a ___: he tapped one pipe, nodded gravely and signed the form.",
+    "Our share house goes through the same ___ every week, where everybody pretends not to have seen the full bin.",
+    "The company's \"consultation\" was a ___, since the redundancy letters had already been printed.",
+    "The striker's ___ of agony ended the second the free kick was given.",
+    "Bargaining at the market is a ___ in which both sides pretend to be insulted and then have tea.",
+    "The leaders' handshake was pure ___ for the cameras, and they left by separate doors."
+  ],
+  right: [
+    "He went through a pantomime of searching his pockets when the bill arrived.",
+    "The apology was a pantomime, complete with a borrowed hanky.",
+    "The whole debate was a pantomime, and the vote had been decided in advance."
+  ],
+  wrong: [
+    {s: "We were touched by the pantomime of his tears, which were deep and real.", why: "Pantomime means an exaggerated show with nothing behind it. His feelings were real.", fit: "sincerity"},
+    {s: "The tower gives a pantomime of the whole city.", why: "A pantomime is an empty, showy performance, not a wide view.", fit: "panorama"},
+    {s: "Doctors say the virus could become a pantomime within months.", why: "A pantomime is a showy act, not a disease that spreads around the world.", fit: "pandemic"}
+  ]
+},
+
+"Decouple": {
+  gap: [
+    "The government wants to ___ economic growth from carbon emissions, so that one can rise while the other falls.",
+    "It took me years to ___ my sense of worth from my job title.",
+    "Railway staff had to ___ the last two carriages before the train could get up the hill.",
+    "The league plans to ___ the women's season from the men's so that the finals don't clash.",
+    "Some restaurants want to ___ wages from tips by raising prices and banning gratuities.",
+    "After the divorce they had to ___ two bank accounts, three phone plans and one very loyal dog."
+  ],
+  right: [
+    "Engineers chose to decouple the billing software from the website so that one could crash without the other.",
+    "Europe is trying to decouple its economy from cheap imported gas.",
+    "It's hard to decouple the artist from the art."
+  ],
+  wrong: [
+    {s: "Decouple the recipe if you're feeding eight instead of four.", why: "To decouple is to separate, not to make twice as much.", fit: "double"},
+    {s: "The police managed to decouple the secret message in an hour.", why: "To decouple is to break a link between two things, not to work out a code.", fit: "decipher"},
+    {s: "The two firms will decouple in May to form a single company.", why: "To decouple is to split apart, and these firms are joining.", fit: "merge"}
+  ]
+},
+
+"Bifurcate": {
+  gap: [
+    "Just past the old mill the track will ___, and you want the left-hand branch.",
+    "Rivers often ___ around an island and join up again further down.",
+    "The lungs' airways ___ again and again, until the smallest tubes are thinner than a hair.",
+    "Analysts expect the phone market to ___ into cheap models and luxury ones, with nothing in between.",
+    "The story starts to ___ in chapter six, following one twin to Paris and the other to prison.",
+    "The league may ___ after Christmas, with the top eight playing for the title and the rest to stay up."
+  ],
+  right: [
+    "The lightning seemed to bifurcate just above the church.",
+    "Management decided to bifurcate the department into sales and service.",
+    "The debate tends to bifurcate into those who have children and those who don't."
+  ],
+  wrong: [
+    {s: "The surgeon will bifurcate the broken bone with a steel pin.", why: "To bifurcate is to split in two, not to make stronger.", fit: "reinforce"},
+    {s: "The pizza was big enough to bifurcate into twelve slices.", why: "To bifurcate is to divide into two branches, not into twelve pieces.", fit: "carve"},
+    {s: "The two roads bifurcate at the roundabout to become one highway.", why: "To bifurcate is to split, and these roads are coming together.", fit: "merge"}
+  ]
+},
+
+"Dovetailed": {
+  gap: [
+    "Our holiday plans ___ perfectly: she needed a house in July, and we needed someone to feed the cat.",
+    "His skill at drawing ___ with her gift for words, and together they made eleven children's books.",
+    "The evidence from the phone records ___ neatly with the neighbour's story, and police made an arrest.",
+    "Her flights ___ so well that she stepped off one plane and straight onto the next.",
+    "The two shifts ___, so that one nurse was always arriving as the other left.",
+    "Her recovery ___ with the break in the season, and she didn't miss a game."
+  ],
+  right: [
+    "The merger made sense because the firms' strengths dovetailed.",
+    "The two inquiries dovetailed, each filling in the gaps left by the other.",
+    "His retirement dovetailed nicely with the birth of his first grandchild."
+  ],
+  wrong: [
+    {s: "Their stories dovetailed, so one of them had to be lying.", why: "Dovetailed means fitted together neatly, and these stories didn't.", fit: "clashed"},
+    {s: "The car dovetailed on the wet road and hit a fence.", why: "Dovetailed means fitted together, not slid from side to side at the back.", fit: "fishtailed"},
+    {s: "A van dovetailed us so closely that I could read the driver's T-shirt.", why: "Dovetailed means fitted together well, not followed too closely.", fit: "tailgated"}
+  ]
+},
+
+"Ensconced": {
+  gap: [
+    "By the time we arrived, Grandpa was ___ in the best armchair with a blanket, a beer and the remote.",
+    "The cat is ___ on top of the warm router and has no plans to move.",
+    "Now firmly ___ in the corner office, she's ordered a sofa and a coffee machine.",
+    "After 11 years as leader he was so ___ that nobody could imagine the party without him.",
+    "We found a tiny bar and were soon ___ in a booth by the fire while the snow fell outside.",
+    "He's been ___ in the commentary box since he retired, and it would take a crane to get him out."
+  ],
+  right: [
+    "She spent the long weekend ensconced in bed with a pile of crime novels.",
+    "The ambassador was comfortably ensconced in a villa overlooking the bay.",
+    "Once ensconced in the hammock, I didn't move until dinner."
+  ],
+  wrong: [
+    {s: "He stood ensconced on one foot in the crowded train, clinging to a strap.", why: "Ensconced means settled in comfort, and this sounds miserable.", fit: "wobbling"},
+    {s: "The prisoner was ensconced in a freezing cell for nine weeks.", why: "Ensconced means snugly settled, so it's wrong for somewhere grim.", fit: "locked up"},
+    {s: "We were ensconced to hear that the baby had arrived safely.", why: "Ensconced means cosily settled, not full of joy.", fit: "overjoyed"}
+  ]
+},
+
+"Percolating": {
+  gap: [
+    "The idea for the book had been ___ in the back of her mind for years before she wrote a word.",
+    "Rainwater takes decades ___ down through the limestone to the caves below.",
+    "A rumour about redundancies has been ___ through the building since Monday, one floor at a time.",
+    "Support for the change has been ___ up from local branches, and head office is starting to notice.",
+    "The data-driven style of the top clubs is now ___ down to weekend teams with a laptop and a dad.",
+    "New fashions reach the islands slowly, ___ out from the capital over a year or two."
+  ],
+  right: [
+    "Anger over the school closure has been percolating for months.",
+    "I like to leave a problem percolating overnight and look at it again in the morning.",
+    "Good news was percolating through the hospital, ward by ward."
+  ],
+  wrong: [
+    {s: "The ambulance came percolating down the highway at 140 kilometres an hour.", why: "Percolating is slow, gradual movement, not speeding.", fit: "hurtling"},
+    {s: "He's percolating his degree with a job at the supermarket.", why: "Percolating means slowly filtering through, not managing two things at once.", fit: "juggling"},
+    {s: "The flood burst the dam and came percolating down the valley in seconds.", why: "Percolating means seeping through bit by bit, not rushing.", fit: "roaring"}
+  ]
+},
+
+"Suffused": {
+  gap: [
+    "At sunset the whole valley was ___ with a soft pink light.",
+    "The novel is ___ with a longing for Ireland that never quite breaks the surface.",
+    "Her face was ___ with pride as her son walked up to collect his medal.",
+    "The old chapel was ___ with the smell of wax and lilies.",
+    "The dressing room was ___ with a quiet confidence that we'd never felt before.",
+    "Nan's letters are ___ with such warmth that I can hear her voice in every line."
+  ],
+  right: [
+    "The bar was suffused with a blue glow from the fish tanks.",
+    "His later films are suffused with regret.",
+    "The morning air was suffused with the scent of eucalyptus."
+  ],
+  wrong: [
+    {s: "The negotiator suffused the situation, and everyone walked out safely.", why: "Suffused means spread all through, not calmed a danger.", fit: "defused"},
+    {s: "The swimmer almost suffused when the strap caught around her neck.", why: "Suffused means filled with light, colour or feeling, not unable to breathe.", fit: "suffocated"},
+    {s: "The bucket was suffused with sand, right to the top.", why: "Suffused is for light, smells and feelings that spread through a place. Sand just sits in a bucket.", fit: "filled"}
+  ]
 }
 
 };
