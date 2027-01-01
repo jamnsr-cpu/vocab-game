@@ -3364,6 +3364,531 @@ const SENTENCES = {
     {s: "The boss showed clemency by giving the whole team an extra day off for hitting the target.", why: "Clemency is mercy for an offender. This is a reward for doing well.", fit: "generosity"},
     {s: "The judge showed clemency by handing down the longest sentence allowed.", why: "Clemency means mercy, and this is the opposite.", fit: "severity"}
   ]
+},
+
+"Perfidious": {
+  gap: [
+    "The ___ adviser had been selling the prince's secrets to his enemies for years.",
+    "My ___ sister promised to keep quiet about the tattoo, then told Mum before I'd got my shoes off.",
+    "Fans burnt the shirt of the ___ striker who'd kissed the badge in May and joined their rivals in June.",
+    "The ally's ___ attack came just two days after the peace treaty was signed.",
+    "He called his old business partner a ___ snake for copying the recipe and opening across the road.",
+    "Our ___ guide took the deposit, swore he'd be back at dawn and was never seen again."
+  ],
+  right: [
+    "In the play, a perfidious friend poisons Othello's mind against his wife.",
+    "The cat is perfidious, purring on your lap one minute and sinking in her claws the next.",
+    "History is full of perfidious generals who changed sides halfway through a battle."
+  ],
+  wrong: [
+    {s: "He's perfidious about his diet and weighs every grain of rice.", why: "Perfidious means treacherous, not careful about small details.", fit: "pernickety"},
+    {s: "She was perfidious by accident when she gave me the wrong train time.", why: "Perfidious means deliberately betraying someone's trust, not making an honest mistake.", fit: "misleading"},
+    {s: "The fumes from the factory are perfidious, so the windows stay shut.", why: "Perfidious describes people who betray you, not air that's bad for you.", fit: "noxious"}
+  ]
+},
+
+"Turpitude": {
+  gap: [
+    "The contract lets the studio sack any actor guilty of moral ___, such as a drink-driving conviction.",
+    "His diaries reveal a life of staggering ___: bribes, blackmail and three secret families.",
+    "The visa form asks whether you've ever been convicted of a crime involving moral ___.",
+    "The bishop thundered from the pulpit about the ___ of a city full of brothels and gin.",
+    "The league can cancel a player's deal for ___, and nobody was surprised when it cancelled his.",
+    "My grandmother considers tattoos a sign of ___, and has prayed for my ankle since 2015."
+  ],
+  right: [
+    "The tabloids feasted on the turpitude of the royal court.",
+    "The professor lost his post for turpitude after the affair with his student came out.",
+    "The film revels in the turpitude of 1920s Berlin."
+  ],
+  wrong: [
+    {s: "The turpitude of the sea made half the passengers ill.", why: "Turpitude is moral wickedness, not rough movement.", fit: "turbulence"},
+    {s: "He was fined for the turpitude of parking on a yellow line.", why: "Turpitude is deep moral corruption. It's wildly out of proportion for a parking fine.", fit: "offence"},
+    {s: "Lying on the couch all weekend is pure turpitude.", why: "Turpitude is wickedness, not laziness.", fit: "indolence"}
+  ]
+},
+
+"Mendacity": {
+  gap: [
+    "His ___ was so complete that even his name and his war medals turned out to be invented.",
+    "The fact-checkers counted 41 false claims in one speech, a new record for ___ even by his standards.",
+    "After years of her ex's ___ about where he'd been, she doesn't trust anyone who works late.",
+    "The estate agent's ___ ran from \"sea views\" to \"quiet street\", and neither was within a kilometre of the truth.",
+    "The cyclist's ___ fell apart when his teammates told the inquiry about the blood bags.",
+    "The travel website was a monument to ___, and the \"five-star villa\" was a shed with a hose."
+  ],
+  right: [
+    "The play is about a family so steeped in mendacity that nobody can say a true word at dinner.",
+    "Voters have grown tired of the mendacity of both campaigns.",
+    "The memoir's mendacity was exposed when the village it described was found never to have existed."
+  ],
+  wrong: [
+    {s: "Monks in that order live by mendacity, holding out a bowl for food each morning.", why: "Mendacity is lying, not asking for charity.", fit: "begging"},
+    {s: "He fled the exam room in mendacity when he realised he'd sat the wrong paper.", why: "Mendacity is lying, not feeling foolish.", fit: "embarrassment"},
+    {s: "With typical mendacity, she told the boss exactly what was wrong with his plan.", why: "Mendacity is lying. Telling the plain truth is the opposite.", fit: "candour"}
+  ]
+},
+
+"Unscrupulous": {
+  gap: [
+    "___ landlords are charging students $300 a week to sleep in a laundry.",
+    "An ___ agent told the teenage footballer that his parents didn't need to see the contract.",
+    "The elderly couple lost their savings to an ___ broker who knew the company was about to fold.",
+    "An ___ taxi driver took us from the airport to our hotel by way of the next country.",
+    "My ___ cousin sold me a car he knew had no brakes.",
+    "Puppies from ___ breeders are often sick, and some of them die within a week."
+  ],
+  right: [
+    "The unscrupulous editor paid thieves for the actor's medical records.",
+    "There are unscrupulous people in every trade, so always ask for references.",
+    "He was charming, clever and entirely unscrupulous about other people's money."
+  ],
+  wrong: [
+    {s: "The cleaner was unscrupulous and left not a speck of dust behind.", why: "Unscrupulous means without morals, not extremely careful.", fit: "scrupulous"},
+    {s: "It was unscrupulous of you to wear white to the wedding by mistake.", why: "Unscrupulous means happy to do wrong for gain, not unaware of good manners.", fit: "thoughtless"},
+    {s: "His handwriting is so unscrupulous that the chemist had to ring the doctor.", why: "Unscrupulous means lacking morals. It doesn't describe writing nobody can read.", fit: "illegible"}
+  ]
+},
+
+"Licentious": {
+  gap: [
+    "The emperor's ___ parties lasted for days, and guests were asked to leave their clothes at the gate.",
+    "The novel was banned in 1890 for its ___ scenes in a Paris brothel.",
+    "The port had a ___ reputation, and sailors talked about its bars for the rest of the voyage.",
+    "The preacher warned against ___ dancing, by which he meant any dancing where the hips moved.",
+    "His ___ behaviour on the work trip, with two clients' husbands, ended his career.",
+    "The sports star's ___ private life filled the Sunday papers until his wife threw him out."
+  ],
+  right: [
+    "Restoration comedies are full of licentious lords chasing other men's wives.",
+    "The magazine was considered licentious in its day, but you'd see worse in a perfume ad now.",
+    "He gave a licentious wink that made the waitress move to another section."
+  ],
+  wrong: [
+    {s: "The bar is fully licentious, so you can order wine with your meal.", why: "Licentious means sexually unrestrained, not allowed to sell alcohol.", fit: "licensed"},
+    {s: "It was licentious of him to have a second slice of cake.", why: "Licentious is about sexual morals. It doesn't fit a second helping of dessert.", fit: "greedy"},
+    {s: "They hugged in the licentious way that old friends do.", why: "Licentious means lacking sexual restraint, so it's badly wrong for an innocent hug.", fit: "affectionate"}
+  ]
+},
+
+"Impious": {
+  gap: [
+    "Wearing a bikini in the temple was seen as ___, and the tourists were asked to leave at once.",
+    "The ___ thief stole the gold cup from the altar and drank beer out of it.",
+    "It felt a bit ___ to check the football score during my nephew's baptism.",
+    "The film was denounced as ___ for showing the prophet telling jokes.",
+    "My ___ uncle says grace as \"Two, four, six, eight, bog in, don't wait\".",
+    "Socrates was put to death for ___ teachings that insulted the gods of Athens."
+  ],
+  right: [
+    "The monks were horrified by the impious graffiti on the chapel wall.",
+    "He made an impious remark about the Pope, and my grandmother crossed herself.",
+    "To the villagers, cutting down the sacred tree was an impious act."
+  ],
+  wrong: [
+    {s: "The sergeant thought it impious of the recruit to answer back.", why: "Impious means disrespectful towards religion, not towards somebody in charge.", fit: "insubordinate"},
+    {s: "Without sleep I get impious and snap at the kids.", why: "Impious means lacking respect for sacred things, not short-tempered.", fit: "irritable"},
+    {s: "It was impious of the bank to charge me twice.", why: "Impious is about religion, not being badly treated by a company.", fit: "unfair"}
+  ]
+},
+
+"Malignity": {
+  gap: [
+    "There was real ___ in the anonymous letters, which listed every one of her failures.",
+    "Iago's ___ towards Othello seems to have no cause at all, and that's what makes him frightening.",
+    "She'd expected a rival, but not someone with the ___ to ring her boss and make up a crime.",
+    "The umpire had made one bad call, and the ___ of the online abuse shocked even his critics.",
+    "The old king's ___ was legendary: he once had a cook hanged for a lukewarm soup.",
+    "I've never forgotten the ___ in that border guard's smile as he tore up our papers."
+  ],
+  right: [
+    "His apology was so loaded with malignity that it hurt more than the insult.",
+    "The detective was struck by the sheer malignity of the crime.",
+    "Neighbours put the poisoned dogs down to malignity, not accident."
+  ],
+  wrong: [
+    {s: "The malignity of the joke had us all in stitches, and it was perfect for the kids.", why: "Malignity is a deep wish to harm, which has no place in a harmless joke.", fit: "silliness"},
+    {s: "The bank apologised for the malignity in its computer system.", why: "Malignity is ill-will. Machines don't have any.", fit: "malfunction"},
+    {s: "He felt some malignity when his sister got the bigger slice of cake.", why: "Malignity is intense hatred. It's far too dark for a moment of jealousy over cake.", fit: "envy"}
+  ]
+},
+
+"Abstemious": {
+  gap: [
+    "He's so ___ that his idea of a wild night is a second cup of herbal tea.",
+    "After a month of Christmas feasting, we've agreed on an ___ January: soup, water and early nights.",
+    "The ___ monks live on bread, beans and one egg a week.",
+    "Jockeys have to be ___, and the champion hasn't eaten a dessert since 2011.",
+    "The client was ___ at lunch, waving away the wine and eating half a salad.",
+    "Our ___ travelling companion sipped mineral water all the way through the whisky tour."
+  ],
+  right: [
+    "The premier was abstemious by nature and never touched alcohol.",
+    "She's abstemious during the week but makes up for it on Saturdays.",
+    "An abstemious diet and daily walks kept him going until 101."
+  ],
+  wrong: [
+    {s: "He was abstemious about going to the party and nearly stayed at home.", why: "Abstemious means restrained about food and drink, not unwilling to do something.", fit: "reluctant"},
+    {s: "Three directors were abstemious when the vote was taken, and the rest said yes.", why: "Abstemious is about eating and drinking little, not declining to vote.", fit: "undecided"},
+    {s: "She's an abstemious worker who never takes a day off.", why: "Abstemious means self-denying with food and drink, not hard-working.", fit: "industrious"}
+  ]
+},
+
+"Rapacious": {
+  gap: [
+    "___ developers have bought up the whole foreshore and plan to squeeze in nine towers.",
+    "The ___ bank charged a fee for paying a fee.",
+    "The empire's ___ governors stripped the colony of its gold, its timber and even its church bells.",
+    "Hotels turned ___ during the Games, charging $2,000 a night for a room without a window.",
+    "The club's ___ owners raised ticket prices three times in a year and sold the training ground.",
+    "My ___ brother had divided up Nan's jewellery before she'd finished her last cup of tea."
+  ],
+  right: [
+    "The novel's rapacious lawyer charges widows by the minute.",
+    "Rapacious logging has left the hills bare.",
+    "She escaped a rapacious landlord only to end up with a worse one."
+  ],
+  wrong: [
+    {s: "The crowd gave him a rapacious welcome, clapping and cheering for five minutes.", why: "Rapacious means aggressively greedy, not enthusiastic.", fit: "rapturous"},
+    {s: "The baby is growing at a rapacious rate and is already out of her new clothes.", why: "Rapacious is about grabbing greedily, not simply happening fast.", fit: "rapid"},
+    {s: "I'm rapacious, so let's stop at the next place that does pies.", why: "Rapacious means ruthlessly greedy for money or things. It's too harsh for needing lunch.", fit: "ravenous"}
+  ]
+},
+
+"Voracious": {
+  gap: [
+    "She's a ___ reader who gets through four novels a week and takes two to the beach.",
+    "Teenage boys have ___ appetites, and ours once ate a loaf of bread while waiting for dinner.",
+    "The algorithm is ___ and needs millions of photos a day to keep learning.",
+    "Locusts are so ___ that a swarm can strip a field before lunch.",
+    "A ___ learner, he'd picked up enough Thai in three weeks to argue with the taxi drivers.",
+    "The striker has a ___ appetite for goals and sulks if she gets only two in a match."
+  ],
+  right: [
+    "The city's voracious demand for water has emptied three dams.",
+    "Grandad was a voracious collector of facts and could tell you the height of any bridge.",
+    "The caterpillars are voracious and have eaten every leaf on the lemon tree."
+  ],
+  wrong: [
+    {s: "He's voracious about his privacy and never gives interviews.", why: "Voracious means having a huge appetite, not guarding something strongly.", fit: "fierce"},
+    {s: "Her story turned out to be voracious, and the cameras backed up every detail.", why: "Voracious means insatiable. Telling the truth is a lookalike word.", fit: "veracious"},
+    {s: "The river becomes voracious after heavy rain, and has swept away two cars.", why: "Voracious is about an endless appetite, not dangerously fast water.", fit: "violent"}
+  ]
+},
+
+"Emollient": {
+  gap: [
+    "The chairwoman's ___ tone calmed a room that had come ready to throw chairs.",
+    "For cracked heels, rub in an ___ cream before bed and wear socks.",
+    "After the minister's rant, his deputy sent out an ___ statement about \"valued friends across the sea\".",
+    "Every family needs an ___ aunt who can change the subject before the plates start flying.",
+    "The captain was fiery, so it fell to the ___ coach to smooth things over with the referee.",
+    "The hotel's manager, all ___ smiles and free cocktails, soon had the angry guests laughing."
+  ],
+  right: [
+    "He's more emollient in private than his fierce speeches suggest.",
+    "An emollient phone call from head office stopped the walkout.",
+    "The soap contains an emollient oil to stop your skin drying out."
+  ],
+  wrong: [
+    {s: "The yoghurt was too emollient, so I added honey to sweeten it.", why: "Emollient means soothing or softening, not sour.", fit: "tart"},
+    {s: "His emollient insults made her cry.", why: "Emollient words calm people down. These did the opposite.", fit: "spiteful"},
+    {s: "The job's yearly emollient includes a car and a housing allowance.", why: "Emollient means soothing. Pay and benefits are a lookalike word.", fit: "emolument"}
+  ]
+},
+
+"Supplication": {
+  gap: [
+    "He sank to his knees in ___, begging the guard to let his children through.",
+    "The dog sat under the table with one paw raised in ___ every time I picked up my fork.",
+    "Pilgrims crowd the shrine, their hands raised in ___ to the saint of lost causes.",
+    "The striker spread his arms in ___, but the referee had already reached for the red card.",
+    "His voicemail began as an apology and ended in tearful ___: \"Please, please pick up.\"",
+    "The mayor went to the capital in ___, pleading for money to rebuild the flooded town."
+  ],
+  right: [
+    "Her prayers that night were pure supplication, asking only that he live until morning.",
+    "The painting shows a mother in supplication at the feet of the king.",
+    "No amount of supplication would persuade the bank to extend the loan."
+  ],
+  wrong: [
+    {s: "After an hour of silent supplication, she finally filled in the last clue of the crossword.", why: "Supplication is begging, not thinking hard.", fit: "concentration"},
+    {s: "I've sent in my supplication for the job and have an interview on Monday.", why: "Supplication is desperate pleading, often in prayer. A job form isn't that humble.", fit: "application"},
+    {s: "She takes a daily supplication of iron and vitamin D.", why: "Supplication is begging or prayer, not a tablet.", fit: "supplement"}
+  ]
+},
+
+"Execrable": {
+  gap: [
+    "The coffee was so ___ that I poured it into a pot plant, and the plant died.",
+    "His singing is ___, and the neighbours have offered to pay for lessons or silence.",
+    "The film is ___, easily the worst thing I've ever paid to see.",
+    "The visitors' tackling was ___, and the under-twelves would have done better.",
+    "Conditions in the camp were ___, with one tap for 900 people and no medicine at all.",
+    "The writer's ___ spelling drove three editors to early retirement."
+  ],
+  right: [
+    "The food on the overnight train was execrable, but the company was wonderful.",
+    "It was an execrable crime, and the whole country recoiled.",
+    "I love him dearly, but his taste in shirts is execrable."
+  ],
+  wrong: [
+    {s: "She gave an execrable performance and got a standing ovation from the critics.", why: "Execrable means dreadful. It's the opposite of what the critics thought.", fit: "exceptional"},
+    {s: "The old tax is execrable and will be scrapped next year because nobody pays it.", why: "Execrable means detestable, not no longer useful.", fit: "obsolete"},
+    {s: "My car's in an execrable spot, so I'll just move it a bit closer to the kerb.", why: "Execrable means appallingly bad. It's too strong for slightly poor parking.", fit: "awkward"}
+  ]
+},
+
+"Malignant": {
+  gap: [
+    "The scan showed the lump was ___, and she started treatment the next day.",
+    "There was something ___ about his smile, as though he were picturing us all at the bottom of a well.",
+    "The story is about a ___ spirit that drives one family after another out of the house.",
+    "A few ___ accounts spread lies about the nurse until she had to move towns.",
+    "The rival coach's ___ rumour about the swimmer's drug test was meant to destroy her.",
+    "One ___ colleague can poison a whole office, and ours had a talent for setting friends against each other."
+  ],
+  right: [
+    "Surgeons removed a malignant tumour the size of a golf ball.",
+    "The king saw malignant plots behind every curtain.",
+    "She believed a malignant fate was punishing her family."
+  ],
+  wrong: [
+    {s: "The doctor was delighted to report that the growth was malignant and would do no harm.", why: "Malignant means dangerous. A harmless growth is the opposite.", fit: "benign"},
+    {s: "He's malignant about the new parking rules and grumbles to everyone.", why: "Malignant means evil or deadly, not a bit cross.", fit: "annoyed"},
+    {s: "The patient was accused of being malignant to get out of work.", why: "Malignant means deadly or evil. Someone who fakes an illness is a lookalike word.", fit: "a malingerer"}
+  ]
+},
+
+"Insipid": {
+  gap: [
+    "The soup was so ___ that I thought they'd forgotten everything except the water.",
+    "His new album is ___, twelve songs you'll have forgotten by the time you reach the car.",
+    "The ___ tea on the plane tasted as if the bag had been waved at the cup from a distance.",
+    "After last year's thriller, Sunday's final was an ___ affair with two shots on goal.",
+    "The candidate's speech was ___, without one idea that anyone could love or hate.",
+    "I went on a date with a man so ___ that I can only remember his umbrella."
+  ],
+  right: [
+    "The walls were painted an insipid beige that made the whole office feel sleepy.",
+    "Supermarket tomatoes look perfect but taste insipid.",
+    "The sequel swaps the villain's bite for insipid jokes."
+  ],
+  wrong: [
+    {s: "The damp was insipid, creeping up the walls for years before anyone noticed.", why: "Insipid means dull and flavourless, not slowly and secretly harmful.", fit: "insidious"},
+    {s: "Her insipid speech had the whole crowd on its feet, ready to march.", why: "Insipid means lacking any spark. This speech did the opposite.", fit: "inspiring"},
+    {s: "Don't pat that dog, because he's insipid and might bite.", why: "Insipid means bland, not likely to turn nasty.", fit: "unpredictable"}
+  ]
+},
+
+"Venal": {
+  gap: [
+    "The ___ customs officer would let anything through for a carton of cigarettes.",
+    "Under the old regime even the judges were ___, and a verdict cost about as much as a goat.",
+    "The inquiry named nine ___ councillors who'd taken cash in return for building permits.",
+    "The boxing judges were so ___ that the result was known before the fighters had got their gloves on.",
+    "At the checkpoint a ___ policeman rubbed his fingers together and smiled at our passports.",
+    "One ___ supplier had been slipping our purchasing manager $500 a month to win every order."
+  ],
+  right: [
+    "The film is about a venal senator who sells his vote once too often.",
+    "It was a venal system in which every signature had its price.",
+    "He isn't evil, just venal, and he'll be loyal until somebody offers more."
+  ],
+  wrong: [
+    {s: "Eating the last biscuit is a venal sin, so you'll be forgiven by Tuesday.", why: "Venal means open to bribery. A small, forgivable sin is a lookalike word.", fit: "venial"},
+    {s: "The nurse took a venal sample from my arm.", why: "Venal means corrupt. It has nothing to do with veins.", fit: "venous"},
+    {s: "Mosquito bites can be venal if they spread malaria.", why: "Venal means willing to take a bribe, not likely to kill you.", fit: "fatal"}
+  ]
+},
+
+"Iniquity": {
+  gap: [
+    "The museum doesn't hide from the ___ of slavery or the fortunes that were built on it.",
+    "Nan called the casino a den of ___, then asked if they validated parking.",
+    "Campaigners called it an ___ that a cleaner paid more tax than the billionaire whose office she cleaned.",
+    "The bishop railed against the ___ of men who starved their workers and prayed in the front row.",
+    "It was an ___ that she was banned for a year while the men who'd supplied the drugs walked free.",
+    "Our guide spoke quietly about the ___ of the camp, and nobody took a photograph."
+  ],
+  right: [
+    "He spent his life fighting the iniquity of child labour.",
+    "The pub was known as a den of iniquity, but it did a lovely roast.",
+    "The novel shows the iniquity of a system that jailed people for being in debt."
+  ],
+  wrong: [
+    {s: "Her iniquity led her to take the clock apart to see how it worked.", why: "Iniquity is wickedness or gross injustice, not wanting to know things.", fit: "curiosity"},
+    {s: "Running out of hummus at the picnic was an absolute iniquity.", why: "Iniquity is a grave moral wrong. A snack shortage isn't that serious.", fit: "shame"},
+    {s: "He built up iniquity in the house by paying extra off the loan.", why: "Iniquity is injustice. The share of a house that you own is a different word.", fit: "equity"}
+  ]
+},
+
+"Opprobrium": {
+  gap: [
+    "The chief executive's $9 million bonus drew ___ from unions, shareholders and his own mother.",
+    "She faced public ___ after the video of her shouting at a busker went around the world.",
+    "Bowling underarm to win the match earned the brothers the ___ of an entire nation.",
+    "The country risked international ___ by going ahead with the whale hunt.",
+    "I knew that taking the last parking spot at playgroup would bring down the ___ of every parent there.",
+    "Tourists who carve their names into the Colosseum deserve all the ___ they get."
+  ],
+  right: [
+    "The word was once a term of opprobrium, but the community has claimed it back.",
+    "He resigned under a cloud of opprobrium and moved overseas.",
+    "The judge's comments about the victim brought opprobrium from all sides of politics."
+  ],
+  wrong: [
+    {s: "The young scientist won opprobrium for her discovery, along with a gold medal.", why: "Opprobrium is harsh public criticism, not admiration.", fit: "acclaim"},
+    {s: "You'll need your manager's opprobrium before you book leave.", why: "Opprobrium is public disgrace, not permission.", fit: "approval"},
+    {s: "Mum showed her opprobrium by raising one eyebrow at my haircut.", why: "Opprobrium is fierce public condemnation. One raised eyebrow is much milder.", fit: "disapproval"}
+  ]
+},
+
+"Pernicious": {
+  gap: [
+    "Gossip is ___ in a small office, and by Friday two people weren't speaking.",
+    "Experts warn of the ___ effect of social media on teenagers' sleep and confidence.",
+    "The myth that real men don't see doctors is ___, and it's killing my dad's generation.",
+    "Betting ads have a ___ influence on young fans, who now talk about odds instead of goals.",
+    "Lantana is a ___ weed that has choked out half the national park.",
+    "The ___ idea that tourists are fair game for a scam has ruined the town's name."
+  ],
+  right: [
+    "The report calls plastic pollution a pernicious threat to sea life.",
+    "Racism at the club was quiet but pernicious.",
+    "It's a pernicious lie that vaccines cause autism."
+  ],
+  wrong: [
+    {s: "She's pernicious about grammar and will circle every missing comma.", why: "Pernicious means harmful in a creeping way, not fussy.", fit: "pedantic"},
+    {s: "The toddler was pernicious and kept asking until we gave in.", why: "Pernicious means deeply harmful, not refusing to give up.", fit: "persistent"},
+    {s: "The path gets pernicious near the top, so hold on to the rail.", why: "Pernicious describes slow, hidden harm, not a place where you might fall.", fit: "treacherous"}
+  ]
+},
+
+"Indecorous": {
+  gap: [
+    "It was thought ___ for the duchess to be seen eating chips on a bus.",
+    "There was an ___ scramble for the last prawns, and two aunts are no longer on speaking terms.",
+    "Parliament descended into ___ shouting, and one MP threw a shoe.",
+    "The club secretary said that swimming naked in the trophy fountain was \"___ and not to be repeated\".",
+    "I thought it ___ of him to start flirting with the widow at the wake.",
+    "Our guide hinted that hitching up our skirts to paddle in the sacred pool would be ___."
+  ],
+  right: [
+    "His indecorous remarks about the bride's ex brought the toast to an early end.",
+    "The judge warned the gallery that any indecorous behaviour would see them removed.",
+    "They left the ball with indecorous haste when the free champagne ran out."
+  ],
+  wrong: [
+    {s: "The room was plain and indecorous, with bare walls and one chair.", why: "Indecorous means improper, not lacking ornaments.", fit: "undecorated"},
+    {s: "He couldn't choose a colour and stood there, indecorous, for an hour.", why: "Indecorous is about bad behaviour, not being unable to make up your mind.", fit: "indecisive"},
+    {s: "The gang's indecorous attack left a man in a coma.", why: "Indecorous means not quite proper. It's absurdly mild for a serious assault.", fit: "vicious"}
+  ]
+},
+
+"Scurrilous": {
+  gap: [
+    "The magazine printed a ___ story claiming that the bishop ran a casino, and had to pay him $2 million.",
+    "Somebody had written a ___ poem about the headmaster on the toilet wall, and it rhymed rather well.",
+    "The candidate's team spread ___ rumours that her opponent had once eaten a neighbour's cat.",
+    "The player is suing over a ___ claim that he bet against his own team.",
+    "A ___ email about the finance director's love life went to all 900 staff.",
+    "The guidebook's author took ___ delight in calling the town's mayor a drunk and its chef a poisoner."
+  ],
+  right: [
+    "He dismissed the article as scurrilous gossip and refused to answer questions.",
+    "Eighteenth-century newspapers were far more scurrilous than anything you'd read today.",
+    "The book is a scurrilous attack on a man who's no longer alive to defend himself."
+  ],
+  wrong: [
+    {s: "The mice made a scurrilous dash for the gap under the door.", why: "Scurrilous means insulting and defamatory, not moving with quick little steps.", fit: "scampering"},
+    {s: "The review was scurrilous but fair, and the chef thanked him for his honesty.", why: "Scurrilous attacks are abusive and damaging. Fair criticism isn't.", fit: "blunt"},
+    {s: "He's a scurrilous worker who checks everything twice and never cuts a corner.", why: "Scurrilous means spreading insults and slander, not careful and honest.", fit: "scrupulous"}
+  ]
+},
+
+"Pontificate": {
+  gap: [
+    "My father-in-law likes to ___ about the right way to barbecue, usually while someone else is cooking.",
+    "Radio hosts love to ___ on how to fix schools they haven't set foot in for forty years.",
+    "Ex-players ___ from the commentary box about how much tougher it was in their day.",
+    "Give him one glass of red and he'll ___ on French wine as though he'd invented it.",
+    "I don't want to ___, but after twenty years in this job I do think I know how to fill a skip.",
+    "Every hostel has one bearded traveller who'll ___ for hours about the \"real\" India."
+  ],
+  right: [
+    "Politicians shouldn't pontificate about poverty from the back of a limousine.",
+    "She's the sort of boss who'd rather listen than pontificate.",
+    "He tends to pontificate at dinner, and the rest of us pass the potatoes."
+  ],
+  wrong: [
+    {s: "The priest will pontificate the couple at two o'clock, with drinks to follow.", why: "To pontificate is to give your opinions pompously, not to perform a wedding.", fit: "marry"},
+    {s: "Could you pontificate a bit? I wasn't sure what you meant by \"soon\".", why: "To pontificate is to lecture pompously, which isn't what you'd ask of someone politely.", fit: "elaborate"},
+    {s: "We'll need to pontificate on it overnight before giving you an answer.", why: "To pontificate is to hold forth out loud, not to think quietly.", fit: "reflect"}
+  ]
+},
+
+"Proselytise": {
+  gap: [
+    "He gave up sugar in March, and by April he'd begun to ___ at every dinner party.",
+    "Missionaries were sent to ___ among the islanders, and came home with better fishing skills.",
+    "The law bans religious groups from trying to ___ in public schools.",
+    "Nobody minds that you're a cyclist, Greg, but please don't ___ during the meeting.",
+    "Retired players travel the country to ___ for women's rugby and sign up new fans.",
+    "The couple in the next campervan tried to ___ us into joining a commune outside Nimbin."
+  ],
+  right: [
+    "She's a vegan, but she doesn't proselytise, and she'll happily watch you eat a steak.",
+    "The app's early users began to proselytise, and within a year half the town had joined.",
+    "They went from door to door to proselytise, and were mostly offered tea."
+  ],
+  wrong: [
+    {s: "She wants to proselytise the jury that her client was at home that night.", why: "To proselytise is to win converts to a faith or cause, not to prove a fact.", fit: "convince"},
+    {s: "The factory will proselytise the milk by heating it to 72 degrees.", why: "To proselytise is to recruit people to a belief, not to kill germs.", fit: "pasteurise"},
+    {s: "He likes to proselytise women by pretending to be a film producer.", why: "To proselytise is to convert people to your beliefs, not to win them into bed.", fit: "seduce"}
+  ]
+},
+
+"Portent": {
+  gap: [
+    "The birds had gone silent, and the old fishermen took it as a ___ of the storm to come.",
+    "Breaking a mirror on the morning of the wedding seemed a dark ___, but they've been happy for 30 years.",
+    "Some economists saw the bank's collapse as a ___ of a much bigger crash.",
+    "When the captain tripped over the trophy at the toss, superstitious fans saw a ___ of defeat.",
+    "The new boss bringing in her own pot plants was a ___ that she planned to stay.",
+    "Medieval travellers thought a comet was a ___ of plague, war or the death of a king."
+  ],
+  right: [
+    "The empty shops on the high street were a portent of the town's decline.",
+    "In the film, a crow on the windowsill is always a portent of death.",
+    "We should have seen the early resignations as a portent."
+  ],
+  wrong: [
+    {s: "This cough syrup is quite portent, so take only one spoonful.", why: "A portent is a sign of something to come, not a word for strong.", fit: "potent"},
+    {s: "She sat for a portent that now hangs in the town hall.", why: "A portent is an omen, not a picture of someone.", fit: "portrait"},
+    {s: "The film is a moving portent of the war, made twenty years after it ended.", why: "A portent warns of something still to come. This film looks back.", fit: "portrayal"}
+  ]
+},
+
+"Despot": {
+  gap: [
+    "The ___ ruled for 40 years, jailed anyone who laughed at his hat and named a month after his mother.",
+    "Our building manager is a petty ___ who's banned balls, bikes and barbecues.",
+    "Rebels stormed the palace, but the ___ had already fled with the gold reserves.",
+    "My two-year-old is a tiny ___ who decides when we eat, when we sleep and which socks I wear.",
+    "Under the previous coach, a ___ who fined players for smiling, the team had stopped enjoying football.",
+    "On our tour of the ruined palace, we learnt how the ___ had his own architects blinded."
+  ],
+  right: [
+    "He started out as a reformer and ended up a despot.",
+    "The editor was a despot who threw typewriters at anyone who missed a deadline.",
+    "Sanctions were meant to hurt the despot, but it was ordinary people who went hungry."
+  ],
+  wrong: [
+    {s: "Leave the boxes at the despot, and the truck will collect them at six.", why: "A despot is a cruel ruler, not a place to store goods.", fit: "depot"},
+    {s: "She was elected by a landslide and is a much-loved despot.", why: "A despot rules with absolute, oppressive power. An elected, popular leader isn't one.", fit: "president"},
+    {s: "He's in total despot since she left and can't get out of bed.", why: "A despot is a tyrant, not a feeling.", fit: "despair"}
+  ]
 }
 
 };
