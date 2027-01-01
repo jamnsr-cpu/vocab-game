@@ -29,9 +29,10 @@ svg{display:block;max-width:100%}
 <style>
 #art{width:100%;max-height:250px;margin:0 auto 10px}
 #home h1{font-size:clamp(36px,11cqi,52px)}
-#stat{margin:8px 0 18px}
+#stat{margin:8px 0 14px}
+#due{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;align-items:center;margin-bottom:16px}#duen{font-weight:400}#due:disabled{opacity:.6;cursor:default}
 fieldset{border:0;padding:0;margin:0 0 16px}legend,.lab{font-weight:700;padding:0;margin-bottom:8px}
-#modes{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+#modes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 #modes button{padding:8px 4px;line-height:1.2}
 #note{margin:8px 0 0;font-size:15px}
 #counts{display:grid;grid-template-columns:repeat(4,1fr) 1.3fr;gap:8px}
@@ -44,13 +45,14 @@ summary{min-height:48px;display:flex;align-items:center;justify-content:space-be
 summary::-webkit-details-marker{display:none}summary span{font-weight:400}
 #cats{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 12px}#cats button{min-height:44px;font-size:15px;padding:6px 12px}
 #start{margin-top:14px}
-@media(max-height:760px){#art{max-height:110px;margin-bottom:4px}#stat{margin-bottom:12px}#home fieldset{margin-bottom:10px}#start{margin-top:6px}} /* keeps Start on screen on phones */
+@media(max-height:760px){#home{position:relative}#art{position:absolute;top:6px;right:16px;width:112px;margin:0}#stat{margin:6px 0 10px}#due{margin-bottom:10px}#home fieldset{margin-bottom:10px}#start{margin-top:6px}} /* keeps Start on screen on phones */
 </style>
 <svg id="art" viewBox="0 0 400 220" role="img" aria-label="A green bookworm climbing over a stack of books"></svg>
 <h1>Vocab game</h1>
 <p id="stat"></p>
+<button id="due" type="button"><span>Due today</span><span id="duen"></span></button>
 <fieldset><legend>Game mode</legend><div id="modes">
-<button type="button" data-m="mc">Multiple choice</button><button type="button" data-m="use">Right or wrong?</button></div>
+<button type="button" data-m="mc">Multiple choice</button><button type="button" data-m="use">Right or wrong?</button><button type="button" data-m="say">Say it yourself</button></div>
 <p id="note" hidden></p></fieldset>
 <fieldset><legend>How many words?</legend><div id="counts">
 <button type="button" data-n="10">10</button><button type="button" data-n="20">20</button><button type="button" data-n="50">50</button><button type="button" data-n="all">All</button>
@@ -75,16 +77,17 @@ summary::-webkit-details-marker{display:none}summary span{font-weight:400}
 #say{min-height:28px;margin:12px 0 8px;font-weight:700}
 #forms{margin:0 0 14px}#forms:empty{display:none}
 #next{position:sticky;bottom:12px}#next[hidden]{display:none}
-/* Right or wrong? */
+/* Right or wrong?, and Say it yourself */
 #sent{font-size:21px;line-height:1.4;margin:0 0 14px}#sent:empty{display:none}
 #sent b,#info i b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 #info:empty{display:none}#info p{margin:0 0 10px}#info i{font-style:normal}
 @media(max-width:380px){#sent{font-size:19px}}
-#play.use.done #opts,#play.use.done #cat{display:none}
-#play.use #next{box-shadow:0 14px 0 var(--bg)} /* hides text scrolling under the button */
-#play.use #word{font-size:clamp(28px,calc(100cqi / (var(--n)*.6)),44px)}#play.use #cat{margin-bottom:12px}#play.use.done #word{margin-bottom:10px}
+#play.use.done #opts,#play.use.done #cat,#play.say #cat,#play.say.done #sent,#play.say.done #pworm,#play.say #say{display:none}
+#play.use #next,#marks{box-shadow:0 14px 0 var(--bg)} /* hides text scrolling under the button */
+#play.use #word,#play.say #word{font-size:clamp(28px,calc(100cqi / (var(--n)*.6)),44px)}#play.use #cat{margin-bottom:12px}#play.use.done #word,#play.say #word{margin-bottom:10px}
 #play.use.done #say{align-self:flex-start;margin-top:0;color:#fff;background:var(--no);border-radius:10px;padding:6px 14px}
 #play.use.good #say{background:var(--ok)}
+#marks{position:sticky;bottom:12px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:var(--bg)}#marks[hidden]{display:none}#marks button{min-height:58px;padding:8px 4px}#info ul{margin:0;padding:0;list-style:none}#info li{margin:4px 0 10px}#info:focus{outline:none}
 </style>
 <div class="top"><button id="quit" type="button">Quit</button><span id="prog"></span><span id="score"></span></div>
 <div class="bar"><div id="fill"></div></div>
@@ -95,7 +98,9 @@ summary::-webkit-details-marker{display:none}summary span{font-weight:400}
 <div id="opts"></div>
 <p id="say" role="status"></p>
 <p id="forms"></p>
-<div id="info"></div>
+<div id="info" tabindex="-1"></div>
+<button class="go" id="reveal" type="button" hidden>Reveal</button>
+<div id="marks" hidden><button type="button" data-k="0">Missed it</button><button type="button" data-k="1">Nearly</button><button type="button" data-k="2">Got it</button></div>
 <button class="go" id="next" type="button" hidden>Next</button>
 </main>
 
@@ -412,18 +417,38 @@ const WORDS=[
 ];
 const $=i=>document.getElementById(i),BY=new Map(WORDS.map(w=>[w[0],w]));
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
-// stats: word -> {s: times seen, r: times right, k: current streak}, kept separately for each mode
-const KEYS={mc:'vocab-stats',use:'vocab-stats-use'},TIPS={mc:'Tap the right definition.',use:'Is the word used correctly?'};
-const STATS={mc:load(KEYS.mc,{}),use:load(KEYS.use,{})};
+// stats: word -> {s: times seen, r: times right, k: current streak}, kept separately for each mode.
+// Say it yourself also keeps {met: day first seen, last: day last marked, gap: days until it's due again, due: day it's due}. Days are whole numbers, see today().
+const KEYS={mc:'vocab-stats',use:'vocab-stats-use',say:'vocab-stats-say'},TIPS={mc:'Tap the right definition.',use:'Is the word used correctly?',say:'Say what each one means, then mark yourself.'};
+const STATS={mc:load(KEYS.mc,{}),use:load(KEYS.use,{}),say:load(KEYS.say,{})};
 let set=Object.assign({n:10,all:false,weak:false,off:[],mode:'mc'},load('vocab-set',{})),g=null,view='home';
 if(!KEYS[set.mode])set.mode='mc';
 
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const SENT=typeof SENTENCES==='undefined'?{}:SENTENCES;
-const usable=()=>set.mode==='mc'?WORDS:WORDS.filter(w=>SENT[w[0]]); // Right or wrong? only uses words that have sentences
+const usable=()=>set.mode!=='use'?WORDS:WORDS.filter(w=>SENT[w[0]]); // Right or wrong? only uses words that have sentences
 const pool=()=>usable().filter(w=>!set.off.includes(w[2]));
 const weight=w=>{const t=STATS[set.mode][w[0]];return !t?4:t.k===0?6:1/t.k};
 const pick=(p,n)=>set.weak?p.map(w=>[Math.random()**(1/weight(w)),w]).sort((a,b)=>b[0]-a[0]).slice(0,n).map(x=>x[1]):shuffle(p).slice(0,n);
+
+// Say it yourself: when each word comes back.
+const NEW_A_DAY=10;
+const today=()=>{const d=new Date;return Math.round(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)}; // counts local days, so words come due at midnight
+function due(){ // words waiting today, plus new ones up to the daily limit, in the chosen categories
+  const t=STATS.say,day=today(),mine=WORDS.filter(w=>!set.off.includes(w[2])),unseen=mine.filter(w=>!t[w[0]]);
+  const left=Math.max(0,NEW_A_DAY-Object.values(t).filter(x=>x.met===day).length);
+  return{back:mine.filter(w=>t[w[0]]?.due<=day),unseen,fresh:Math.min(left,unseen.length)};
+}
+// Missed it: tomorrow. Nearly: 3 days. Got it: 7 days, then double the last gap each time it's got again.
+// A word marked more than once in a day keeps its shortest gap, so retrying a missed word still brings it back tomorrow.
+function schedule(t,mark){
+  const day=today(),again=t.last===day;
+  let gap=mark<2?[1,3][mark]:!t.k?7:again?t.gap:t.gap*2;
+  if(again)gap=Math.min(gap,t.gap);
+  if(mark<2)t.k=0;else if(!again)t.k++;
+  t.met??=day;t.last=day;t.gap=gap;t.due=day+gap;
+}
+
 // Wrong answers: same category and part of speech first, then same part of speech, never a near-synonym.
 function choices(w){
   const fair=x=>x!==w&&x[1]!==w[1]&&!w[4].includes(x[0])&&!x[4].includes(w[0]);
@@ -440,6 +465,12 @@ function take(word,...lists){
   const list=lists.find(l=>ids(l).length),from=list?ids(list):ids(lists[0],true);
   const id=shuffle(from).sort((a,b)=>(seen[a]||0)-(seen[b]||0))[0];
   seen[id]=++tick;save('vocab-seen',seen);g.used.push(id);return id;
+}
+// The n least recently seen correct sentences for a word, avoiding ones from this game where possible. Empty if it has none.
+function examples(word,n){
+  const ids=['right','examples'].flatMap(l=>(SENT[word]?.[l]??[]).map((_,i)=>`${word}|${l}|${i}`)),rank=id=>(g.used.includes(id)?1e9:0)+(seen[id]||0);
+  const out=shuffle(ids).sort((a,b)=>rank(a)-rank(b)).slice(0,n);
+  out.forEach(id=>seen[id]=++tick);save('vocab-seen',seen);g.used.push(...out);return out;
 }
 const lookup=id=>{const[w,l,i]=id.split('|');return{w,l,x:SENT[w][l][i]}};
 // The sentence as HTML, with the word underlined.
@@ -477,20 +508,22 @@ function home(){
   const stats=STATS[set.mode],met=usable().filter(w=>stats[w[0]]).length,weak=usable().filter(w=>stats[w[0]]?.k===0).length;
   $('stat').textContent=met?`${met} of ${total} words seen, ${weak} to work on.`:`${total} words. ${TIPS[set.mode]}`;
   $('start').textContent=max?`Start with ${n} word${n===1?'':'s'}`:set.off.length<CATS.length?'No sentences in these categories yet':'Pick at least one category';$('start').disabled=!max;
+  const{back,fresh:extra}=due();$('due').disabled=!(back.length+extra);
+  $('duen').textContent=back.length+extra?`${back.length} waiting${extra?` + ${extra} new`:''}`:'Nothing waiting';
   save('vocab-set',set);
 }
 function begin(words,used=[]){ // used: sentences already shown, so a retry doesn't repeat them
   if(!words.length)return;
   const odd=Math.random()<.5;
-  g={mode:set.mode,q:words.map(w=>w[0]),i:0,right:0,miss:[],used,plan:shuffle(words.map((_,i)=>i%2===+odd))};
+  g={mode:set.mode,q:words.map(w=>w[0]),i:0,right:0,near:0,miss:[],used,plan:shuffle(words.map((_,i)=>i%2===+odd))};
   show('play');ask();
 }
 function ask(){ // sets up question g.i. plan: whether to show a correct sentence, about half and half
   const w=g.q[g.i];g.got=g.ok=null;
   if(g.mode==='mc')g.opts=choices(BY.get(w));
-  else g.sent=g.plan[g.i]?take(w,'right','wrong'):take(w,'wrong','right');
+  else if(g.mode==='use')g.sent=g.plan[g.i]?take(w,'right','wrong'):take(w,'wrong','right');
   draw();scrollTo(0,0);
-  if(g.i)$('word').focus({preventScroll:true});
+  if(g.mode==='say')$('reveal').focus({preventScroll:true});else if(g.i)$('word').focus({preventScroll:true});
 }
 const fresh=()=>{const p=pool();begin(pick(p,set.all?p.length:Math.min(set.n,p.length)))};
 const formsLine=w=>w[5]?`<b>Other forms:</b> ${w[5]}`:'No other common forms.';
@@ -501,7 +534,9 @@ function draw(){
   $('fill').style.width=(g.i+done)/g.q.length*100+'%';
   $('word').style.setProperty('--n',Math.max(...w[0].split('/').map(s=>s.length)));
   $('word').innerHTML=w[0].replace('/','/<wbr>');$('cat').textContent=CATS[w[2]];
-  $('pworm').innerHTML=worm(g.right,done?(ok?'ok':'sad'):'');
+  $('pworm').innerHTML=worm(g.right,done&&g.mode!=='say'?(ok?'ok':'sad'):'');
+  $('reveal').hidden=g.mode!=='say'||done;$('marks').hidden=g.mode!=='say'||!done;
+  if(g.mode==='say')return drawSay(w,done);
   if(!mc)drawSentence(w,done,ok);else{
   $('sent').innerHTML=$('info').innerHTML='';
   $('opts').innerHTML=g.opts.map((o,i)=>`<button type="button" data-o="${i}" ${done?'disabled':''} class="${done?(o===w[0]?'ok':o===g.got?'no':''):''}"><span>${i+1}</span><span>${BY.get(o)[1]}</span></button>`).join('');
@@ -519,6 +554,18 @@ function drawSentence(w,done,ok){
   $('info').innerHTML=!done?'':(l==='wrong'?`<p><b>Why it’s wrong:</b> ${x.why} <b>Better here:</b> ${x.fit}.</p>`:'')
     +`<p><b>${w[0]}:</b> ${w[1]}</p><p>${formsLine(w)}</p><p><b>Example:</b> <i>${sentence(g.ex)}</i></p>`;
 }
+function drawSay(w,done){
+  $('sent').textContent='What does it mean? Use it in a sentence.';$('next').hidden=true;
+  $('opts').innerHTML=$('say').textContent=$('forms').innerHTML='';
+  $('info').innerHTML=!done?'':`<p><b>${w[0]}:</b> ${w[1]}</p><p>${formsLine(w)}</p>`
+    +(g.ex.length?`<b>Example${g.ex.length>1?'s':''}:</b><ul>${g.ex.map(id=>`<li><i>${sentence(id)}</i></li>`).join('')}</ul>`:'');
+}
+function reveal(){g.got='shown';g.ex=examples(g.q[g.i],3);draw();scrollTo(0,0);$('info').focus({preventScroll:true})}
+function grade(mark){ // 0 missed it, 1 nearly, 2 got it
+  const w=g.q[g.i],t=STATS.say[w]??={s:0,r:0,k:0};
+  t.s++;if(mark===2){t.r++;g.right++}else{g.miss.push(w);g.near+=mark}
+  schedule(t,mark);save(KEYS.say,STATS.say);next();
+}
 function record(ok){
   const w=g.q[g.i],t=STATS[g.mode][w]??={s:0,r:0,k:0};
   t.s++;if(ok){t.r++;t.k++;g.right++}else{t.k=0;g.miss.push(w)}
@@ -526,6 +573,7 @@ function record(ok){
 }
 function settle(got,ok){g.got=got;g.ok=ok;g.ex=take(g.q[g.i],'right','examples');record(ok);draw();scrollTo(0,0)}
 function answer(i){
+  if(view==='play'&&g?.mode==='say'){if(g.got!==null&&i<3)grade(i);return}
   if(view!=='play'||!g||g.got!==null)return;
   if(g.mode==='use'){if(i<2)settle(i,(i===0)===(lookup(g.sent).l==='right'));return}
   if(!g.opts[i])return;
@@ -540,7 +588,7 @@ function next(){
 function finish(){
   const n=g.q.length,p=Math.round(g.right/n*100);show('end');
   $('eworm').innerHTML=worm(Math.round(p/100*13),p>=50?'ok':'sad');
-  $('pct').textContent=p+'%';$('sum').textContent=g.miss.length?`${g.right} right out of ${n}.`:`All ${n} right. Nothing to work on.`;
+  $('pct').textContent=p+'%';$('sum').textContent=g.miss.length?g.mode==='say'?`${g.right} got, ${g.near} nearly, ${g.miss.length-g.near} missed.`:`${g.right} right out of ${n}.`:`All ${n} right. Nothing to work on.`;
   $('retry').hidden=$('ms').hidden=!g.miss.length;
   $('miss').innerHTML=g.miss.map(w=>`<div><dt>${w}</dt><dd>${BY.get(w)[1]}</dd>${BY.get(w)[5]?`<dd class="fm"><b>Other forms:</b> ${BY.get(w)[5]}</dd>`:''}</div>`).join('');
 }
@@ -555,10 +603,13 @@ $('start').onclick=fresh;$('again').onclick=fresh;
 $('quit').onclick=$('change').onclick=()=>{g=null;show('home');home()};
 $('retry').onclick=()=>begin(shuffle(g.miss.map(w=>BY.get(w))),g.used);
 $('opts').onclick=e=>{const b=e.target.closest('button');if(b)answer(+b.dataset.o)};
-$('next').onclick=next;
+$('next').onclick=next;$('reveal').onclick=reveal;
+$('marks').onclick=e=>{const k=e.target.dataset.k;if(k)grade(+k)};
+$('due').onclick=()=>{set.mode='say';home();const{back,unseen,fresh:n}=due();begin([...pick(back,back.length),...pick(unseen,n)])};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&view==='home')home()}); // the day may have changed since it was last open
 addEventListener('keydown',e=>{if(view==='play'&&/^[1-4]$/.test(e.key)&&!e.metaKey&&!e.ctrlKey)answer(+e.key-1)});
 
-const boot=d=>{art();home();if(d?.g&&KEYS[d.g.mode??'mc']&&d.g.q.every(w=>BY.has(w)&&(!d.g.sent||SENT[w]))){g={mode:'mc',used:[],...d.g};set.mode=g.mode;if(d.view==='end')finish();else{show('play');draw()}}};
+const boot=d=>{art();home();if(d?.g&&KEYS[d.g.mode??'mc']&&d.g.q.every(w=>BY.has(w)&&(!d.g.sent||SENT[w]))){g={mode:'mc',near:0,used:[],...d.g};set.mode=g.mode;if(d.view==='end')finish();else{show('play');draw()}}};
 window.claude?.hot?.snapshot?.(()=>({g,view}));
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
 }
