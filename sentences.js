@@ -2314,6 +2314,531 @@ const SENTENCES = {
     {s: "The house was unerringly quiet, and the hairs rose on my neck.", why: "Unerringly means always accurate. It doesn't describe something creepy.", fit: "eerily"},
     {s: "She paid the entire bill unerringly, and never mentioned the cost.", why: "Unerringly means without error, not willingly and without complaint.", fit: "ungrudgingly"}
   ]
+},
+
+"Haphazardly": {
+  gap: [
+    "Books were stacked so ___ that finding the one on tax took me all afternoon.",
+    "The town grew ___, with streets that stop dead in the middle of paddocks.",
+    "Vaccines were handed out so ___ that some villages got double doses and others got none.",
+    "He packed ___, and arrived in Oslo with four belts and no trousers.",
+    "The under-sevens ran about ___ after the ball, and at one point both keepers were in the same goal.",
+    "Files had been named so ___ that the final version was called \"draft_old_2_USE\"."
+  ],
+  right: [
+    "Cars were parked haphazardly across the lawn, some of them facing each other.",
+    "She throws ingredients together haphazardly, and somehow it always tastes wonderful.",
+    "The charity had been run haphazardly for years, with no proper records."
+  ],
+  wrong: [
+    {s: "The truck was parked haphazardly close to the edge of the cliff.", why: "Haphazardly means without order or a plan, not in a way that risks an accident.", fit: "hazardously"},
+    {s: "He spoke so haphazardly that the tape ran out before he'd finished a sentence.", why: "Haphazardly means without order, not at a snail's pace.", fit: "slowly"},
+    {s: "I haphazardly forgot to attach the file, so here it is again.", why: "Haphazardly means without any order, not by mistake.", fit: "accidentally"}
+  ]
+},
+
+"Extraneously": {
+  gap: [
+    "The report was padded ___ with charts that had nothing to do with the question.",
+    "He kept commenting ___ on the decor while we were trying to discuss the lease.",
+    "The lawyer objected that details of her client's divorce had been ___ introduced into a case about a fence.",
+    "The film ___ throws in a car chase that the story never needed.",
+    "My aunt tells a good travel story, but she ___ includes what everyone had for breakfast.",
+    "The commentator rambled ___ about his garden while two goals went in."
+  ],
+  right: [
+    "The essay was marked down for extraneously quoting poets who had nothing to do with the topic.",
+    "Anything added extraneously to the recording, such as a neighbour's drill, had to be cut.",
+    "The form asks, quite extraneously, for your favourite colour."
+  ],
+  wrong: [
+    {s: "She worked extraneously to finish the thesis and slept four hours a night.", why: "Extraneously means in a way that isn't relevant, not with great effort.", fit: "strenuously"},
+    {s: "The cream is for use extraneously, so don't swallow it.", why: "Extraneously means beside the point, not on the outside of the body.", fit: "externally"},
+    {s: "He was extraneously tall for a jockey, nearly two metres in his socks.", why: "Extraneously means irrelevantly, not to an unusual degree.", fit: "extraordinarily"}
+  ]
+},
+
+"Fanciful": {
+  gap: [
+    "The idea that we could renovate the whole house in a weekend now seems ___.",
+    "He told the kids a ___ story about a dragon who worked at the post office.",
+    "The court rejected his ___ claim that the drugs had been planted by a seagull.",
+    "Talk of the club winning the title is ___ when it hasn't won a game since May.",
+    "The brochure's ___ map shows a beach where there's really a cement works.",
+    "She had a ___ notion of opening a cafe for cats, until she saw the health regulations."
+  ],
+  right: [
+    "The ceiling is painted with fanciful creatures, half fish and half lion.",
+    "It was fanciful to expect the trains to run on time in a snowstorm.",
+    "His account of wrestling a shark was entertaining but fanciful."
+  ],
+  wrong: [
+    {s: "We stayed at a fanciful hotel with marble baths and a pillow menu.", why: "Fanciful means imaginary or unrealistic, not luxurious.", fit: "fancy"},
+    {s: "The cat is fanciful about her food and only eats the expensive tins.", why: "Fanciful describes unlikely ideas, not being hard to please.", fit: "fussy"},
+    {s: "Scientists gave a fanciful warning that the glacier will be gone by 2040.", why: "Fanciful means unrealistic. A warning based on evidence is the opposite.", fit: "sobering"}
+  ]
+},
+
+"Paradigmatic": {
+  gap: [
+    "Finland is the ___ case that every education expert reaches for when they talk about good schools.",
+    "Her start-up is the ___ Silicon Valley success: a garage, a big idea and a billion dollars by thirty.",
+    "The 1999 final is often shown to young players as the ___ comeback.",
+    "For many travellers Santorini is the ___ Greek island, all white walls and blue domes.",
+    "Lawyers study the 1932 snail-in-the-bottle case as the ___ example of negligence.",
+    "My grandparents' marriage was ___ of their generation: one job, one house and separate armchairs."
+  ],
+  right: [
+    "Darwin's finches are the paradigmatic example of evolution in action.",
+    "The novel is regarded as a paradigmatic work of Australian gothic.",
+    "Enron remains the paradigmatic corporate scandal, and business students still pick it apart."
+  ],
+  wrong: [
+    {s: "He's very paradigmatic and will do whatever gets the job done.", why: "Paradigmatic means serving as a model example, not being practical.", fit: "pragmatic"},
+    {s: "Her paradigmatic views upset the whole panel, and she refused to hear another side.", why: "Paradigmatic means typical of its kind, not rigid in your opinions.", fit: "dogmatic"},
+    {s: "Finding the gas leak early was paradigmatic, or the whole street might have gone up.", why: "Paradigmatic means being the model example, not extremely important.", fit: "crucial"}
+  ]
+},
+
+"Acuity": {
+  gap: [
+    "At 91 she still had the mental ___ to beat her grandchildren at chess and tell them where they went wrong.",
+    "An eagle's visual ___ lets it spot a rabbit from three kilometres up.",
+    "The interviewer's ___ was obvious from the one question that made the minister go pale.",
+    "Tests showed the batter's visual ___ was so good that she could read the seam on a ball at full pace.",
+    "Jet lag had dulled my ___ to the point where I tried to pay for coffee with my passport.",
+    "She was hired for her political ___, and saw the leadership challenge coming months before anyone else."
+  ],
+  right: [
+    "Sleep loss affects mental acuity as badly as a few drinks.",
+    "The optometrist checks your visual acuity by asking you to read letters off a chart.",
+    "His acuity as a critic made even famous novelists nervous."
+  ],
+  wrong: [
+    {s: "The acuity of the situation meant that a helicopter was sent at once.", why: "Acuity is sharpness of mind or senses, not how serious or pressing something is.", fit: "urgency"},
+    {s: "We measured the acuity of the corner and ordered a shelf to fit.", why: "Acuity is mental or visual sharpness. It isn't used for measuring corners.", fit: "angle"},
+    {s: "The accountant noticed an acuity in the figures, with $3,000 missing from May.", why: "Acuity is sharp perception, not something that doesn't add up.", fit: "anomaly"}
+  ]
+},
+
+"Salient": {
+  gap: [
+    "Skip the history, Dave, and just give me the ___ points before my next meeting.",
+    "The most ___ fact in the whole report was buried in a footnote on page 212.",
+    "The guidebook runs to 800 pages, so I photographed the ___ bits and left it at home.",
+    "The commentator summed up the ___ moments of a five-day Test in under a minute.",
+    "Her red hair was her most ___ feature, and the first thing every witness mentioned.",
+    "When you tell Mum about the crash, perhaps leave out one ___ detail: that it was her car."
+  ],
+  right: [
+    "The judge asked both lawyers to stick to the salient issues.",
+    "Cost was the salient factor, and everything else came a distant second.",
+    "The article covers all the salient arguments for changing the date."
+  ],
+  wrong: [
+    {s: "The tablet dissolves in a salient solution, which stings a little in a cut.", why: "Salient means standing out as important. It has nothing to do with salt.", fit: "saline"},
+    {s: "She was salient about the secret and only hinted that something was up.", why: "Salient means most noticeable, not saying little.", fit: "reticent"},
+    {s: "He became a salient businessman who owned half the shops in town.", why: "Salient describes facts or features that stand out, not a person's achievements.", fit: "successful"}
+  ]
+},
+
+"Ostensibly": {
+  gap: [
+    "He came round ___ to return a book, but stayed for dinner and asked about my sister twice.",
+    "The trip was ___ for research, although the only thing anyone studied was the wine list.",
+    "The two parties are ___ rivals, but they vote the same way on almost everything.",
+    "She took the ___ dull job in the archives so that she could photograph the secret files.",
+    "The player was rested, ___ with a tight hamstring, on the same day he fell out with the coach.",
+    "My flatmate was ___ working from home, yet somehow finished three seasons of a cooking show."
+  ],
+  right: [
+    "The fund was ostensibly set up to help widows, but most of the money went on a yacht.",
+    "Ostensibly the meeting was about parking, though everyone knew it was about Kevin.",
+    "They were ostensibly on a diet, which explained the wrappers hidden in the glovebox."
+  ],
+  wrong: [
+    {s: "He walked around ostensibly in a gold watch and fur coat, hoping to be noticed.", why: "Ostensibly means on the surface, often hiding the truth. It doesn't mean showing off.", fit: "ostentatiously"},
+    {s: "Water is ostensibly made of hydrogen and oxygen, as every school student knows.", why: "Ostensibly hints that the truth may be different. Here there's no doubt at all.", fit: "indisputably"},
+    {s: "If it rains on Saturday, we could ostensibly move the party inside.", why: "Ostensibly means apparently, not as a possible option.", fit: "potentially"}
+  ]
+},
+
+"Cogitate": {
+  gap: [
+    "I need to ___ on your offer over the weekend before I sign anything.",
+    "Dad retires to the shed to ___, and comes back an hour later with a plan for the drains.",
+    "The committee will ___ for another month before telling us what was obvious in March.",
+    "Long train journeys are perfect for anyone who likes to stare out of the window and ___.",
+    "The chess champion would ___ for forty minutes and then move a single pawn.",
+    "Don't just ___ about asking her out, Tim, she's moving to Canada on Friday."
+  ],
+  right: [
+    "He likes to cogitate in the bath, and has solved some of his best cases there.",
+    "The jury was sent home to cogitate on the evidence overnight.",
+    "Give me a minute to cogitate, because there must be an easier way to do this."
+  ],
+  wrong: [
+    {s: "The firm will cogitate its workers with an extra week's leave.", why: "To cogitate is to think hard, not to make up for something.", fit: "compensate"},
+    {s: "I didn't cogitate the time, and I missed my bus.", why: "To cogitate is to think deeply, not to be aware of something.", fit: "notice"},
+    {s: "Police will cogitate the suspect again in the morning.", why: "To cogitate is to think deeply, not to question someone.", fit: "interrogate"}
+  ]
+},
+
+"Vacillate": {
+  gap: [
+    "I ___ between the salmon and the steak every time, then panic and order the soup.",
+    "Leaders who ___ in a crisis lose the trust of everyone waiting for orders.",
+    "We ___ every year between camping and a resort, and by the time we choose, both are booked out.",
+    "Managers can't afford to ___ when a client wants a yes or no by five o'clock.",
+    "Selectors continue to ___ over the last spot, naming one player at breakfast and another by lunch.",
+    "Teenagers ___ between wanting a lift and wanting you to park three streets away."
+  ],
+  right: [
+    "She tends to vacillate over big purchases and has test-driven the same car four times.",
+    "Undecided voters often vacillate until they're standing in the booth.",
+    "He would vacillate for days over what to write in a birthday card."
+  ],
+  wrong: [
+    {s: "Make sure you vacillate the puppy before taking her to the park.", why: "To vacillate is to keep changing your mind, not to protect against disease.", fit: "vaccinate"},
+    {s: "The blades vacillate at 40 times a second, which is why the clippers buzz.", why: "To vacillate is to waver over a decision, not to shake quickly.", fit: "vibrate"},
+    {s: "Once the surgeon has made up her mind, she'll vacillate straight away.", why: "To vacillate is to dither. This surgeon does the opposite.", fit: "act"}
+  ]
+},
+
+"Obfuscate": {
+  gap: [
+    "Banks use pages of tiny print to ___ how much the loan will really cost.",
+    "Asked about the missing funds, the minister did his best to ___, talking for six minutes without an answer.",
+    "Our IT guy uses jargon to ___ the fact that he's just turned it off and on again.",
+    "The club tried to ___ the size of its debt by listing the stadium under three different names.",
+    "Airlines love to ___ the true price of a ticket, adding fees until the last click.",
+    "When I asked who'd eaten the cake, the kids tried to ___ with a long story about a raccoon."
+  ],
+  right: [
+    "The report seems designed to obfuscate who made the decision.",
+    "Good writers explain hard ideas, and bad ones obfuscate easy ones.",
+    "Some lawyers obfuscate on purpose, because confused juries rarely convict."
+  ],
+  wrong: [
+    {s: "Her storytelling was good enough to obfuscate the whole hall for two hours.", why: "Obfuscate means to confuse matters on purpose, not to hold people's attention.", fit: "captivate"},
+    {s: "Sorry to obfuscate you, but could I squeeze past to my seat?", why: "Obfuscate means to make information unclear, not to cause inconvenience.", fit: "trouble"},
+    {s: "The new traffic lights should obfuscate the number of accidents on this road.", why: "Obfuscate means to muddy the facts. That would hide the accidents, not prevent them.", fit: "reduce"}
+  ]
+},
+
+"Equivocation": {
+  gap: [
+    "\"Did you read my email or not?\" she snapped. \"I want a yes or a no, and no more ___.\"",
+    "After weeks of ___ about whether he'd run again, the senator finally gave a straight answer.",
+    "The surgeon told us without ___ that the leg could not be saved.",
+    "\"It was mostly fine\" is the kind of ___ you use when you've hated your friend's play.",
+    "The coach backed his captain without a trace of ___: \"She plays, full stop.\"",
+    "The travel company's reply was pure ___, full of phrases like \"subject to availability\" and \"in due course\"."
+  ],
+  right: [
+    "His equivocation about where he'd been that night made detectives suspicious.",
+    "The bill's wording leaves no room for equivocation.",
+    "We asked if our jobs were safe and got nothing but equivocation."
+  ],
+  wrong: [
+    {s: "The players are fighting for equivocation between men's and women's prize money.", why: "Equivocation is deliberate vagueness, not being treated the same.", fit: "equality"},
+    {s: "After much equivocation with her accountant, she decided to buy the house.", why: "Equivocation is being vague to mislead, not seeking advice.", fit: "consultation"},
+    {s: "His speech was a masterpiece of equivocation that moved the whole room to tears.", why: "Equivocation is slippery, unclear talk. It's a criticism, not praise for a great speaker.", fit: "eloquence"}
+  ]
+},
+
+"Prevarication": {
+  gap: [
+    "\"The dog ate it\" was the latest ___ in a term-long campaign to avoid handing in the essay.",
+    "After an hour of ___, the witness finally admitted that she'd been in the house all along.",
+    "His ___ about the dent lasted until I pointed out the matching paint on the letterbox.",
+    "The inquiry grew tired of the bank's ___, with each executive claiming to have forgotten the meeting.",
+    "I asked the coach if I was being dropped and got ten minutes of ___ about \"squad balance\".",
+    "The tour company's ___ over refunds went from \"a system error\" to \"a public holiday in Peru\"."
+  ],
+  right: [
+    "Her prevarication about her age began at forty and never stopped.",
+    "The senator was accused of prevarication after giving three versions of the same phone call.",
+    "There was no prevarication from the chef: he'd burnt it, and he was sorry."
+  ],
+  wrong: [
+    {s: "My essay was late through sheer prevarication, because I kept tidying my desk instead.", why: "Prevarication is dodging the truth, not putting things off.", fit: "procrastination"},
+    {s: "Sunscreen is the best prevarication against skin cancer.", why: "Prevarication is avoiding the truth, not stopping something from happening.", fit: "protection"},
+    {s: "His prevarication of the accounts put $2 million in his own pocket.", why: "Prevarication is evasive talk. Changing records to steal is a far bigger crime.", fit: "falsification"}
+  ]
+},
+
+"Aberration": {
+  gap: [
+    "Last week's 38-degree day was an ___, and we're back to jumpers and rain.",
+    "He'd never been late in nine years, so Tuesday was clearly an ___.",
+    "The team insists that the 7-nil loss was an ___ and not a sign of things to come.",
+    "One bad review among four hundred good ones is probably an ___, so we booked the hotel anyway.",
+    "Economists dismissed the sudden jump in prices as an ___ caused by the floods.",
+    "Her kindness to me that day was an ___, and by Monday she was back to slamming doors."
+  ],
+  right: [
+    "In a moment of aberration, he put the phone in the fridge and the milk in his bag.",
+    "Historians see the peaceful decade as an aberration in the region's violent past.",
+    "The scan showed a small aberration that turned out to be harmless."
+  ],
+  wrong: [
+    {s: "She has a real aberration for spiders and sleeps with the light on.", why: "An aberration is a departure from what's normal, not an intense dislike.", fit: "abhorrence"},
+    {s: "Use the aberration \"approx.\" to save space in the table.", why: "An aberration is something out of the ordinary, not a shortened word.", fit: "abbreviation"},
+    {s: "The floor needs a light aberration with sandpaper before you paint it.", why: "An aberration is a deviation from the norm, not rubbing a surface.", fit: "abrasion"}
+  ]
+},
+
+"Intransigence": {
+  gap: [
+    "The talks collapsed because of ___ on both sides, with neither willing to give up a single dollar.",
+    "Thanks to one neighbour's ___ over the fence, the whole street's renovation is on hold.",
+    "Management's ___ on weekend pay has led to a third strike this year.",
+    "My toddler's ___ on the subject of shoes meant that we missed the plane.",
+    "The player's ___ over his contract cost him the season: he wanted four years and wouldn't hear of three.",
+    "Faced with my flatmate's ___ about the heater, I bought a second jumper."
+  ],
+  right: [
+    "The ambassador blamed the other side's intransigence for the lack of a ceasefire.",
+    "His intransigence served him well in court but ruined him as a husband.",
+    "It took a new chairman to end years of intransigence over the merger."
+  ],
+  wrong: [
+    {s: "Because of the intransigence of fame, she saved every cent from her one hit song.", why: "Intransigence is refusing to compromise, not lasting only a short time.", fit: "transience"},
+    {s: "The player was suspended for a minor intransigence involving a late-night kebab.", why: "Intransigence is stubborn refusal to give ground, not breaking a rule.", fit: "transgression"},
+    {s: "I admire her intransigence in finishing the marathon with a broken toe.", why: "Intransigence is refusing to compromise with other people, not physical toughness.", fit: "grit"}
+  ]
+},
+
+"Inextricable": {
+  gap: [
+    "There's an ___ link between the town and its steelworks: if one goes, so does the other.",
+    "Over thirty years of business, the brothers' finances had become an ___ tangle.",
+    "Fishing nets had wrapped the whale in an ___ knot that took divers six hours to cut through.",
+    "The haka and the All Blacks are ___, and nobody can picture one without the other.",
+    "In Naples, food and family are so ___ that our walking tour ended at the guide's grandmother's table.",
+    "In her memoir, grief and humour are ___, and you're never sure which one is making you cry."
+  ],
+  right: [
+    "The fates of the two airlines are inextricable, since they share planes, pilots and debts.",
+    "In the south, music and religion are inextricable.",
+    "The roots had grown into an inextricable mass around the pipe."
+  ],
+  wrong: [
+    {s: "The patient's recovery was inextricable, and doctors are still at a loss to understand it.", why: "Inextricable means impossible to separate or untangle, not impossible to account for.", fit: "inexplicable"},
+    {s: "She has an inextricable appetite and is hungry again an hour after dinner.", why: "Inextricable means impossible to untangle, not impossible to satisfy.", fit: "insatiable"},
+    {s: "Your mistake was inextricable, and I'll never forgive you for it.", why: "Inextricable means impossible to separate, not too bad to forgive.", fit: "inexcusable"}
+  ]
+},
+
+"Superfluous": {
+  gap: [
+    "The boss had already emailed, called and texted, so the meeting was completely ___.",
+    "With a summer this hot, the heated pool was ___, and we never once switched it on.",
+    "An editor's job is to cut every ___ word, including, in this sentence, \"very\" and \"really\".",
+    "Two umpires and eleven cameras made the third official seem ___.",
+    "The guard waved us through without a glance, which made our folder of documents ___.",
+    "You've brought a salad to a barbecue at Con's place? Sweet, but ___."
+  ],
+  right: [
+    "Once the bridge opened, the ferry became superfluous.",
+    "She stripped the room of anything superfluous, leaving a bed and a lamp.",
+    "Further comment would be superfluous, since the pictures say it all."
+  ],
+  wrong: [
+    {s: "His superfluous knowledge of wine doesn't go beyond red and white.", why: "Superfluous means more than is needed, not shallow.", fit: "superficial"},
+    {s: "The team gave a superfluous performance and won by 60 points.", why: "Superfluous means unnecessary. It isn't praise.", fit: "superb"},
+    {s: "The river was superfluous after the storm and flooded the camping ground.", why: "Superfluous means not needed, not overflowing.", fit: "swollen"}
+  ]
+},
+
+"Expedient": {
+  gap: [
+    "Blaming the intern was ___, but everyone knew who had really lost the file.",
+    "The government found it ___ to drop the policy a week before the election.",
+    "It might be ___ to tell Nan you love the jumper, even if you never wear it.",
+    "The captain made the ___ choice to play for a draw, which got a point and a chorus of boos.",
+    "Cutting the safety course was an ___ way to save money, and it ended in a lawsuit.",
+    "Hitching a ride with a bridal party was the most ___ way out of Naples during the strike."
+  ],
+  right: [
+    "Politicians tend to support whichever side is politically expedient at the time.",
+    "He found it expedient to be out whenever the rent was due.",
+    "It was an expedient marriage that got her a visa and him a cook."
+  ],
+  wrong: [
+    {s: "Please send the parcel by expedient post, because I need it by tomorrow.", why: "Expedient means convenient, though perhaps not principled. It doesn't mean fast.", fit: "express"},
+    {s: "She's an expedient sailor who's been around the world three times.", why: "Expedient means convenient or self-serving, not having done something often.", fit: "experienced"},
+    {s: "Refusing the bribe was the expedient thing to do, even though it cost her the job.", why: "Expedient is the easy way out. This was the hard, right choice.", fit: "honourable"}
+  ]
+},
+
+"Expediency": {
+  gap: [
+    "He voted for the bill out of political ___, not because he believed a word of it.",
+    "The school chose ___ over fairness and punished the whole class instead of finding the culprit.",
+    "Their merger was a matter of ___: neither firm liked the other, but both needed the cash.",
+    "Picking the sponsor's son was pure ___: he wasn't good enough, but the club needed the money.",
+    "Friendships built on ___ don't survive a house move, especially one with a piano.",
+    "For the sake of ___ we skipped the queue by pretending to be with the school group, and I'm not proud of it."
+  ],
+  right: [
+    "History will judge whether the treaty was wisdom or mere expediency.",
+    "Expediency won the day, and the safety checks were quietly dropped.",
+    "She refused to put expediency ahead of her principles and resigned."
+  ],
+  wrong: [
+    {s: "Our polar expediency leaves in March with six dogs and a cook.", why: "Expediency is choosing what's convenient over what's right, not a journey.", fit: "expedition"},
+    {s: "Thank you for the expediency of your reply. It came in under a minute!", why: "Expediency is putting convenience before principle, not being fast.", fit: "speed"},
+    {s: "Her honesty and expediency make her the most trusted judge in the country.", why: "Expediency is a lack of principle, so it can't sit beside honesty as a virtue.", fit: "integrity"}
+  ]
+},
+
+"Probity": {
+  gap: [
+    "After the bribery scandal, the council hired an outsider of known ___ to run its finances.",
+    "The treasurer's ___ was never in doubt: she once drove back to the shop to return ten cents.",
+    "Judges must show complete ___, which is why she refused even a free coffee.",
+    "A referee's ___ matters more than his fitness, and this one had just bought a very nice car.",
+    "My uncle has all the ___ of a used-car salesman, so count your change.",
+    "We trusted our guide's ___ enough to hand over the whole group's cash, and he brought back every receipt."
+  ],
+  right: [
+    "The bank spent years rebuilding its reputation for probity.",
+    "An audit confirmed the probity of the charity's accounts.",
+    "She was a public servant of great probity who never took so much as a pen home."
+  ],
+  wrong: [
+    {s: "There's a high probity of rain on Saturday, so we've hired a tent.", why: "Probity is honesty and integrity, not how likely something is.", fit: "probability"},
+    {s: "The journalist's probity went too far when she went through the family's bins.", why: "Probity is moral uprightness, not digging into private matters.", fit: "prying"},
+    {s: "He showed probity by leaving ten minutes early to beat the traffic.", why: "Probity is strict honesty, not planning sensibly.", fit: "prudence"}
+  ]
+},
+
+"Sagacious": {
+  gap: [
+    "Her grandfather gave her one ___ piece of advice: never buy a boat.",
+    "The ___ old coach said nothing at half-time except \"Kick it to Mia\", and they won by ten.",
+    "A ___ investor, he sold everything the month before the crash.",
+    "We relied on our ___ skipper, who took one look at the clouds and turned for home.",
+    "The village elder was so ___ that couples walked for two days to have her settle an argument.",
+    "My most ___ friend listened to the whole saga, sipped her tea and said, \"You already know, don't you?\""
+  ],
+  right: [
+    "It was a sagacious decision to rent for a year before buying.",
+    "The owl is always shown as sagacious, although it's really not very bright.",
+    "He offered a few sagacious words about patience and then went back to his fishing."
+  ],
+  wrong: [
+    {s: "The teenager gave a sagacious reply and got herself a detention.", why: "Sagacious means wise, not rude and cheeky.", fit: "sassy"},
+    {s: "Firefighters made a sagacious dash into the flames to save the cat.", why: "Sagacious means wise and thoughtful, not brave.", fit: "courageous"},
+    {s: "She's sagacious about her age and changes the subject whenever it comes up.", why: "Sagacious means wise, not unwilling to share.", fit: "secretive"}
+  ]
+},
+
+"Banal": {
+  gap: [
+    "The conversation was so ___ that we'd covered the weather twice and were moving on to bins.",
+    "Her lyrics are ___, rhyming \"heart\" with \"apart\" and \"fire\" with \"desire\".",
+    "The coach's quotes were as ___ as ever: one week at a time, full credit to the boys.",
+    "The award for the most ___ travel photo goes to my brother, for his shot of a hotel kettle.",
+    "The chief executive's speech was a string of ___ slogans like \"Together we can\" and \"Dream big\".",
+    "Most crime turns out to be ___: no masterminds, just somebody who wanted a television."
+  ],
+  right: [
+    "I was hoping for wisdom from the guru and got a banal remark about drinking more water.",
+    "The plot is banal, but the acting nearly saves it.",
+    "He has a talent for making the most banal errand sound like an adventure."
+  ],
+  wrong: [
+    {s: "The smell from the drains was so banal that we had to shut every window.", why: "Banal means boringly ordinary, not disgusting.", fit: "foul"},
+    {s: "Sorry for the banal question, but when did your husband die?", why: "Banal means dull and obvious. A painful question is not that.", fit: "intrusive"},
+    {s: "It's a banal and friendly dog that wouldn't hurt a fly.", why: "Banal means unoriginal, not harmless.", fit: "benign"}
+  ]
+},
+
+"Eponymous": {
+  gap: [
+    "At Gino's, the ___ owner still makes the pasta himself every morning.",
+    "Jane Eyre's ___ heroine starts out as an unwanted orphan.",
+    "The band's ___ first album had their name on the front and not much else.",
+    "Few visitors to Mount Cook know anything about its ___ captain.",
+    "Dr Alzheimer first described the ___ disease in 1906.",
+    "I've finally met the ___ Dave of Dave's Discount Tyres, and he drives on bald ones."
+  ],
+  right: [
+    "The eponymous hero of \"Shrek\" is an ogre who wants to be left alone.",
+    "She sold the eponymous fashion label but had to keep her own name off her next one.",
+    "Adidas takes its name from its eponymous founder, Adi Dassler."
+  ],
+  wrong: [
+    {s: "The author chose to remain eponymous, so nobody knows who wrote the letters.", why: "Eponymous means giving your name to something, which is the opposite of hiding it.", fit: "anonymous"},
+    {s: "\"Big\" and \"large\" are eponymous, so you can use either one.", why: "Eponymous is about naming something after someone, not words with the same meaning.", fit: "synonymous"},
+    {s: "The eponymous dinner is held at the same pub every year on the first Friday in May.", why: "Eponymous means named after a person, not happening once a year.", fit: "annual"}
+  ]
+},
+
+"Indispensable": {
+  gap: [
+    "A head torch is ___ on this hike, because half of it is through a tunnel.",
+    "Mai has become so ___ to the office that when she went on leave nobody could open the safe.",
+    "The Red Cross says clean water is ___, and without it the camp will have to close within days.",
+    "She's the one truly ___ player in the side, and they haven't won a game without her.",
+    "Google Translate proved ___ in rural Hungary, where my four words of German got us nowhere.",
+    "For a flat with no lift, a friend with strong arms is ___."
+  ],
+  right: [
+    "Sleep is indispensable to learning, which is bad news for students who cram all night.",
+    "Her notes were indispensable when we had to rebuild the recipe from scratch.",
+    "No one is indispensable, as he found out when they replaced him in a week."
+  ],
+  wrong: [
+    {s: "The plates are indispensable, so just throw them in the bin after the party.", why: "Indispensable means you can't do without it, not that it's meant to be thrown away.", fit: "disposable"},
+    {s: "My cushions are indispensable and really finish off the room.", why: "Indispensable means absolutely necessary, not just nice to have.", fit: "decorative"},
+    {s: "It's indispensable that the sun will rise tomorrow.", why: "Indispensable means essential, not certain to happen.", fit: "inevitable"}
+  ]
+},
+
+"Supposition": {
+  gap: [
+    "Police warned that the kidnapping theory was pure ___, as they hadn't found a shred of evidence.",
+    "The whole budget rests on the ___ that sales will double, and nobody has asked what happens if they don't.",
+    "I'd packed for the beach on the ___ that Portugal would be warm in March.",
+    "My ___ that the blue cheese was meant to be blue turned out to be half right.",
+    "The bookies' odds were based on the ___ that the champion would be fit, and she wasn't.",
+    "I worked on the ___ that Tom had told Jess, and that's how I ruined the surprise."
+  ],
+  right: [
+    "His theory is clever, but it's built on one supposition after another.",
+    "Let's start from the supposition that everyone here is telling the truth.",
+    "That's only supposition, and the coroner will want facts."
+  ],
+  wrong: [
+    {s: "The villagers' supposition to the new mine has delayed it by years.", why: "A supposition is an assumption, not being against something.", fit: "opposition"},
+    {s: "After the chemist's tests, it's a supposition that the water is unsafe.", why: "A supposition is something you assume without proof. Tests have settled this.", fit: "fact"},
+    {s: "He's in a good supposition to win, with a two-minute lead.", why: "A supposition is an assumption, not where you stand.", fit: "position"}
+  ]
+},
+
+"Notwithstanding": {
+  gap: [
+    "She drew a crowd of two thousand, the pouring rain ___.",
+    "The flight was a joy, the screaming baby in row twelve ___.",
+    "The company kept clearing the forest, three court orders ___.",
+    "Their friendship survived, a few loud arguments ___.",
+    "He outran defenders half his age, two dodgy knees ___.",
+    "I like working here, the broken air conditioning ___."
+  ],
+  right: [
+    "Notwithstanding the cost, the council voted to rebuild the pier.",
+    "It's a wonderful book, one or two slow chapters notwithstanding.",
+    "Notwithstanding anything in clause 4, the tenant may keep a goldfish."
+  ],
+  wrong: [
+    {s: "Notwithstanding the heavy rain, the match was called off.", why: "Notwithstanding means in spite of. The rain is the reason here, not an obstacle that was overcome.", fit: "Owing to"},
+    {s: "The old bridge is notwithstanding, and it will need to be replaced.", why: "Notwithstanding means in spite of something, not unable to bear weight.", fit: "unstable"},
+    {s: "Notwithstanding your kindness, I'd never have found my way home.", why: "Notwithstanding means in spite of, but the kindness is what made the difference.", fit: "Without"}
+  ]
 }
 
 };
