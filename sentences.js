@@ -1,19 +1,19 @@
-// Sentences for "Fill the gap" and "Right or wrong?".
-// The word must match its entry in index.html exactly. A word with no entry here only appears in multiple choice.
-//   gap:   6 sentences, with ___ where the word goes
-//   right: 3 sentences that use the word correctly
-//   wrong: 3 sentences that misuse it. s = sentence, why = what's wrong, fit = a word that would work instead
+// Sentences for each word, used by "Right or wrong?" and as examples after you answer.
+// The word must match its entry in index.html exactly. A word with no entry here isn't used in Right or wrong?.
+//   examples: 6 sentences that use the word correctly, only ever shown as examples
+//   right:    3 sentences that use the word correctly
+//   wrong:    3 sentences that misuse it. s = sentence, why = what's wrong, fit = a word that would work instead
 // Add new sentences to the end of a list: the game remembers which ones you've seen by their position.
 const SENTENCES = {
 
 "Interminable": {
-  gap: [
-    "The Monday budget meeting felt ___; by the third hour, two people had stopped pretending to take notes.",
-    "After an ___ wait on the tarmac in Dubai, even the cabin crew had run out of apologies.",
-    "The inquiry has been ___, with a fifth extension announced this week and still no report in sight.",
-    "I sat through ___ hold music before the bank told me I'd rung the wrong department.",
-    "That last over seemed ___: two no-balls, three reviews and a batter who kept retying his shoelaces.",
-    "Putting the bunk bed together turned into an ___ hunt for one missing screw."
+  examples: [
+    "The Monday budget meeting felt interminable; by the third hour, two people had stopped pretending to take notes.",
+    "After an interminable wait on the tarmac in Dubai, even the cabin crew had run out of apologies.",
+    "The inquiry has been interminable, with a fifth extension announced this week and still no report in sight.",
+    "I sat through interminable hold music before the bank told me I'd rung the wrong department.",
+    "That last over seemed interminable: two no-balls, three reviews and a batter who kept retying his shoelaces.",
+    "Putting the bunk bed together turned into an interminable hunt for one missing screw."
   ],
   right: [
     "The best man's speech was so interminable that the caterers started clearing the tables around him.",
@@ -28,13 +28,13 @@ const SENTENCES = {
 },
 
 "Languid": {
-  gap: [
-    "By mid-afternoon the heat in Broome had made everyone ___, and even the dogs barely lifted their heads as we passed.",
-    "Her run-up looks almost ___, so batters are always shocked by how fast the ball arrives.",
-    "Priya gave us a ___ wave from the hammock and made no attempt to get up.",
-    "The singer slowed the old disco hit right down and turned it into a ___, late-night ballad.",
-    "It was one of those ___ Sundays when breakfast drifts into lunch and nobody gets dressed.",
-    "A ___ mood settles over the office the week before Christmas, when emails take three days and lunches take three hours."
+  examples: [
+    "By mid-afternoon the heat in Broome had made everyone languid, and even the dogs barely lifted their heads as we passed.",
+    "Her run-up looks almost languid, so batters are always shocked by how fast the ball arrives.",
+    "Priya gave us a languid wave from the hammock and made no attempt to get up.",
+    "The singer slowed the old disco hit right down and turned it into a languid, late-night ballad.",
+    "It was one of those languid Sundays when breakfast drifts into lunch and nobody gets dressed.",
+    "A languid mood settles over the office the week before Christmas, when emails take three days and lunches take three hours."
   ],
   right: [
     "She was still languid a week after the flu, and had to rest halfway up the stairs.",
@@ -49,13 +49,13 @@ const SENTENCES = {
 },
 
 "Lugubrious": {
-  gap: [
-    "Our basset hound has such a ___ face that strangers stop to ask whether he's all right.",
-    "Greg announced the new parking policy in such a ___ voice that half the office thought someone had died.",
-    "The pub's piano player kept choosing ___ ballads until someone begged for a bit of ABBA.",
-    "After a ninth straight loss, the coach gave a ___ press conference that sounded more like a eulogy.",
-    "The treasurer's ___ speech about the economy left even her own side reaching for a stiff drink.",
-    "Our guide at the old prison had a ___ manner, sighing before every date as if he'd known the inmates personally."
+  examples: [
+    "Our basset hound has such a lugubrious face that strangers stop to ask whether he's all right.",
+    "Greg announced the new parking policy in such a lugubrious voice that half the office thought someone had died.",
+    "The pub's piano player kept choosing lugubrious ballads until someone begged for a bit of ABBA.",
+    "After a ninth straight loss, the coach gave a lugubrious press conference that sounded more like a eulogy.",
+    "The treasurer's lugubrious speech about the economy left even her own side reaching for a stiff drink.",
+    "Our guide at the old prison had a lugubrious manner, sighing before every date as if he'd known the inmates personally."
   ],
   right: [
     "He played the undertaker with a lugubrious drawl that somehow got the biggest laughs of the night.",
@@ -70,13 +70,13 @@ const SENTENCES = {
 },
 
 "Bereft": {
-  gap: [
-    "When the final episode ended I felt oddly ___, as if a group of friends had moved overseas.",
-    "With the bank, the bakery and the post office all gone, the main street looks ___ of life.",
-    "Down by 40 at half-time, the team looked ___ of ideas and kept kicking the ball straight back.",
-    "Mum was ___ when the last of us left home, and rang every night for a month.",
-    "Losing Anika to a rival firm left the design team ___, and nobody has the heart to clear her desk.",
-    "We reached the campsite after dark and found it ___ of showers, signal and any sign of other people."
+  examples: [
+    "When the final episode ended I felt oddly bereft, as if a group of friends had moved overseas.",
+    "With the bank, the bakery and the post office all gone, the main street looks bereft of life.",
+    "Down by 40 at half-time, the team looked bereft of ideas and kept kicking the ball straight back.",
+    "Mum was bereft when the last of us left home, and rang every night for a month.",
+    "Losing Anika to a rival firm left the design team bereft, and nobody has the heart to clear her desk.",
+    "We reached the campsite after dark and found it bereft of showers, signal and any sign of other people."
   ],
   right: [
     "The old dog seemed bereft after his companion died, and slept beside the empty basket.",
@@ -91,13 +91,13 @@ const SENTENCES = {
 },
 
 "Ineffable": {
-  gap: [
-    "Standing beside Milford Sound at dawn, I felt an ___ calm that none of my photos come close to capturing.",
-    "There's an ___ joy in hearing your baby laugh for the first time, and most parents give up trying to explain it.",
-    "Critics have spent decades trying to pin down the ___ quality in her voice that makes a room go silent.",
-    "Ask any fan about that penalty shoot-out and they'll start a sentence, then shake their head, because the relief was ___.",
-    "Nonna's ragu has some ___ magic to it; we've copied the recipe exactly and can't say what's missing.",
-    "Some workplaces have an ___ sense of ease about them, and no consultant has ever managed to put it in a report."
+  examples: [
+    "Standing beside Milford Sound at dawn, I felt an ineffable calm that none of my photos come close to capturing.",
+    "There's an ineffable joy in hearing your baby laugh for the first time, and most parents give up trying to explain it.",
+    "Critics have spent decades trying to pin down the ineffable quality in her voice that makes a room go silent.",
+    "Ask any fan about that penalty shoot-out and they'll start a sentence, then shake their head, because the relief was ineffable.",
+    "Nonna's ragu has some ineffable magic to it; we've copied the recipe exactly and can't say what's missing.",
+    "Some workplaces have an ineffable sense of ease about them, and no consultant has ever managed to put it in a report."
   ],
   right: [
     "He stood at the graveside, full of an ineffable sadness.",
@@ -112,13 +112,13 @@ const SENTENCES = {
 },
 
 "Exultant": {
-  gap: [
-    "The ___ crowd poured onto the field at full-time, and someone made off with a corner flag.",
-    "Mei came out of the client pitch ___, punched the air in the lift and rang her mum from the foyer.",
-    "The independent gave an ___ victory speech to a hall full of volunteers in tears and party hats.",
-    "My daughter let out an ___ shriek when she finally rode to the end of the driveway without wobbling.",
-    "We were sweaty, blistered and ___ when we reached the summit and saw the whole coast laid out below.",
-    "After six years of coming last, our trivia team was ___, and we carried the meat tray home like the World Cup."
+  examples: [
+    "The exultant crowd poured onto the field at full-time, and someone made off with a corner flag.",
+    "Mei came out of the client pitch exultant, punched the air in the lift and rang her mum from the foyer.",
+    "The independent gave an exultant victory speech to a hall full of volunteers in tears and party hats.",
+    "My daughter let out an exultant shriek when she finally rode to the end of the driveway without wobbling.",
+    "We were sweaty, blistered and exultant when we reached the summit and saw the whole coast laid out below.",
+    "After six years of coming last, our trivia team was exultant, and we carried the meat tray home like the World Cup."
   ],
   right: [
     "'I passed!' came the exultant text, followed by about forty exclamation marks.",
@@ -133,13 +133,13 @@ const SENTENCES = {
 },
 
 "Enraptured": {
-  gap: [
-    "The children sat ___ through the whole puppet show, and not one of them asked for a snack.",
-    "We stood ___ as the southern lights rippled overhead, forgetting how cold our feet were.",
-    "Nobody touched their phone during her keynote; the whole conference was ___.",
-    "Sam has been ___ by the new baby since the first cuddle, and can talk about nothing else.",
-    "Visitors have been so ___ by the penguin chicks that the zoo has extended its opening hours.",
-    "Even people who can't stand tennis were ___ by that final, which finished at 2 am with half the country still watching."
+  examples: [
+    "The children sat enraptured through the whole puppet show, and not one of them asked for a snack.",
+    "We stood enraptured as the southern lights rippled overhead, forgetting how cold our feet were.",
+    "Nobody touched their phone during her keynote; the whole conference was enraptured.",
+    "Sam has been enraptured by the new baby since the first cuddle, and can talk about nothing else.",
+    "Visitors have been so enraptured by the penguin chicks that the zoo has extended its opening hours.",
+    "Even people who can't stand tennis were enraptured by that final, which finished at 2 am with half the country still watching."
   ],
   right: [
     "I found Grandad enraptured by a video about restoring old tractors, his tea stone cold beside him.",
@@ -154,13 +154,13 @@ const SENTENCES = {
 },
 
 "Malaise": {
-  gap: [
-    "Economists blame the country's ___ on flat wages, high rents and a general sense that nothing is improving.",
-    "It started as a general ___, nothing I could point to, and by Thursday I was in bed with a fever.",
-    "Nobody has resigned yet, but there's a ___ in the office that free pizza isn't going to fix.",
-    "The club's ___ runs deeper than one bad season: crowds are down, sponsors are drifting and the players look flat.",
-    "Three months into backpacking, a strange ___ set in, and not even another waterfall could lift it.",
-    "A kind of Sunday-night ___ creeps up on me around six o'clock, before I've even thought about Monday."
+  examples: [
+    "Economists blame the country's malaise on flat wages, high rents and a general sense that nothing is improving.",
+    "It started as a general malaise, nothing I could point to, and by Thursday I was in bed with a fever.",
+    "Nobody has resigned yet, but there's a malaise in the office that free pizza isn't going to fix.",
+    "The club's malaise runs deeper than one bad season: crowds are down, sponsors are drifting and the players look flat.",
+    "Three months into backpacking, a strange malaise set in, and not even another waterfall could lift it.",
+    "A kind of Sunday-night malaise creeps up on me around six o'clock, before I've even thought about Monday."
   ],
   right: [
     "Her latest novel captures the malaise of young people who did everything right and still can't afford a home.",
@@ -175,13 +175,13 @@ const SENTENCES = {
 },
 
 "Consternation": {
-  gap: [
-    "To our ___, the hotel had no record of the booking and every other room in town was taken.",
-    "The email ordering everyone back to the office five days a week caused ___ on every floor.",
-    "There was ___ among commuters this morning when the last express ferry left twenty minutes early.",
-    "The captain's decision to drop himself for the grand final caused ___ among fans.",
-    "Much to the ___ of the bridesmaids, the cake arrived with another couple's names on it.",
-    "I watched in ___ as my phone slid off the jetty and sank."
+  examples: [
+    "To our consternation, the hotel had no record of the booking and every other room in town was taken.",
+    "The email ordering everyone back to the office five days a week caused consternation on every floor.",
+    "There was consternation among commuters this morning when the last express ferry left twenty minutes early.",
+    "The captain's decision to drop himself for the grand final caused consternation among fans.",
+    "Much to the consternation of the bridesmaids, the cake arrived with another couple's names on it.",
+    "I watched in consternation as my phone slid off the jetty and sank."
   ],
   right: [
     "The plan to close the local pool was met with consternation, and 300 people turned up to the council meeting.",
@@ -196,13 +196,13 @@ const SENTENCES = {
 },
 
 "Ignominy": {
-  gap: [
-    "The former champions suffered the ___ of losing 6–0 at home to a side that had only just been promoted.",
-    "The senator resigned in ___ after the expenses scandal, leaving by the back door to avoid the cameras.",
-    "In a single week he went from Employee of the Year to the ___ of being walked out by security.",
-    "Nothing compares with the ___ of your suitcase bursting open on the baggage carousel while 200 people watch.",
-    "My friends will never let me forget the ___ of being knocked out of the chilli-eating contest by my own grandmother.",
-    "I had the ___ of my card being declined for a $4 coffee, with half the street queued up behind me."
+  examples: [
+    "The former champions suffered the ignominy of losing 6–0 at home to a side that had only just been promoted.",
+    "The senator resigned in ignominy after the expenses scandal, leaving by the back door to avoid the cameras.",
+    "In a single week he went from Employee of the Year to the ignominy of being walked out by security.",
+    "Nothing compares with the ignominy of your suitcase bursting open on the baggage carousel while 200 people watch.",
+    "My friends will never let me forget the ignominy of being knocked out of the chilli-eating contest by my own grandmother.",
+    "I had the ignominy of my card being declined for a $4 coffee, with half the street queued up behind me."
   ],
   right: [
     "The tech founder's story ended in ignominy, with the company bankrupt and its name a punchline.",
@@ -217,13 +217,13 @@ const SENTENCES = {
 },
 
 "Compunction": {
-  gap: [
-    "He felt no ___ about reading his sister's diary, and even corrected her spelling.",
-    "The company cut 200 jobs the week before Christmas without a flicker of ___.",
-    "She has no ___ about taking the last slice, even when you're clearly reaching for it.",
-    "The striker dived in the box, won the penalty and showed not the slightest ___ in the interview afterwards.",
-    "Backpackers on that route will pocket the hostel's cutlery without ___ and call it a souvenir.",
-    "I had a twinge of ___ about cancelling on Dave, but it was raining and I was already in my pyjamas."
+  examples: [
+    "He felt no compunction about reading his sister's diary, and even corrected her spelling.",
+    "The company cut 200 jobs the week before Christmas without a flicker of compunction.",
+    "She has no compunction about taking the last slice, even when you're clearly reaching for it.",
+    "The striker dived in the box, won the penalty and showed not the slightest compunction in the interview afterwards.",
+    "Backpackers on that route will pocket the hostel's cutlery without compunction and call it a souvenir.",
+    "I had a twinge of compunction about cancelling on Dave, but it was raining and I was already in my pyjamas."
   ],
   right: [
     "The landlord raised the rent by $150 a week without compunction.",
@@ -238,13 +238,13 @@ const SENTENCES = {
 },
 
 "Insouciance": {
-  gap: [
-    "He strolled into the exam twenty minutes late with the ___ of someone who'd already seen the answers.",
-    "With typical ___, she booked a one-way ticket to Peru and packed the night before.",
-    "The teenager batted without a helmet against the quicks, and his ___ drove his mother up the wall.",
-    "The minister's breezy ___ about the flood warnings looked terrible once the river broke its banks.",
-    "I envy the ___ of cats, who will knock a glass off the bench while looking you in the eye.",
-    "The audit was due in an hour, but Theo ate his sandwich with complete ___ while the rest of us panicked."
+  examples: [
+    "He strolled into the exam twenty minutes late with the insouciance of someone who'd already seen the answers.",
+    "With typical insouciance, she booked a one-way ticket to Peru and packed the night before.",
+    "The teenager batted without a helmet against the quicks, and his insouciance drove his mother up the wall.",
+    "The minister's breezy insouciance about the flood warnings looked terrible once the river broke its banks.",
+    "I envy the insouciance of cats, who will knock a glass off the bench while looking you in the eye.",
+    "The audit was due in an hour, but Theo ate his sandwich with complete insouciance while the rest of us panicked."
   ],
   right: [
     "Her insouciance on stage hides the fact that she throws up before every show.",
@@ -259,13 +259,13 @@ const SENTENCES = {
 },
 
 "Vertiginous": {
-  gap: [
-    "The cable car climbs at a ___ angle, and half the passengers ride it with their eyes shut.",
-    "House prices have risen at such a ___ rate that first-home buyers feel sick just looking at the listings.",
-    "She took the stage in ___ heels and somehow danced for two hours without falling off them.",
-    "From the back row of the grandstand the drop is so ___ that I gripped the seat in front through every try.",
-    "The start-up went from six staff to six hundred in a year, a ___ climb that left everyone's head spinning.",
-    "Cleaning the gutters is fine until you look down from that ___ top rung."
+  examples: [
+    "The cable car climbs at a vertiginous angle, and half the passengers ride it with their eyes shut.",
+    "House prices have risen at such a vertiginous rate that first-home buyers feel sick just looking at the listings.",
+    "She took the stage in vertiginous heels and somehow danced for two hours without falling off them.",
+    "From the back row of the grandstand the drop is so vertiginous that I gripped the seat in front through every try.",
+    "The start-up went from six staff to six hundred in a year, a vertiginous climb that left everyone's head spinning.",
+    "Cleaning the gutters is fine until you look down from that vertiginous top rung."
   ],
   right: [
     "The path narrows to a vertiginous ledge with the sea crashing 200 metres below.",
@@ -280,13 +280,13 @@ const SENTENCES = {
 },
 
 "Funereal": {
-  gap: [
-    "Traffic crawled over the bridge at a ___ pace, as if we were all following a hearse.",
-    "The office has been ___ since the redundancies, with everyone dressed in black and nobody saying a word.",
-    "She turned up to the baby shower in such ___ black that my aunt quietly asked who had died.",
-    "After the cup upset, the home dressing room was ___: heads bowed, no music, just the sound of tape coming off.",
-    "Our hotel in Transylvania had heavy purple drapes, lilies and dim lamps, and the whole effect was ___.",
-    "The newsreader put on his ___ voice, and we knew before he said it that the Queen was gone."
+  examples: [
+    "Traffic crawled over the bridge at a funereal pace, as if we were all following a hearse.",
+    "The office has been funereal since the redundancies, with everyone dressed in black and nobody saying a word.",
+    "She turned up to the baby shower in such funereal black that my aunt quietly asked who had died.",
+    "After the cup upset, the home dressing room was funereal: heads bowed, no music, just the sound of tape coming off.",
+    "Our hotel in Transylvania had heavy purple drapes, lilies and dim lamps, and the whole effect was funereal.",
+    "The newsreader put on his funereal voice, and we knew before he said it that the Queen was gone."
   ],
   right: [
     "They served the birthday cake in such funereal silence that I nearly offered my condolences.",
@@ -301,13 +301,13 @@ const SENTENCES = {
 },
 
 "Sombre": {
-  gap: [
-    "The mood in Parliament was ___ as members stood for a minute's silence for the victims.",
-    "She wore a ___ navy suit to the hearing and left the bright earrings at home.",
-    "The dawn service was a ___ start to the day, with only the bugle breaking the quiet.",
-    "It was a ___ team meeting: two projects cancelled, and a reminder that the counselling line is open.",
-    "There was a ___ guard of honour before kick-off for the club's former captain, who died on Tuesday.",
-    "We laughed all the way through Berlin until the memorial, when the whole bus turned ___ and thoughtful."
+  examples: [
+    "The mood in Parliament was sombre as members stood for a minute's silence for the victims.",
+    "She wore a sombre navy suit to the hearing and left the bright earrings at home.",
+    "The dawn service was a sombre start to the day, with only the bugle breaking the quiet.",
+    "It was a sombre team meeting: two projects cancelled, and a reminder that the counselling line is open.",
+    "There was a sombre guard of honour before kick-off for the club's former captain, who died on Tuesday.",
+    "We laughed all the way through Berlin until the memorial, when the whole bus turned sombre and thoughtful."
   ],
   right: [
     "The doctor's sombre expression told us the news before she sat down.",
@@ -322,13 +322,13 @@ const SENTENCES = {
 },
 
 "Macabre": {
-  gap: [
-    "The museum's most ___ exhibit is a row of shrunken heads, and it's always the busiest.",
-    "He has a ___ hobby: he collects old photographs of people posing with their dead relatives.",
-    "Police described the scene as ___, with mannequins dressed in the missing man's clothes.",
-    "Our ghost tour guide told one ___ story after another about the hangings in the town square.",
-    "For her Halloween party she made a ___ cake shaped like a severed hand, and nobody wanted a finger.",
-    "The stadium was built over an old plague pit, and that ___ fact comes up every time the home side loses."
+  examples: [
+    "The museum's most macabre exhibit is a row of shrunken heads, and it's always the busiest.",
+    "He has a macabre hobby: he collects old photographs of people posing with their dead relatives.",
+    "Police described the scene as macabre, with mannequins dressed in the missing man's clothes.",
+    "Our ghost tour guide told one macabre story after another about the hangings in the town square.",
+    "For her Halloween party she made a macabre cake shaped like a severed hand, and nobody wanted a finger.",
+    "The stadium was built over an old plague pit, and that macabre fact comes up every time the home side loses."
   ],
   right: [
     "Her short stories have a macabre streak, and someone usually ends up under the floorboards.",
@@ -343,13 +343,13 @@ const SENTENCES = {
 },
 
 "Lurid": {
-  gap: [
-    "The tabloid ran a ___ account of the affair, complete with hotel receipts and blurry photos.",
-    "The paperback had a ___ cover with a screaming woman, a dripping knife and a title in red capitals.",
-    "Everyone at the barbecue wanted the ___ details of the divorce, and Trish was happy to supply them.",
-    "The trial produced weeks of ___ headlines about drugs, yachts and a missing heiress.",
-    "The new away kit is a ___ orange and lime, and you can probably see it from space.",
-    "The taxi driver filled the trip from the airport with ___ tales of crimes committed on every corner."
+  examples: [
+    "The tabloid ran a lurid account of the affair, complete with hotel receipts and blurry photos.",
+    "The paperback had a lurid cover with a screaming woman, a dripping knife and a title in red capitals.",
+    "Everyone at the barbecue wanted the lurid details of the divorce, and Trish was happy to supply them.",
+    "The trial produced weeks of lurid headlines about drugs, yachts and a missing heiress.",
+    "The new away kit is a lurid orange and lime, and you can probably see it from space.",
+    "The taxi driver filled the trip from the airport with lurid tales of crimes committed on every corner."
   ],
   right: [
     "The podcast avoids the lurid side of the murders and concentrates on the police failures.",
@@ -364,13 +364,13 @@ const SENTENCES = {
 },
 
 "Saturnine": {
-  gap: [
-    "The detective is a ___ loner with heavy brows who hasn't smiled since the first season.",
-    "Our ___ neighbour answers every cheerful hello with a scowl and goes back to his hedge.",
-    "The new coach is a ___ figure on the sideline, arms folded and glowering even when we're winning.",
-    "She'd expected a jolly tour guide and got a ___ man in a long coat who stared out the window between stops.",
-    "The prime minister's ___ portrait glares down at visitors as if they've tracked mud in.",
-    "Our accountant is so ___ that the one time he laughed, somebody put it in the minutes."
+  examples: [
+    "The detective is a saturnine loner with heavy brows who hasn't smiled since the first season.",
+    "Our saturnine neighbour answers every cheerful hello with a scowl and goes back to his hedge.",
+    "The new coach is a saturnine figure on the sideline, arms folded and glowering even when we're winning.",
+    "She'd expected a jolly tour guide and got a saturnine man in a long coat who stared out the window between stops.",
+    "The prime minister's saturnine portrait glares down at visitors as if they've tracked mud in.",
+    "Our accountant is so saturnine that the one time he laughed, somebody put it in the minutes."
   ],
   right: [
     "Actors with saturnine good looks tend to get cast as villains and vampires.",
@@ -385,13 +385,13 @@ const SENTENCES = {
 },
 
 "Supine": {
-  gap: [
-    "The physio had me lie ___ on the mat and lift one knee at a time towards the ceiling.",
-    "Critics accused the board of being ___, nodding through every pay rise the chief executive asked for.",
-    "I found him ___ on the trampoline at noon, counting clouds and ignoring the lawnmower.",
-    "We spent our last day in Fiji ___ on the sand with hats over our faces.",
-    "Opposition MPs were so ___ that the bill passed in an afternoon without a single question.",
-    "The keeper lay ___ in the goalmouth, staring at the sky while the other side celebrated."
+  examples: [
+    "The physio had me lie supine on the mat and lift one knee at a time towards the ceiling.",
+    "Critics accused the board of being supine, nodding through every pay rise the chief executive asked for.",
+    "I found him supine on the trampoline at noon, counting clouds and ignoring the lawnmower.",
+    "We spent our last day in Fiji supine on the sand with hats over our faces.",
+    "Opposition MPs were so supine that the bill passed in an afternoon without a single question.",
+    "The keeper lay supine in the goalmouth, staring at the sky while the other side celebrated."
   ],
   right: [
     "Babies should be put to sleep supine, with nothing loose in the cot.",
@@ -406,13 +406,13 @@ const SENTENCES = {
 },
 
 "Austere": {
-  gap: [
-    "The monks' rooms are ___: a bed, a chair, a hook on the wall and nothing else.",
-    "The government's ___ budget froze wages, cut libraries and cancelled the fireworks.",
-    "His office is so ___ that even the single pot plant looks like a guilty indulgence.",
-    "Grandpa was an ___ man who wore the same grey suit every Sunday and thought butter was for birthdays.",
-    "The training camp was ___, with cold showers, plain rice and lights out at eight.",
-    "The mountain hut was ___, but after nine hours in the snow a bare bench and a stove felt like the Ritz."
+  examples: [
+    "The monks' rooms are austere: a bed, a chair, a hook on the wall and nothing else.",
+    "The government's austere budget froze wages, cut libraries and cancelled the fireworks.",
+    "His office is so austere that even the single pot plant looks like a guilty indulgence.",
+    "Grandpa was an austere man who wore the same grey suit every Sunday and thought butter was for birthdays.",
+    "The training camp was austere, with cold showers, plain rice and lights out at eight.",
+    "The mountain hut was austere, but after nine hours in the snow a bare bench and a stove felt like the Ritz."
   ],
   right: [
     "The architect is known for austere concrete houses with no skirting boards and no curtains.",
@@ -427,13 +427,13 @@ const SENTENCES = {
 },
 
 "Squalid": {
-  gap: [
-    "Inspectors found forty puppies living in ___ sheds, ankle-deep in their own mess.",
-    "The hostel was so ___ that we slept in our clothes and wore thongs in the shower.",
-    "The report described workers crammed into ___ huts with one blocked toilet between thirty people.",
-    "His first share house was a ___ dump with mould on the ceiling and something living behind the fridge.",
-    "It was a ___ little scandal involving a married official, a motel and the charity's credit card.",
-    "The visitors' dressing room was ___, with blocked drains, rats and a smell nobody could place."
+  examples: [
+    "Inspectors found forty puppies living in squalid sheds, ankle-deep in their own mess.",
+    "The hostel was so squalid that we slept in our clothes and wore thongs in the shower.",
+    "The report described workers crammed into squalid huts with one blocked toilet between thirty people.",
+    "His first share house was a squalid dump with mould on the ceiling and something living behind the fridge.",
+    "It was a squalid little scandal involving a married official, a motel and the charity's credit card.",
+    "The visitors' dressing room was squalid, with blocked drains, rats and a smell nobody could place."
   ],
   right: [
     "Nurses campaigned for years to close the squalid old wards.",
@@ -448,13 +448,13 @@ const SENTENCES = {
 },
 
 "Salubrious": {
-  gap: [
-    "After a year above a kebab shop, we've moved to a more ___ part of town with a park and a bakery.",
-    "Doctors used to send patients to the coast for its ___ sea air.",
-    "The pub isn't the most ___ venue for a job interview, given the sticky carpet and the fight at the bar.",
-    "The old boxing gym was hardly ___, but three world champions learnt their trade among the cockroaches.",
-    "The spa town became famous for its ___ springs, and visitors still come to drink the water.",
-    "I tried to find a more ___ habit than smoking, and ended up walking five kilometres a day."
+  examples: [
+    "After a year above a kebab shop, we've moved to a more salubrious part of town with a park and a bakery.",
+    "Doctors used to send patients to the coast for its salubrious sea air.",
+    "The pub isn't the most salubrious venue for a job interview, given the sticky carpet and the fight at the bar.",
+    "The old boxing gym was hardly salubrious, but three world champions learnt their trade among the cockroaches.",
+    "The spa town became famous for its salubrious springs, and visitors still come to drink the water.",
+    "I tried to find a more salubrious habit than smoking, and ended up walking five kilometres a day."
   ],
   right: [
     "The agent described the street as salubrious, which was generous given the burnt-out car.",
@@ -469,13 +469,13 @@ const SENTENCES = {
 },
 
 "Torpor": {
-  gap: [
-    "A post-lunch ___ settled over the meeting, and by two o'clock even the presenter was yawning.",
-    "The bats spend the winter in a state of ___, with their hearts barely beating.",
-    "In the January heat the whole town sank into a ___ that not even the ice cream van could break.",
-    "The early goal jolted the crowd out of its ___, and suddenly people were on their feet.",
-    "Three days of Christmas leftovers had reduced the family to ___, sprawled across every couch in the house.",
-    "A shock poll finally shook the government out of its ___ and into actually doing something."
+  examples: [
+    "A post-lunch torpor settled over the meeting, and by two o'clock even the presenter was yawning.",
+    "The bats spend the winter in a state of torpor, with their hearts barely beating.",
+    "In the January heat the whole town sank into a torpor that not even the ice cream van could break.",
+    "The early goal jolted the crowd out of its torpor, and suddenly people were on their feet.",
+    "Three days of Christmas leftovers had reduced the family to torpor, sprawled across every couch in the house.",
+    "A shock poll finally shook the government out of its torpor and into actually doing something."
   ],
   right: [
     "It took a cold swim to lift me out of my holiday torpor.",
@@ -490,13 +490,13 @@ const SENTENCES = {
 },
 
 "Beleaguered": {
-  gap: [
-    "The ___ airline faces strikes, lawsuits and a fleet that's been grounded twice this month.",
-    "Two sick kids, a broken washing machine and a visiting mother-in-law: no wonder Jo looked ___.",
-    "After six losses, the ___ coach faced yet another press conference about his future.",
-    "Flood-hit farmers, already ___ by three years of drought, are asking for emergency loans.",
-    "The ___ receptionist had four phones ringing, a queue out the door and a man shouting about his parking.",
-    "At the border crossing, one ___ official was trying to stamp the passports of six busloads of tourists."
+  examples: [
+    "The beleaguered airline faces strikes, lawsuits and a fleet that's been grounded twice this month.",
+    "Two sick kids, a broken washing machine and a visiting mother-in-law: no wonder Jo looked beleaguered.",
+    "After six losses, the beleaguered coach faced yet another press conference about his future.",
+    "Flood-hit farmers, already beleaguered by three years of drought, are asking for emergency loans.",
+    "The beleaguered receptionist had four phones ringing, a queue out the door and a man shouting about his parking.",
+    "At the border crossing, one beleaguered official was trying to stamp the passports of six busloads of tourists."
   ],
   right: [
     "The beleaguered minister finally resigned after a week of damaging leaks.",
@@ -511,13 +511,13 @@ const SENTENCES = {
 },
 
 "Galvanised": {
-  gap: [
-    "The closure of the local hospital ___ the town, and 2,000 people marched within a week.",
-    "Her half-time speech ___ the side, and they came out and scored three tries in ten minutes.",
-    "We'd talked about moving for years, but the rent increase finally ___ us into action.",
-    "The near miss at the crossing ___ parents into painting their own signs that same afternoon.",
-    "I'd been putting off learning Italian until a trip to Rome ___ me into booking lessons.",
-    "Losing its biggest client ___ the agency, and within a month everyone was pitching like mad."
+  examples: [
+    "The closure of the local hospital galvanised the town, and 2,000 people marched within a week.",
+    "Her half-time speech galvanised the side, and they came out and scored three tries in ten minutes.",
+    "We'd talked about moving for years, but the rent increase finally galvanised us into action.",
+    "The near miss at the crossing galvanised parents into painting their own signs that same afternoon.",
+    "I'd been putting off learning Italian until a trip to Rome galvanised me into booking lessons.",
+    "Losing its biggest client galvanised the agency, and within a month everyone was pitching like mad."
   ],
   right: [
     "The speech galvanised young voters, who turned out in record numbers.",
@@ -532,13 +532,13 @@ const SENTENCES = {
 },
 
 "Buoyed": {
-  gap: [
-    "___ by strong Christmas sales, the retailer plans to open ten new stores.",
-    "We were tired and lost, but ___ by the sight of a pub at the bottom of the valley.",
-    "The team was ___ by the return of its captain and played its best football in months.",
-    "She'd been dreading chemo, but felt ___ by the cards and casseroles that kept turning up.",
-    "___ by one good review, my flatmate has quit his job to write a second novel.",
-    "I felt oddly ___ after the school reunion, having learnt that everyone else was making it up too."
+  examples: [
+    "Buoyed by strong Christmas sales, the retailer plans to open ten new stores.",
+    "We were tired and lost, but buoyed by the sight of a pub at the bottom of the valley.",
+    "The team was buoyed by the return of its captain and played its best football in months.",
+    "She'd been dreading chemo, but felt buoyed by the cards and casseroles that kept turning up.",
+    "Buoyed by one good review, my flatmate has quit his job to write a second novel.",
+    "I felt oddly buoyed after the school reunion, having learnt that everyone else was making it up too."
   ],
   right: [
     "Markets were buoyed by news that interest rates would stay on hold.",
@@ -553,13 +553,13 @@ const SENTENCES = {
 },
 
 "Exuberant": {
-  gap: [
-    "The kelpie gave us such an ___ welcome that we both ended up sitting in the flower bed.",
-    "Her ___ dancing cleared a three-metre circle at every wedding.",
-    "The ten-year-olds were so ___ on the last day of school that the bus driver asked for danger money.",
-    "Our ___ guide sang, whooped and high-fived her way down the Zambezi.",
-    "He's the most ___ goal celebrator in the league: backflips, shirt off, the lot.",
-    "The launch was ___, with confetti cannons, a brass band and the chief executive on roller skates."
+  examples: [
+    "The kelpie gave us such an exuberant welcome that we both ended up sitting in the flower bed.",
+    "Her exuberant dancing cleared a three-metre circle at every wedding.",
+    "The ten-year-olds were so exuberant on the last day of school that the bus driver asked for danger money.",
+    "Our exuberant guide sang, whooped and high-fived her way down the Zambezi.",
+    "He's the most exuberant goal celebrator in the league: backflips, shirt off, the lot.",
+    "The launch was exuberant, with confetti cannons, a brass band and the chief executive on roller skates."
   ],
   right: [
     "Her exuberant laugh carries right across the open-plan office.",
@@ -574,13 +574,13 @@ const SENTENCES = {
 },
 
 "Ephemeral": {
-  gap: [
-    "Sandcastles are ___ by design, and that's half the fun of building one before the tide turns.",
-    "Fame on social media is ___: one week you're everywhere, the next nobody remembers your name.",
-    "The desert bloom is ___, so you have about ten days to see the flowers before they shrivel.",
-    "The artist works in ice, and the ___ sculptures are usually puddles by closing time.",
-    "Our summer friendship group proved ___, and by April the chat had gone quiet for good.",
-    "Sporting glory is ___, and last month's hero is carrying the drinks today."
+  examples: [
+    "Sandcastles are ephemeral by design, and that's half the fun of building one before the tide turns.",
+    "Fame on social media is ephemeral: one week you're everywhere, the next nobody remembers your name.",
+    "The desert bloom is ephemeral, so you have about ten days to see the flowers before they shrivel.",
+    "The artist works in ice, and the ephemeral sculptures are usually puddles by closing time.",
+    "Our summer friendship group proved ephemeral, and by April the chat had gone quiet for good.",
+    "Sporting glory is ephemeral, and last month's hero is carrying the drinks today."
   ],
   right: [
     "Snapchat was built on the idea that messages should be ephemeral.",
@@ -595,13 +595,13 @@ const SENTENCES = {
 },
 
 "Nebulous": {
-  gap: [
-    "The job ad was so ___ that after reading it twice I still couldn't tell what the company did.",
-    "He's got some ___ plan to \"do something with boats\" when he retires.",
-    "The treaty contains only a ___ promise to reduce emissions \"where appropriate\" at \"a suitable time\".",
-    "Selectors gave a ___ reason for dropping her, something about \"balance\" and \"the right energy\".",
-    "I asked about the delay and got a ___ answer about \"operational issues\" from the woman at the gate.",
-    "Wellness is such a ___ idea that it can be used to sell anything from candles to knee surgery."
+  examples: [
+    "The job ad was so nebulous that after reading it twice I still couldn't tell what the company did.",
+    "He's got some nebulous plan to \"do something with boats\" when he retires.",
+    "The treaty contains only a nebulous promise to reduce emissions \"where appropriate\" at \"a suitable time\".",
+    "Selectors gave a nebulous reason for dropping her, something about \"balance\" and \"the right energy\".",
+    "I asked about the delay and got a nebulous answer about \"operational issues\" from the woman at the gate.",
+    "Wellness is such a nebulous idea that it can be used to sell anything from candles to knee surgery."
   ],
   right: [
     "The line between work and home became nebulous once the laptop moved onto the kitchen table.",
@@ -616,13 +616,13 @@ const SENTENCES = {
 },
 
 "Placated": {
-  gap: [
-    "The toddler was only ___ when we turned the car around and went back for the stuffed rabbit.",
-    "A free upgrade ___ the honeymooners, whose room had been given to somebody else.",
-    "Angry residents were not ___ by the council's offer of a new bench.",
-    "Fans were briefly ___ by a big-name signing, but the booing started again a month later.",
-    "Karen from accounts was eventually ___ with a written apology and a box of Haigh's chocolates.",
-    "My brother had been furious about the car, but a full tank of petrol ___ him."
+  examples: [
+    "The toddler was only placated when we turned the car around and went back for the stuffed rabbit.",
+    "A free upgrade placated the honeymooners, whose room had been given to somebody else.",
+    "Angry residents were not placated by the council's offer of a new bench.",
+    "Fans were briefly placated by a big-name signing, but the booing started again a month later.",
+    "Karen from accounts was eventually placated with a written apology and a box of Haigh's chocolates.",
+    "My brother had been furious about the car, but a full tank of petrol placated him."
   ],
   right: [
     "The airline placated stranded passengers with meal vouchers and a hotel.",
@@ -637,13 +637,13 @@ const SENTENCES = {
 },
 
 "Propitiate": {
-  gap: [
-    "Villagers once left rice and flowers at the crater to ___ the volcano's angry god.",
-    "He bought his wife tulips to ___ her after forgetting their anniversary for the second year running.",
-    "The party dumped its tax plan to ___ furious back-benchers who were threatening to walk.",
-    "Sailors would pour a tot of rum over the side to ___ the sea before a long crossing.",
-    "I had to ___ the head chef with an apology and two free shifts before she'd let me back in the kitchen.",
-    "The club sacked its manager mainly to ___ the fans, who'd been burning their season tickets."
+  examples: [
+    "Villagers once left rice and flowers at the crater to propitiate the volcano's angry god.",
+    "He bought his wife tulips to propitiate her after forgetting their anniversary for the second year running.",
+    "The party dumped its tax plan to propitiate furious back-benchers who were threatening to walk.",
+    "Sailors would pour a tot of rum over the side to propitiate the sea before a long crossing.",
+    "I had to propitiate the head chef with an apology and two free shifts before she'd let me back in the kitchen.",
+    "The club sacked its manager mainly to propitiate the fans, who'd been burning their season tickets."
   ],
   right: [
     "In the myth, the king offers his best horse to propitiate Poseidon.",
@@ -658,13 +658,13 @@ const SENTENCES = {
 },
 
 "Prostrated": {
-  gap: [
-    "The whole family was ___ by grief and had to leave the arrangements to a neighbour.",
-    "Three runners were ___ by the heat and had to be carried off the course on stretchers.",
-    "A stomach bug ___ half the tour group, and the temple visit went ahead with four people.",
-    "Dad was ___ with a migraine, so we crept around the house in our socks.",
-    "Staff were so ___ by the flu that the clinic had to shut for a week.",
-    "The news ___ her: she took to her bed and didn't get up for days."
+  examples: [
+    "The whole family was prostrated by grief and had to leave the arrangements to a neighbour.",
+    "Three runners were prostrated by the heat and had to be carried off the course on stretchers.",
+    "A stomach bug prostrated half the tour group, and the temple visit went ahead with four people.",
+    "Dad was prostrated with a migraine, so we crept around the house in our socks.",
+    "Staff were so prostrated by the flu that the clinic had to shut for a week.",
+    "The news prostrated her: she took to her bed and didn't get up for days."
   ],
   right: [
     "Prostrated by exhaustion, the rescue crew slept where they fell.",
@@ -679,13 +679,13 @@ const SENTENCES = {
 },
 
 "Abashed": {
-  gap: [
-    "He looked thoroughly ___ when his own mother corrected him in front of the whole team.",
-    "I felt rather ___ when the \"rude\" waiter turned out to be deaf.",
-    "For once the minister seemed ___, going pink and staring at his notes as the recording was played.",
-    "The puppy sat there looking ___, with half a cushion still hanging from its mouth.",
-    "Caught singing into a hairbrush, my flatmate gave an ___ grin and shut the door.",
-    "We were ___ to learn that we'd been photographing a private funeral, not a local festival."
+  examples: [
+    "He looked thoroughly abashed when his own mother corrected him in front of the whole team.",
+    "I felt rather abashed when the \"rude\" waiter turned out to be deaf.",
+    "For once the minister seemed abashed, going pink and staring at his notes as the recording was played.",
+    "The puppy sat there looking abashed, with half a cushion still hanging from its mouth.",
+    "Caught singing into a hairbrush, my flatmate gave an abashed grin and shut the door.",
+    "We were abashed to learn that we'd been photographing a private funeral, not a local festival."
   ],
   right: [
     "She laughed off the mistake, but her assistant looked thoroughly abashed.",
@@ -700,13 +700,13 @@ const SENTENCES = {
 },
 
 "Assuage": {
-  gap: [
-    "The airline's statement did little to ___ passengers' fears about the faulty engines.",
-    "I sent flowers to ___ my guilt about missing her birthday.",
-    "Nothing the principal said could ___ parents' worries about the asbestos.",
-    "A call from the hospital helped to ___ our anxiety, though nobody slept much that night.",
-    "The club doctor tried to ___ concerns about the captain's knee, calling it \"just a knock\".",
-    "To ___ his homesickness, he cooked his mum's dumplings every Sunday in a tiny London kitchen."
+  examples: [
+    "The airline's statement did little to assuage passengers' fears about the faulty engines.",
+    "I sent flowers to assuage my guilt about missing her birthday.",
+    "Nothing the principal said could assuage parents' worries about the asbestos.",
+    "A call from the hospital helped to assuage our anxiety, though nobody slept much that night.",
+    "The club doctor tried to assuage concerns about the captain's knee, calling it \"just a knock\".",
+    "To assuage his homesickness, he cooked his mum's dumplings every Sunday in a tiny London kitchen."
   ],
   right: [
     "The company hired extra guards to assuage concerns about safety.",
@@ -721,13 +721,13 @@ const SENTENCES = {
 },
 
 "Lament": {
-  gap: [
-    "Older locals ___ the loss of the village shop, where you could buy a pie and hear all the gossip.",
-    "Coaches often ___ that kids don't climb trees any more, and blame it for weak shoulders.",
-    "We sat on the veranda to ___ the end of the holidays and finish the last of the cheese.",
-    "Economists ___ the lack of investment in rail, and have been saying so for thirty years.",
-    "Every time we meet, my friends ___ the closing of the nightclub where we all met.",
-    "My manager likes to ___ the death of the long lunch, usually while eating a salad at his desk."
+  examples: [
+    "Older locals lament the loss of the village shop, where you could buy a pie and hear all the gossip.",
+    "Coaches often lament that kids don't climb trees any more, and blame it for weak shoulders.",
+    "We sat on the veranda to lament the end of the holidays and finish the last of the cheese.",
+    "Economists lament the lack of investment in rail, and have been saying so for thirty years.",
+    "Every time we meet, my friends lament the closing of the nightclub where we all met.",
+    "My manager likes to lament the death of the long lunch, usually while eating a salad at his desk."
   ],
   right: [
     "Fans still lament the day the stadium's old wooden stand was pulled down.",
@@ -742,13 +742,13 @@ const SENTENCES = {
 },
 
 "Paroxysm": {
-  gap: [
-    "The joke set off a ___ of laughter so violent that she had to leave the cinema.",
-    "He was seized by a ___ of coughing halfway through the eulogy and couldn't go on for a full minute.",
-    "In a ___ of rage, the former number one smashed four racquets in the space of a minute.",
-    "News of the ceasefire sent the city into a ___ of celebration, with horns and pots banging until dawn.",
-    "One whiff of the durian stall sent my travelling companion into a ___ of sneezing.",
-    "When the server crashed on launch day, the whole floor went into a ___ of panic."
+  examples: [
+    "The joke set off a paroxysm of laughter so violent that she had to leave the cinema.",
+    "He was seized by a paroxysm of coughing halfway through the eulogy and couldn't go on for a full minute.",
+    "In a paroxysm of rage, the former number one smashed four racquets in the space of a minute.",
+    "News of the ceasefire sent the city into a paroxysm of celebration, with horns and pots banging until dawn.",
+    "One whiff of the durian stall sent my travelling companion into a paroxysm of sneezing.",
+    "When the server crashed on launch day, the whole floor went into a paroxysm of panic."
   ],
   right: [
     "A paroxysm of jealousy made him hurl her phone into the pool.",
@@ -763,13 +763,13 @@ const SENTENCES = {
 },
 
 "Solicitude": {
-  gap: [
-    "The night nurse's ___ was touching: she checked on him every hour and smuggled in a better pillow.",
-    "After my operation the neighbours showed such ___ that I had nine lasagnes in the freezer.",
-    "Her mother's ___ could be smothering, with three calls a day to ask if she was eating properly.",
-    "The hotel manager hovered with great ___ after I slipped, bringing ice, tea and a second opinion.",
-    "The captain's ___ for the injured rookie was obvious as he sat with her in the ambulance.",
-    "My boss asked after my sick dad every morning, and that quiet ___ is why I've stayed so long."
+  examples: [
+    "The night nurse's solicitude was touching: she checked on him every hour and smuggled in a better pillow.",
+    "After my operation the neighbours showed such solicitude that I had nine lasagnes in the freezer.",
+    "Her mother's solicitude could be smothering, with three calls a day to ask if she was eating properly.",
+    "The hotel manager hovered with great solicitude after I slipped, bringing ice, tea and a second opinion.",
+    "The captain's solicitude for the injured rookie was obvious as he sat with her in the ambulance.",
+    "My boss asked after my sick dad every morning, and that quiet solicitude is why I've stayed so long."
   ],
   right: [
     "He tucked the blanket around her knees with an old-fashioned solicitude.",
@@ -784,13 +784,13 @@ const SENTENCES = {
 },
 
 "Disquiet": {
-  gap: [
-    "There's growing ___ among parents about how much data the school app collects.",
-    "The chairman's sudden sale of his own shares caused some ___ in the markets.",
-    "I felt a faint ___ when the guide locked the bus door behind us and wouldn't say why.",
-    "The team kept winning, but there was ___ in the stands about the way it was playing.",
-    "Something about his too-cheerful voicemail filled me with ___, so I drove over to check on him.",
-    "The plan to replace the help desk with a chatbot has caused real ___ among staff."
+  examples: [
+    "There's growing disquiet among parents about how much data the school app collects.",
+    "The chairman's sudden sale of his own shares caused some disquiet in the markets.",
+    "I felt a faint disquiet when the guide locked the bus door behind us and wouldn't say why.",
+    "The team kept winning, but there was disquiet in the stands about the way it was playing.",
+    "Something about his too-cheerful voicemail filled me with disquiet, so I drove over to check on him.",
+    "The plan to replace the help desk with a chatbot has caused real disquiet among staff."
   ],
   right: [
     "She couldn't explain her disquiet, but she didn't want to go back into that house.",
@@ -805,13 +805,13 @@ const SENTENCES = {
 },
 
 "Wistful": {
-  gap: [
-    "She gave a ___ smile when the old song came on, and said they'd danced to it in Lisbon.",
-    "Grandpa goes a bit ___ whenever we drive past the paddock where the farm used to be.",
-    "He cast a ___ look at his old surfboard, then went back to changing the nappy.",
-    "Now retired, the former champion sounded ___ as she described the noise of a home crowd.",
-    "Scrolling through photos of last year's trip left me ___ and looking up flights I can't afford.",
-    "At his farewell the boss turned ___ about the early days, when there were four of them in a garage."
+  examples: [
+    "She gave a wistful smile when the old song came on, and said they'd danced to it in Lisbon.",
+    "Grandpa goes a bit wistful whenever we drive past the paddock where the farm used to be.",
+    "He cast a wistful look at his old surfboard, then went back to changing the nappy.",
+    "Now retired, the former champion sounded wistful as she described the noise of a home crowd.",
+    "Scrolling through photos of last year's trip left me wistful and looking up flights I can't afford.",
+    "At his farewell the boss turned wistful about the early days, when there were four of them in a garage."
   ],
   right: [
     "The film ends on a wistful note, with the two friends waving from different trains.",
@@ -826,13 +826,13 @@ const SENTENCES = {
 },
 
 "Dolorous": {
-  gap: [
-    "The cello's ___ solo had half the audience reaching for tissues.",
-    "From the cattle yards came the ___ bellowing of cows calling for their calves.",
-    "He told the ___ tale of his marriage to anyone who'd stand still at the bar.",
-    "The losing captain's ___ face was on every back page the next morning.",
-    "On the ferry we heard the ___ sound of a foghorn, like something grieving out at sea.",
-    "The obituary page is ___ reading at the best of times, but that week it was unbearable."
+  examples: [
+    "The cello's dolorous solo had half the audience reaching for tissues.",
+    "From the cattle yards came the dolorous bellowing of cows calling for their calves.",
+    "He told the dolorous tale of his marriage to anyone who'd stand still at the bar.",
+    "The losing captain's dolorous face was on every back page the next morning.",
+    "On the ferry we heard the dolorous sound of a foghorn, like something grieving out at sea.",
+    "The obituary page is dolorous reading at the best of times, but that week it was unbearable."
   ],
   right: [
     "The statue shows a dolorous mother holding her son's body.",
@@ -847,13 +847,13 @@ const SENTENCES = {
 },
 
 "Perturbation": {
-  gap: [
-    "To the ___ of the passengers, the pilot came out and asked if anyone had a torch.",
-    "The letter from the tax office caused her some ___ until she saw it was a refund.",
-    "He showed no ___ when the lights failed, and simply carried on giving the speech in the dark.",
-    "The coach watched his side throw away a 30-point lead with growing ___, chewing the lid off his pen.",
-    "Much to my mother's ___, I announced over lunch that I'd be riding a motorbike to Darwin.",
-    "There was some ___ in the foreign ministry when the ambassador's private emails turned up online."
+  examples: [
+    "To the perturbation of the passengers, the pilot came out and asked if anyone had a torch.",
+    "The letter from the tax office caused her some perturbation until she saw it was a refund.",
+    "He showed no perturbation when the lights failed, and simply carried on giving the speech in the dark.",
+    "The coach watched his side throw away a 30-point lead with growing perturbation, chewing the lid off his pen.",
+    "Much to my mother's perturbation, I announced over lunch that I'd be riding a motorbike to Darwin.",
+    "There was some perturbation in the foreign ministry when the ambassador's private emails turned up online."
   ],
   right: [
     "Her voice stayed calm, but the tapping foot gave away her perturbation.",
@@ -868,13 +868,13 @@ const SENTENCES = {
 },
 
 "Contrition": {
-  gap: [
-    "The judge reduced the sentence because of his genuine ___ and his letter to the victim.",
-    "He turned up at my door with flowers, a repaired fence and a look of deep ___.",
-    "The chief executive's apology had plenty of legal wording but not much ___.",
-    "As a sign of ___, the player donated his match fee to the opponent he'd injured.",
-    "Medieval pilgrims walked barefoot to the shrine as an act of ___ for their sins.",
-    "My daughter's ___ lasted until she realised saying sorry didn't get the iPad back."
+  examples: [
+    "The judge reduced the sentence because of his genuine contrition and his letter to the victim.",
+    "He turned up at my door with flowers, a repaired fence and a look of deep contrition.",
+    "The chief executive's apology had plenty of legal wording but not much contrition.",
+    "As a sign of contrition, the player donated his match fee to the opponent he'd injured.",
+    "Medieval pilgrims walked barefoot to the shrine as an act of contrition for their sins.",
+    "My daughter's contrition lasted until she realised saying sorry didn't get the iPad back."
   ],
   right: [
     "There were tears of contrition when he admitted reading her messages.",
@@ -889,13 +889,13 @@ const SENTENCES = {
 },
 
 "Ardently": {
-  gap: [
-    "She campaigned so ___ for the whales that she once chained herself to a harpoon ship.",
-    "He ___ believes that pineapple belongs on pizza, and will fight you at a barbecue over it.",
-    "They wrote to each other ___ for three years before they finally met at Heathrow.",
-    "She supports the club so ___ that she's had its crest tattooed on both calves.",
-    "The senator has ___ defended public housing ever since growing up in it.",
-    "I work with a man who is ___ devoted to spreadsheets and speaks of pivot tables with tears in his eyes."
+  examples: [
+    "She campaigned so ardently for the whales that she once chained herself to a harpoon ship.",
+    "He ardently believes that pineapple belongs on pizza, and will fight you at a barbecue over it.",
+    "They wrote to each other ardently for three years before they finally met at Heathrow.",
+    "She supports the club so ardently that she's had its crest tattooed on both calves.",
+    "The senator has ardently defended public housing ever since growing up in it.",
+    "I work with a man who is ardently devoted to spreadsheets and speaks of pivot tables with tears in his eyes."
   ],
   right: [
     "He ardently hoped she'd say yes, and had already booked the restaurant.",
@@ -910,13 +910,13 @@ const SENTENCES = {
 },
 
 "Propitious": {
-  gap: [
-    "With interest rates falling, it seemed a ___ moment to open the second shop.",
-    "The sailors waited three days for a ___ wind before setting out for Hobart.",
-    "Meeting your future in-laws while covered in fish guts is not the most ___ start.",
-    "A dry pitch and a short boundary made conditions ___ for a big score.",
-    "The peace talks began at a ___ time, with both sides tired and both leaders newly elected.",
-    "The astrologer picked a ___ date for the wedding, and it rained the entire day."
+  examples: [
+    "With interest rates falling, it seemed a propitious moment to open the second shop.",
+    "The sailors waited three days for a propitious wind before setting out for Hobart.",
+    "Meeting your future in-laws while covered in fish guts is not the most propitious start.",
+    "A dry pitch and a short boundary made conditions propitious for a big score.",
+    "The peace talks began at a propitious time, with both sides tired and both leaders newly elected.",
+    "The astrologer picked a propitious date for the wedding, and it rained the entire day."
   ],
   right: [
     "The signs were propitious: clear skies, a full tank and no road works.",
@@ -931,13 +931,13 @@ const SENTENCES = {
 },
 
 "Sanguine": {
-  gap: [
-    "Most economists expect a recession, but the treasurer is surprisingly ___ about next year.",
-    "Half the crew was seasick, yet the skipper remained ___ about reaching port by nightfall.",
-    "I wish I could be as ___ as my sister, who's sure the lost passport will simply turn up.",
-    "Three injured and two suspended, but the coach was ___ about Saturday's final.",
-    "The surgeon was ___ about his chances, and told us to start planning the holiday.",
-    "Our real estate agent stayed ___ even after the open home where nobody came."
+  examples: [
+    "Most economists expect a recession, but the treasurer is surprisingly sanguine about next year.",
+    "Half the crew was seasick, yet the skipper remained sanguine about reaching port by nightfall.",
+    "I wish I could be as sanguine as my sister, who's sure the lost passport will simply turn up.",
+    "Three injured and two suspended, but the coach was sanguine about Saturday's final.",
+    "The surgeon was sanguine about his chances, and told us to start planning the holiday.",
+    "Our real estate agent stayed sanguine even after the open home where nobody came."
   ],
   right: [
     "Investors are less sanguine about the company now that its founder has left.",
@@ -952,13 +952,13 @@ const SENTENCES = {
 },
 
 "Velleity": {
-  gap: [
-    "Learning the piano was never more than a ___: I thought about it every January and never touched a key.",
-    "He talks about writing a novel, but it's a ___, not a plan, and there isn't a page to show for it.",
-    "My idea of walking the Camino remains a ___, pleasant to mention at dinner and no trouble at all.",
-    "The government's interest in tax reform is a mere ___, raised in speeches and dropped by lunchtime.",
-    "Going back to uni was a passing ___ that faded before I'd even found the application form.",
-    "She had a vague ___ to take up rowing, but not one strong enough to set an alarm for."
+  examples: [
+    "Learning the piano was never more than a velleity: I thought about it every January and never touched a key.",
+    "He talks about writing a novel, but it's a velleity, not a plan, and there isn't a page to show for it.",
+    "My idea of walking the Camino remains a velleity, pleasant to mention at dinner and no trouble at all.",
+    "The government's interest in tax reform is a mere velleity, raised in speeches and dropped by lunchtime.",
+    "Going back to uni was a passing velleity that faded before I'd even found the application form.",
+    "She had a vague velleity to take up rowing, but not one strong enough to set an alarm for."
   ],
   right: [
     "Most gym memberships begin as a velleity and end as a direct debit.",
@@ -973,13 +973,13 @@ const SENTENCES = {
 },
 
 "Indolent": {
-  gap: [
-    "We spent an ___ week by the pool, too lazy even to walk to the buffet.",
-    "The ___ student handed in one essay all year, and that was mostly pictures.",
-    "My ___ flatmate will step over a full bin for days rather than carry it downstairs.",
-    "The winger is gifted but ___, and hasn't chased a ball back since March.",
-    "The report blamed ___ officials who'd watched the cricket all day while the warnings piled up unread.",
-    "Our cat is so ___ that he watches mice go by as if they were television."
+  examples: [
+    "We spent an indolent week by the pool, too lazy even to walk to the buffet.",
+    "The indolent student handed in one essay all year, and that was mostly pictures.",
+    "My indolent flatmate will step over a full bin for days rather than carry it downstairs.",
+    "The winger is gifted but indolent, and hasn't chased a ball back since March.",
+    "The report blamed indolent officials who'd watched the cricket all day while the warnings piled up unread.",
+    "Our cat is so indolent that he watches mice go by as if they were television."
   ],
   right: [
     "He grew indolent after winning the lottery, and rarely got up before noon.",
@@ -994,13 +994,13 @@ const SENTENCES = {
 },
 
 "Feckless": {
-  gap: [
-    "Her ___ brother has lost three jobs this year and borrowed money from everyone at the table.",
-    "The inquiry blamed a ___ management that ignored every warning and blamed the weather.",
-    "Their ___ father forgot them at school twice in one week and spent the lunch money on a bet.",
-    "Fans are sick of a ___ board that changes coaches every season and fixes nothing.",
-    "Our ___ tour leader lost the tickets, missed the bus and then asked us for a loan.",
-    "The novel's ___ hero drifts from couch to couch, always about to sort himself out."
+  examples: [
+    "Her feckless brother has lost three jobs this year and borrowed money from everyone at the table.",
+    "The inquiry blamed a feckless management that ignored every warning and blamed the weather.",
+    "Their feckless father forgot them at school twice in one week and spent the lunch money on a bet.",
+    "Fans are sick of a feckless board that changes coaches every season and fixes nothing.",
+    "Our feckless tour leader lost the tickets, missed the bus and then asked us for a loan.",
+    "The novel's feckless hero drifts from couch to couch, always about to sort himself out."
   ],
   right: [
     "The feckless landlord hasn't fixed the heater in two winters and can't remember which house it's in.",
@@ -1015,13 +1015,13 @@ const SENTENCES = {
 },
 
 "Churlish": {
-  gap: [
-    "It would be ___ to complain about the free tickets, even if we were sitting behind a pole.",
-    "He refused to shake his opponent's hand, and even his own fans thought it was ___.",
-    "It seemed ___ not to eat the dinner our hosts had spent all day cooking, so I had thirds.",
-    "The minister's ___ reply, \"Ask someone who cares\", was all over the news by lunchtime.",
-    "I know it's ___ of me, but when they sang at my desk I just wanted them to go away.",
-    "The innkeeper was so ___ that he threw our key across the counter and went back to his paper."
+  examples: [
+    "It would be churlish to complain about the free tickets, even if we were sitting behind a pole.",
+    "He refused to shake his opponent's hand, and even his own fans thought it was churlish.",
+    "It seemed churlish not to eat the dinner our hosts had spent all day cooking, so I had thirds.",
+    "The minister's churlish reply, \"Ask someone who cares\", was all over the news by lunchtime.",
+    "I know it's churlish of me, but when they sang at my desk I just wanted them to go away.",
+    "The innkeeper was so churlish that he threw our key across the counter and went back to his paper."
   ],
   right: [
     "It felt churlish to point out the spelling mistake on my own birthday cake.",
@@ -1036,13 +1036,13 @@ const SENTENCES = {
 },
 
 "Impudent/Impertinent": {
-  gap: [
-    "An ___ ten-year-old asked the prime minister how much she got paid and whether she was worth it.",
-    "The new intern was ___ enough to tell the chief executive his tie was a mistake.",
-    "It was ___ of the waiter to ask whether my date was my father.",
-    "He was sent off for an ___ remark about the referee's eyesight.",
-    "The border guard did not enjoy my friend's ___ question about his moustache.",
-    "My teenage son gave an ___ grin and asked what I planned to do about it."
+  examples: [
+    "An impudent ten-year-old asked the prime minister how much she got paid and whether she was worth it.",
+    "The new intern was impudent enough to tell the chief executive his tie was a mistake.",
+    "It was impudent of the waiter to ask whether my date was my father.",
+    "He was sent off for an impudent remark about the referee's eyesight.",
+    "The border guard did not enjoy my friend's impudent question about his moustache.",
+    "My teenage son gave an impudent grin and asked what I planned to do about it."
   ],
   right: [
     "The reporter's impertinent question about his weight ended the interview.",
@@ -1057,13 +1057,13 @@ const SENTENCES = {
 },
 
 "Uncouth": {
-  gap: [
-    "Dad thinks it's ___ to answer your phone at the table, and even worse to do it with your mouth full.",
-    "The senator apologised for the ___ joke he'd told at the charity lunch.",
-    "Our ___ dinner guest burped, wiped his hands on the tablecloth and asked what was for dessert.",
-    "The crowd at the darts was loud and ___, and I loved every minute of it.",
-    "On the train a pair of ___ tourists clipped their toenails all the way to Florence.",
-    "He's a brilliant programmer but so ___ that they never let him meet the clients."
+  examples: [
+    "Dad thinks it's uncouth to answer your phone at the table, and even worse to do it with your mouth full.",
+    "The senator apologised for the uncouth joke he'd told at the charity lunch.",
+    "Our uncouth dinner guest burped, wiped his hands on the tablecloth and asked what was for dessert.",
+    "The crowd at the darts was loud and uncouth, and I loved every minute of it.",
+    "On the train a pair of uncouth tourists clipped their toenails all the way to Florence.",
+    "He's a brilliant programmer but so uncouth that they never let him meet the clients."
   ],
   right: [
     "She found his habit of spitting in the street thoroughly uncouth.",
@@ -1078,13 +1078,13 @@ const SENTENCES = {
 },
 
 "Rebarbative": {
-  gap: [
-    "His manner was so ___ that even people who agreed with him moved to another table.",
-    "The building is a ___ slab of stained concrete that tourists cross the road to avoid.",
-    "The policy document is written in such ___ jargon that nobody has got past page three.",
-    "The fermented shark had a ___ smell, and our host was the only one who went back for more.",
-    "He was a great batter but a ___ teammate, and no club wanted him for more than a season.",
-    "The critic praised the novel's ideas but found its narrator so ___ that she threw the book across the room."
+  examples: [
+    "His manner was so rebarbative that even people who agreed with him moved to another table.",
+    "The building is a rebarbative slab of stained concrete that tourists cross the road to avoid.",
+    "The policy document is written in such rebarbative jargon that nobody has got past page three.",
+    "The fermented shark had a rebarbative smell, and our host was the only one who went back for more.",
+    "He was a great batter but a rebarbative teammate, and no club wanted him for more than a season.",
+    "The critic praised the novel's ideas but found its narrator so rebarbative that she threw the book across the room."
   ],
   right: [
     "She has a gift for making even rebarbative subjects like tax law seem fun.",
@@ -1099,13 +1099,13 @@ const SENTENCES = {
 },
 
 "Emulous": {
-  gap: [
-    "The two sisters were ___ from birth, and if one learnt to juggle, the other had to learn with knives.",
-    "The scholarship kids were an ___ bunch who compared marks before they'd even sat down.",
-    "___ of her older brother's medals, she was in the pool by five every morning.",
-    "The rival bakeries are so ___ that when one wins a pie award, the other enters six pies the next year.",
-    "The space race was fuelled by two ___ superpowers, each desperate to outdo the other.",
-    "Backpackers can be oddly ___, each claiming to have slept somewhere worse than the last."
+  examples: [
+    "The two sisters were emulous from birth, and if one learnt to juggle, the other had to learn with knives.",
+    "The scholarship kids were an emulous bunch who compared marks before they'd even sat down.",
+    "Emulous of her older brother's medals, she was in the pool by five every morning.",
+    "The rival bakeries are so emulous that when one wins a pie award, the other enters six pies the next year.",
+    "The space race was fuelled by two emulous superpowers, each desperate to outdo the other.",
+    "Backpackers can be oddly emulous, each claiming to have slept somewhere worse than the last."
   ],
   right: [
     "Emulous of his famous father, he trained as a racing driver.",
@@ -1120,13 +1120,13 @@ const SENTENCES = {
 },
 
 "Fickle": {
-  gap: [
-    "Melbourne's weather is so ___ that you can get sunburnt and hailed on in the same hour.",
-    "TV audiences are ___: last year's favourite show can be axed by March.",
-    "The fans are ___, singing his name one week and booing him the next.",
-    "Alpine winds are ___, so our guide checked the forecast every half hour before we set out.",
-    "Shoppers have become so ___ that no brand can count on them for more than a season.",
-    "Toddlers are ___ friends: you're adored until somebody else turns up with a biscuit."
+  examples: [
+    "Melbourne's weather is so fickle that you can get sunburnt and hailed on in the same hour.",
+    "TV audiences are fickle: last year's favourite show can be axed by March.",
+    "The fans are fickle, singing his name one week and booing him the next.",
+    "Alpine winds are fickle, so our guide checked the forecast every half hour before we set out.",
+    "Shoppers have become so fickle that no brand can count on them for more than a season.",
+    "Toddlers are fickle friends: you're adored until somebody else turns up with a biscuit."
   ],
   right: [
     "Fashion is fickle, which is why I never throw anything out.",
@@ -1141,13 +1141,13 @@ const SENTENCES = {
 },
 
 "Mercurial": {
-  gap: [
-    "The ___ striker can win a match on his own or get sent off in the first ten minutes.",
-    "Her boss is so ___ that staff check with his assistant what kind of mood he's in before they knock.",
-    "The band's ___ singer walked off stage twice, came back both times and then played for three hours.",
-    "Diplomats struggled to deal with a ___ president who changed his position between breakfast and lunch.",
-    "Travelling with my ___ cousin means planning for champagne and tears on the same day.",
-    "My teenager is at a ___ age: sunshine at breakfast, slammed doors by dinner."
+  examples: [
+    "The mercurial striker can win a match on his own or get sent off in the first ten minutes.",
+    "Her boss is so mercurial that staff check with his assistant what kind of mood he's in before they knock.",
+    "The band's mercurial singer walked off stage twice, came back both times and then played for three hours.",
+    "Diplomats struggled to deal with a mercurial president who changed his position between breakfast and lunch.",
+    "Travelling with my mercurial cousin means planning for champagne and tears on the same day.",
+    "My teenager is at a mercurial age: sunshine at breakfast, slammed doors by dinner."
   ],
   right: [
     "He was a mercurial genius who painted ten canvases in a week and then nothing for a year.",
@@ -1162,13 +1162,13 @@ const SENTENCES = {
 },
 
 "Taciturn": {
-  gap: [
-    "My grandfather was so ___ that his wedding speech was \"Thanks for coming\".",
-    "The ___ farmer answered every question with a nod and went back to his fence.",
-    "Our driver was a ___ man who said nothing between Alice Springs and Uluru except \"Roo\".",
-    "She's ___ in meetings, so when she finally speaks the whole room stops to listen.",
-    "The normally ___ coach shocked reporters by talking for twenty minutes straight.",
-    "Police described the suspect as a ___ loner who never spoke to his neighbours."
+  examples: [
+    "My grandfather was so taciturn that his wedding speech was \"Thanks for coming\".",
+    "The taciturn farmer answered every question with a nod and went back to his fence.",
+    "Our driver was a taciturn man who said nothing between Alice Springs and Uluru except \"Roo\".",
+    "She's taciturn in meetings, so when she finally speaks the whole room stops to listen.",
+    "The normally taciturn coach shocked reporters by talking for twenty minutes straight.",
+    "Police described the suspect as a taciturn loner who never spoke to his neighbours."
   ],
   right: [
     "He's taciturn with strangers, but you can't shut him up about trains.",
@@ -1183,13 +1183,13 @@ const SENTENCES = {
 },
 
 "Fastidious": {
-  gap: [
-    "He's so ___ about his car that passengers have to take their shoes off.",
-    "The lab needs someone ___, because a single speck of dust can ruin a month's work.",
-    "She's a ___ packer who rolls every sock and labels the bags by day.",
-    "The restorer's ___ work on the painting took four years and a brush with three hairs.",
-    "My flatmate is ___ about the kitchen and will rewash a glass you've just washed.",
-    "The batter's ___ routine involves eleven taps of the bat and three tugs of each glove."
+  examples: [
+    "He's so fastidious about his car that passengers have to take their shoes off.",
+    "The lab needs someone fastidious, because a single speck of dust can ruin a month's work.",
+    "She's a fastidious packer who rolls every sock and labels the bags by day.",
+    "The restorer's fastidious work on the painting took four years and a brush with three hairs.",
+    "My flatmate is fastidious about the kitchen and will rewash a glass you've just washed.",
+    "The batter's fastidious routine involves eleven taps of the bat and three tugs of each glove."
   ],
   right: [
     "Cats are fastidious animals and spend half their waking hours washing.",
@@ -1204,13 +1204,13 @@ const SENTENCES = {
 },
 
 "Unkempt": {
-  gap: [
-    "He turned up to court looking ___, with a three-week beard and egg on his tie.",
-    "The house was easy to spot by its ___ lawn, which had swallowed a whole tricycle.",
-    "After four days on the trail we were so ___ that the cafe asked if we could sit outside.",
-    "The ___ professor wore odd shoes and hadn't met a comb since 1994.",
-    "The fielder's ___ hair and baggy trousers made him a cult hero with the crowd.",
-    "Reporters noticed that the minister looked tired and ___, as if he'd slept in the office."
+  examples: [
+    "He turned up to court looking unkempt, with a three-week beard and egg on his tie.",
+    "The house was easy to spot by its unkempt lawn, which had swallowed a whole tricycle.",
+    "After four days on the trail we were so unkempt that the cafe asked if we could sit outside.",
+    "The unkempt professor wore odd shoes and hadn't met a comb since 1994.",
+    "The fielder's unkempt hair and baggy trousers made him a cult hero with the crowd.",
+    "Reporters noticed that the minister looked tired and unkempt, as if he'd slept in the office."
   ],
   right: [
     "The dog came back from the creek wet, happy and thoroughly unkempt.",
@@ -1225,13 +1225,13 @@ const SENTENCES = {
 },
 
 "Grobian": {
-  gap: [
-    "My uncle is a proud ___ who belches the alphabet and eats gravy with his hands.",
-    "The etiquette teacher's worst pupil was a ___ who blew his nose on the napkin and then folded it again.",
-    "The coach was a ___ of the old school, all spitting, swearing and towel-flicking.",
-    "Critics call the billionaire a ___ who insults women and brags with his mouth full.",
-    "In the boardroom he's all charm, but on the golf course he's a ___ who kicks his clubs and abuses the caddies.",
-    "Our cabin mate on the sleeper train was a ___ who picked his teeth with my room key."
+  examples: [
+    "My uncle is a proud grobian who belches the alphabet and eats gravy with his hands.",
+    "The etiquette teacher's worst pupil was a grobian who blew his nose on the napkin and then folded it again.",
+    "The coach was a grobian of the old school, all spitting, swearing and towel-flicking.",
+    "Critics call the billionaire a grobian who insults women and brags with his mouth full.",
+    "In the boardroom he's all charm, but on the golf course he's a grobian who kicks his clubs and abuses the caddies.",
+    "Our cabin mate on the sleeper train was a grobian who picked his teeth with my room key."
   ],
   right: [
     "The comic novel follows a grobian let loose at a duke's dinner party.",
@@ -1246,13 +1246,13 @@ const SENTENCES = {
 },
 
 "Supercilious": {
-  gap: [
-    "The ___ sommelier raised one eyebrow when I asked for the second-cheapest red.",
-    "She read my essay with a ___ smile and asked whether English was my first language.",
-    "The minister's ___ tone towards regional reporters cost him a lot of votes.",
-    "He has a ___ way of saying \"interesting\" that makes you feel like a slow child.",
-    "The visitors' captain gave a ___ shrug about our little ground, and then lost by eight wickets.",
-    "At the boutique in Milan, a ___ assistant looked me up and down and said they had nothing in my size."
+  examples: [
+    "The supercilious sommelier raised one eyebrow when I asked for the second-cheapest red.",
+    "She read my essay with a supercilious smile and asked whether English was my first language.",
+    "The minister's supercilious tone towards regional reporters cost him a lot of votes.",
+    "He has a supercilious way of saying \"interesting\" that makes you feel like a slow child.",
+    "The visitors' captain gave a supercilious shrug about our little ground, and then lost by eight wickets.",
+    "At the boutique in Milan, a supercilious assistant looked me up and down and said they had nothing in my size."
   ],
   right: [
     "Camels always look supercilious, as if you've said something stupid.",
@@ -1267,13 +1267,13 @@ const SENTENCES = {
 },
 
 "Gallant": {
-  gap: [
-    "He made a ___ attempt to save the picnic, holding the umbrella over the food while he got drenched.",
-    "Down to nine players, the minnows put up a ___ fight and lost by a single goal.",
-    "A ___ stranger gave up his seat on the night train so my grandmother could lie down.",
-    "The medal honours the nurse's ___ service under fire in two wars.",
-    "It was ___ of Marcus to walk everyone to their cars in the rain before getting his own.",
-    "My manager made the ___ gesture of taking the blame for a mistake that was entirely mine."
+  examples: [
+    "He made a gallant attempt to save the picnic, holding the umbrella over the food while he got drenched.",
+    "Down to nine players, the minnows put up a gallant fight and lost by a single goal.",
+    "A gallant stranger gave up his seat on the night train so my grandmother could lie down.",
+    "The medal honours the nurse's gallant service under fire in two wars.",
+    "It was gallant of Marcus to walk everyone to their cars in the rain before getting his own.",
+    "My manager made the gallant gesture of taking the blame for a mistake that was entirely mine."
   ],
   right: [
     "The crew's gallant efforts kept the burning ferry afloat long enough for everyone to get off.",
@@ -1288,13 +1288,13 @@ const SENTENCES = {
 },
 
 "Loquacious": {
-  gap: [
-    "My ___ seatmate had covered three marriages and a hip replacement before we'd left Singapore.",
-    "The barber is so ___ that a quick trim takes an hour and includes his views on the tax system.",
-    "Two wines turn my usually shy sister into a ___ storyteller who won't let anyone else get a word in.",
-    "The senator was so ___ that his own party brought in a stopwatch.",
-    "Our ___ tour guide talked all the way up the mountain, even when the rest of us couldn't breathe.",
-    "The cricket commentator is famously ___, and can fill a two-hour rain delay without drawing breath."
+  examples: [
+    "My loquacious seatmate had covered three marriages and a hip replacement before we'd left Singapore.",
+    "The barber is so loquacious that a quick trim takes an hour and includes his views on the tax system.",
+    "Two wines turn my usually shy sister into a loquacious storyteller who won't let anyone else get a word in.",
+    "The senator was so loquacious that his own party brought in a stopwatch.",
+    "Our loquacious tour guide talked all the way up the mountain, even when the rest of us couldn't breathe.",
+    "The cricket commentator is famously loquacious, and can fill a two-hour rain delay without drawing breath."
   ],
   right: [
     "The parrot became quite loquacious once it had learnt to copy the microwave.",
@@ -1309,13 +1309,13 @@ const SENTENCES = {
 },
 
 "Capricious": {
-  gap: [
-    "The ___ landlord banned bicycles on Monday, allowed them on Tuesday and banned visitors on Wednesday.",
-    "The old king was ___, and the jester he'd knighted at breakfast was in the dungeon by dinner.",
-    "The wind on the harbour is ___, and it flipped two boats that had been gliding along a minute before.",
-    "Her ___ boss approved the budget, tore it up and approved it again, all in the same afternoon.",
-    "The selection panel has been so ___ this season that no player knows from week to week if they're in.",
-    "My ___ cat demands to go out, stares at the open door and then sits down."
+  examples: [
+    "The capricious landlord banned bicycles on Monday, allowed them on Tuesday and banned visitors on Wednesday.",
+    "The old king was capricious, and the jester he'd knighted at breakfast was in the dungeon by dinner.",
+    "The wind on the harbour is capricious, and it flipped two boats that had been gliding along a minute before.",
+    "Her capricious boss approved the budget, tore it up and approved it again, all in the same afternoon.",
+    "The selection panel has been so capricious this season that no player knows from week to week if they're in.",
+    "My capricious cat demands to go out, stares at the open door and then sits down."
   ],
   right: [
     "The judge ruled that the visa decision was capricious and sent it back to the department.",
@@ -1330,13 +1330,13 @@ const SENTENCES = {
 },
 
 "Obdurate": {
-  gap: [
-    "We begged, bargained and brought cake, but the building manager was ___: no dogs, ever.",
-    "Despite a month of protests the minister remained ___, and the trees came down on Friday.",
-    "The umpire was ___, and no amount of arms in the air was going to change his mind.",
-    "My father was ___ about the thermostat and wouldn't move it a single degree, even in June.",
-    "The airline stayed ___, refusing to refund a ticket for a flight it had cancelled itself.",
-    "Three colleagues tried to talk her out of resigning, but she was ___ and had already packed her desk."
+  examples: [
+    "We begged, bargained and brought cake, but the building manager was obdurate: no dogs, ever.",
+    "Despite a month of protests the minister remained obdurate, and the trees came down on Friday.",
+    "The umpire was obdurate, and no amount of arms in the air was going to change his mind.",
+    "My father was obdurate about the thermostat and wouldn't move it a single degree, even in June.",
+    "The airline stayed obdurate, refusing to refund a ticket for a flight it had cancelled itself.",
+    "Three colleagues tried to talk her out of resigning, but she was obdurate and had already packed her desk."
   ],
   right: [
     "The obdurate old farmer turned down every offer from the motorway's builders.",
@@ -1351,13 +1351,13 @@ const SENTENCES = {
 },
 
 "Truculent": {
-  gap: [
-    "The ___ customer jabbed his finger at the sign and dared the cashier to call security.",
-    "A ___ teenager slouched in the front seat, daring anyone to mention the school report.",
-    "The ambassador's ___ speech, full of threats and table-thumping, ended any hope of a deal.",
-    "He was so ___ after the match that two teammates had to steer him away from the referee.",
-    "A ___ bouncer squared up to us before we'd even got our ID out.",
-    "Our camel was a ___ beast that spat, kicked and tried to bite the guide."
+  examples: [
+    "The truculent customer jabbed his finger at the sign and dared the cashier to call security.",
+    "A truculent teenager slouched in the front seat, daring anyone to mention the school report.",
+    "The ambassador's truculent speech, full of threats and table-thumping, ended any hope of a deal.",
+    "He was so truculent after the match that two teammates had to steer him away from the referee.",
+    "A truculent bouncer squared up to us before we'd even got our ID out.",
+    "Our camel was a truculent beast that spat, kicked and tried to bite the guide."
   ],
   right: [
     "She gets truculent when she's tired and will pick a fight over the remote.",
@@ -1372,13 +1372,13 @@ const SENTENCES = {
 },
 
 "Obsequious": {
-  gap: [
-    "The ___ waiter bowed, complimented my \"exquisite\" order of chips and backed away from the table.",
-    "He's so ___ around the chief executive that he laughs before she's finished the joke.",
-    "The dictator surrounded himself with ___ ministers who clapped every time he sneezed.",
-    "An ___ agent trailed after the star player, carrying his bags and praising his haircut.",
-    "I don't trust the ___ salesman who called me \"sir\" eleven times in two minutes.",
-    "Cats do as they please, but our spaniel is downright ___, grovelling on his belly for a crumb of cheese."
+  examples: [
+    "The obsequious waiter bowed, complimented my \"exquisite\" order of chips and backed away from the table.",
+    "He's so obsequious around the chief executive that he laughs before she's finished the joke.",
+    "The dictator surrounded himself with obsequious ministers who clapped every time he sneezed.",
+    "An obsequious agent trailed after the star player, carrying his bags and praising his haircut.",
+    "I don't trust the obsequious salesman who called me \"sir\" eleven times in two minutes.",
+    "Cats do as they please, but our spaniel is downright obsequious, grovelling on his belly for a crumb of cheese."
   ],
   right: [
     "The interview was so obsequious that the presenter thanked the billionaire for breathing.",
@@ -1393,13 +1393,13 @@ const SENTENCES = {
 },
 
 "Inveterate": {
-  gap: [
-    "An ___ gambler, he'd bet on which raindrop would reach the bottom of the window first.",
-    "My aunt is an ___ traveller who's had four passports filled and still keeps a bag by the door.",
-    "She's an ___ collector of teapots, and after forty years there's nowhere left to put a cup.",
-    "The memoir reveals the former premier as an ___ liar who fibbed even about his favourite colour.",
-    "He's an ___ snacker who's kept a desk drawer full of biscuits at every job he's ever had.",
-    "As an ___ sledger, the wicketkeeper chattered at batters for his entire twenty-year career."
+  examples: [
+    "An inveterate gambler, he'd bet on which raindrop would reach the bottom of the window first.",
+    "My aunt is an inveterate traveller who's had four passports filled and still keeps a bag by the door.",
+    "She's an inveterate collector of teapots, and after forty years there's nowhere left to put a cup.",
+    "The memoir reveals the former premier as an inveterate liar who fibbed even about his favourite colour.",
+    "He's an inveterate snacker who's kept a desk drawer full of biscuits at every job he's ever had.",
+    "As an inveterate sledger, the wicketkeeper chattered at batters for his entire twenty-year career."
   ],
   right: [
     "Inveterate letter-writers, the two sisters swapped news every week for half a century.",
@@ -1414,13 +1414,13 @@ const SENTENCES = {
 },
 
 "Assiduous": {
-  gap: [
-    "After six months of ___ practice, two hours every night, he could play the whole sonata.",
-    "The detective's ___ checking of ten years of phone records finally turned up the killer's name.",
-    "She was an ___ note-taker, and by the end of the course the whole class was borrowing her folder.",
-    "The bowler is ___ in the nets, working on the same delivery long after everyone else has gone home.",
-    "Thanks to ___ weeding every weekend, the community garden won first prize.",
-    "He's the most ___ researcher on the team and reads every footnote twice."
+  examples: [
+    "After six months of assiduous practice, two hours every night, he could play the whole sonata.",
+    "The detective's assiduous checking of ten years of phone records finally turned up the killer's name.",
+    "She was an assiduous note-taker, and by the end of the course the whole class was borrowing her folder.",
+    "The bowler is assiduous in the nets, working on the same delivery long after everyone else has gone home.",
+    "Thanks to assiduous weeding every weekend, the community garden won first prize.",
+    "He's the most assiduous researcher on the team and reads every footnote twice."
   ],
   right: [
     "Her assiduous study of the train timetable got us across Japan without a single missed connection.",
@@ -1435,13 +1435,13 @@ const SENTENCES = {
 },
 
 "Pusillanimous": {
-  gap: [
-    "He slipped out the back door to avoid breaking up with her in person, which was frankly ___.",
-    "The editorial attacked the ___ leader who knew about the corruption but was too scared to speak up.",
-    "It was a ___ batting display, with grown men backing away from a teenager's bowling.",
-    "My ___ travelling companion pretended not to know me when the customs officers came over.",
-    "Not one manager would tell the boss the plan was mad, and that ___ silence cost the firm millions.",
-    "When the magpie swooped, my ___ husband used me as a shield."
+  examples: [
+    "He slipped out the back door to avoid breaking up with her in person, which was frankly pusillanimous.",
+    "The editorial attacked the pusillanimous leader who knew about the corruption but was too scared to speak up.",
+    "It was a pusillanimous batting display, with grown men backing away from a teenager's bowling.",
+    "My pusillanimous travelling companion pretended not to know me when the customs officers came over.",
+    "Not one manager would tell the boss the plan was mad, and that pusillanimous silence cost the firm millions.",
+    "When the magpie swooped, my pusillanimous husband used me as a shield."
   ],
   right: [
     "The council's pusillanimous decision to ban the play came after a single angry letter.",
@@ -1456,13 +1456,13 @@ const SENTENCES = {
 },
 
 "Cavalier": {
-  gap: [
-    "He has a ___ attitude to seat belts that will get him killed one day.",
-    "The bank was so ___ with customers' data that passwords were kept on a sticky note.",
-    "She took a ___ approach to packing for the Arctic: one jumper and a pair of sneakers.",
-    "The captain's ___ decision to skip training before the final didn't go down well with the selectors.",
-    "My flatmate is ___ about use-by dates, and regards them as a friendly suggestion.",
-    "The minister sounded ___ about the job losses, joking that everybody needs a holiday."
+  examples: [
+    "He has a cavalier attitude to seat belts that will get him killed one day.",
+    "The bank was so cavalier with customers' data that passwords were kept on a sticky note.",
+    "She took a cavalier approach to packing for the Arctic: one jumper and a pair of sneakers.",
+    "The captain's cavalier decision to skip training before the final didn't go down well with the selectors.",
+    "My flatmate is cavalier about use-by dates, and regards them as a friendly suggestion.",
+    "The minister sounded cavalier about the job losses, joking that everybody needs a holiday."
   ],
   right: [
     "Surgeons can't afford to be cavalier about washing their hands.",
@@ -1477,13 +1477,13 @@ const SENTENCES = {
 },
 
 "Dithering": {
-  gap: [
-    "Stop ___ over the menu, because the kitchen closes in five minutes and the waiter's been back twice.",
-    "The government spent two years ___ over the new hospital, and by then the price had doubled.",
-    "While I stood ___ between two pairs of boots, someone else bought both.",
-    "The defender was caught ___ on the ball, unsure whether to pass or clear, and it cost his side a goal.",
-    "After weeks of ___ about Bali or Fiji, we ended up staying home.",
-    "My boss's ___ over who to hire meant our best candidate took another job."
+  examples: [
+    "Stop dithering over the menu, because the kitchen closes in five minutes and the waiter's been back twice.",
+    "The government spent two years dithering over the new hospital, and by then the price had doubled.",
+    "While I stood dithering between two pairs of boots, someone else bought both.",
+    "The defender was caught dithering on the ball, unsure whether to pass or clear, and it cost his side a goal.",
+    "After weeks of dithering about Bali or Fiji, we ended up staying home.",
+    "My boss's dithering over who to hire meant our best candidate took another job."
   ],
   right: [
     "All that dithering at the crossroads cost us the last ferry.",
@@ -1498,13 +1498,13 @@ const SENTENCES = {
 },
 
 "Histrionics": {
-  gap: [
-    "The striker rolled over four times clutching his shin, but the referee ignored the ___.",
-    "Spare me the ___, Oliver, it's only broccoli.",
-    "The divorce hearing was full of ___, with fainting, sobbing and a thrown shoe.",
-    "When his latte came with the wrong milk, the ___ could be heard from the street.",
-    "Our flight was delayed an hour, and one passenger's ___ ended with him weeping on the baggage scales.",
-    "She announced she was leaving the company forever, a bit of ___ we've come to expect every review season."
+  examples: [
+    "The striker rolled over four times clutching his shin, but the referee ignored the histrionics.",
+    "Spare me the histrionics, Oliver, it's only broccoli.",
+    "The divorce hearing was full of histrionics, with fainting, sobbing and a thrown shoe.",
+    "When his latte came with the wrong milk, the histrionics could be heard from the street.",
+    "Our flight was delayed an hour, and one passenger's histrionics ended with him weeping on the baggage scales.",
+    "She announced she was leaving the company forever, a bit of histrionics we've come to expect every review season."
   ],
   right: [
     "The judge warned the barrister that histrionics wouldn't help his client.",
@@ -1519,13 +1519,13 @@ const SENTENCES = {
 },
 
 "Amenable": {
-  gap: [
-    "The landlord was surprisingly ___ to the idea of a dog, as long as we cleaned the carpets.",
-    "If you're ___, we could move Friday's meeting to the pub.",
-    "Our guide was ___ to a detour, so we got to see the waterfall after all.",
-    "The union is ___ to a shorter deal, which should have both sides signing by Monday.",
-    "My teenager is more ___ to chores when the wi-fi password depends on it.",
-    "The club found the player ___ to a pay cut, provided he could stay near his family."
+  examples: [
+    "The landlord was surprisingly amenable to the idea of a dog, as long as we cleaned the carpets.",
+    "If you're amenable, we could move Friday's meeting to the pub.",
+    "Our guide was amenable to a detour, so we got to see the waterfall after all.",
+    "The union is amenable to a shorter deal, which should have both sides signing by Monday.",
+    "My teenager is more amenable to chores when the wi-fi password depends on it.",
+    "The club found the player amenable to a pay cut, provided he could stay near his family."
   ],
   right: [
     "She's amenable to most suggestions, so long as they come with coffee.",
@@ -1540,13 +1540,13 @@ const SENTENCES = {
 },
 
 "Laconic": {
-  gap: [
-    "Asked how it felt to win gold, the ___ shearer's son said, \"Yeah, not bad.\"",
-    "Her out-of-office message is typically ___: \"Away. Back Monday.\"",
-    "The pilot's ___ announcement, \"Bit of a bump coming\", didn't prepare us for the next ten minutes.",
-    "He's the most ___ bloke at the pub, and can sum up a whole season in two words.",
-    "The general's ___ reply to the demand for surrender was a single word: \"No.\"",
-    "Dad's birthday cards are ___, just \"Happy birthday. Dad\", with no kisses and no fuss."
+  examples: [
+    "Asked how it felt to win gold, the laconic shearer's son said, \"Yeah, not bad.\"",
+    "Her out-of-office message is typically laconic: \"Away. Back Monday.\"",
+    "The pilot's laconic announcement, \"Bit of a bump coming\", didn't prepare us for the next ten minutes.",
+    "He's the most laconic bloke at the pub, and can sum up a whole season in two words.",
+    "The general's laconic reply to the demand for surrender was a single word: \"No.\"",
+    "Dad's birthday cards are laconic, just \"Happy birthday. Dad\", with no kisses and no fuss."
   ],
   right: [
     "The film's laconic hero says about forty words in two hours.",
@@ -1561,13 +1561,13 @@ const SENTENCES = {
 },
 
 "Terse": {
-  gap: [
-    "I got a ___ email from the boss: \"My office. Now.\"",
-    "The club released a ___ two-line statement saying the coach had gone and there'd be no questions.",
-    "Their marriage is down to ___ notes on the fridge about bins and bills.",
-    "The doctor was ___ on the phone, as if every word was costing him money.",
-    "Border police gave ___ answers to our questions and waved us on.",
-    "\"Fine,\" came her ___ reply, and we all knew it wasn't."
+  examples: [
+    "I got a terse email from the boss: \"My office. Now.\"",
+    "The club released a terse two-line statement saying the coach had gone and there'd be no questions.",
+    "Their marriage is down to terse notes on the fridge about bins and bills.",
+    "The doctor was terse on the phone, as if every word was costing him money.",
+    "Border police gave terse answers to our questions and waved us on.",
+    "\"Fine,\" came her terse reply, and we all knew it wasn't."
   ],
   right: [
     "His emails get terse when he's under pressure.",
@@ -1582,13 +1582,13 @@ const SENTENCES = {
 },
 
 "Quixotic": {
-  gap: [
-    "He gave up law for a ___ mission to save the village's last telephone box.",
-    "Her ___ campaign for mayor had no money, no party and a donkey as its mascot.",
-    "They set off on a ___ journey to cross the desert in a solar-powered ice cream van.",
-    "It was a ___ bid to beat the world champions with a team of schoolteachers, and everyone loved them for it.",
-    "My uncle's ___ dream is to grow bananas in Hobart, and no frost has ever changed his mind.",
-    "The start-up's ___ goal was to end email by Christmas."
+  examples: [
+    "He gave up law for a quixotic mission to save the village's last telephone box.",
+    "Her quixotic campaign for mayor had no money, no party and a donkey as its mascot.",
+    "They set off on a quixotic journey to cross the desert in a solar-powered ice cream van.",
+    "It was a quixotic bid to beat the world champions with a team of schoolteachers, and everyone loved them for it.",
+    "My uncle's quixotic dream is to grow bananas in Hobart, and no frost has ever changed his mind.",
+    "The start-up's quixotic goal was to end email by Christmas."
   ],
   right: [
     "The architect spent 40 years on a quixotic plan for a floating city.",
@@ -1603,13 +1603,13 @@ const SENTENCES = {
 },
 
 "Erudite": {
-  gap: [
-    "The ___ professor could discuss Roman plumbing, Persian poetry and the history of cheese over one dinner.",
-    "She's so ___ that her footnotes have footnotes.",
-    "His review was witty and ___, quoting Homer and Dante without once sounding like a show-off.",
-    "For an ___ guide to the temples, ask for Mr Tanaka, who's written six books on them.",
-    "The former rugby captain turned out to be an ___ historian who reads Latin for fun.",
-    "The podcast's ___ hosts have three PhDs between them and still manage to be funny."
+  examples: [
+    "The erudite professor could discuss Roman plumbing, Persian poetry and the history of cheese over one dinner.",
+    "She's so erudite that her footnotes have footnotes.",
+    "His review was witty and erudite, quoting Homer and Dante without once sounding like a show-off.",
+    "For an erudite guide to the temples, ask for Mr Tanaka, who's written six books on them.",
+    "The former rugby captain turned out to be an erudite historian who reads Latin for fun.",
+    "The podcast's erudite hosts have three PhDs between them and still manage to be funny."
   ],
   right: [
     "The erudite judge peppered her rulings with Shakespeare.",
@@ -1624,13 +1624,13 @@ const SENTENCES = {
 },
 
 "Impecunious": {
-  gap: [
-    "As an ___ student, I lived on two-minute noodles and the free biscuits at church.",
-    "The club was so ___ that players washed their own kits and shared one decent ball.",
-    "An ___ painter paid his bar tab with a portrait now worth two million dollars.",
-    "We were ___ backpackers, sleeping in bus stations and splitting a single falafel three ways.",
-    "The ___ earl sold the silver, then the paintings, and finally opened the house to tourists.",
-    "My brother is always ___ by the twentieth of the month, and always turns up around dinnertime."
+  examples: [
+    "As an impecunious student, I lived on two-minute noodles and the free biscuits at church.",
+    "The club was so impecunious that players washed their own kits and shared one decent ball.",
+    "An impecunious painter paid his bar tab with a portrait now worth two million dollars.",
+    "We were impecunious backpackers, sleeping in bus stations and splitting a single falafel three ways.",
+    "The impecunious earl sold the silver, then the paintings, and finally opened the house to tourists.",
+    "My brother is always impecunious by the twentieth of the month, and always turns up around dinnertime."
   ],
   right: [
     "The charity helps impecunious families with school uniforms.",
@@ -1645,13 +1645,13 @@ const SENTENCES = {
 },
 
 "Officious": {
-  gap: [
-    "The ___ car park attendant measured the gap with a ruler and told me I was four centimetres over the line.",
-    "An ___ volunteer blew a whistle every time a child's toe crossed the rope.",
-    "Our building has an ___ committee member who leaves laminated warnings about the correct way to stack boxes.",
-    "The ___ steward made us all show our tickets again after we'd only gone to buy a pie.",
-    "An ___ clerk refused my form because I'd signed it in blue.",
-    "At the campsite an ___ man in a fluoro vest told us our tent was facing the wrong way."
+  examples: [
+    "The officious car park attendant measured the gap with a ruler and told me I was four centimetres over the line.",
+    "An officious volunteer blew a whistle every time a child's toe crossed the rope.",
+    "Our building has an officious committee member who leaves laminated warnings about the correct way to stack boxes.",
+    "The officious steward made us all show our tickets again after we'd only gone to buy a pie.",
+    "An officious clerk refused my form because I'd signed it in blue.",
+    "At the campsite an officious man in a fluoro vest told us our tent was facing the wrong way."
   ],
   right: [
     "She's efficient without being officious, which is why everybody likes her.",
@@ -1666,13 +1666,13 @@ const SENTENCES = {
 },
 
 "Amiable": {
-  gap: [
-    "Our ___ neighbour waves at everyone, including the parking inspector.",
-    "We had an ___ chat about dogs and the weather while we waited for the bus.",
-    "He's an ___ bloke who'll buy you a beer even after you've beaten him at golf.",
-    "The prime minister was ___ off camera, and asked the crew about their kids.",
-    "The Labrador is so ___ that he once carried a burglar's torch for him.",
-    "Our driver in Samoa was an ___ man who stopped every ten minutes to introduce us to a cousin."
+  examples: [
+    "Our amiable neighbour waves at everyone, including the parking inspector.",
+    "We had an amiable chat about dogs and the weather while we waited for the bus.",
+    "He's an amiable bloke who'll buy you a beer even after you've beaten him at golf.",
+    "The prime minister was amiable off camera, and asked the crew about their kids.",
+    "The Labrador is so amiable that he once carried a burglar's torch for him.",
+    "Our driver in Samoa was an amiable man who stopped every ten minutes to introduce us to a cousin."
   ],
   right: [
     "They remained amiable after the divorce and still share a beach house.",
@@ -1687,13 +1687,13 @@ const SENTENCES = {
 },
 
 "Incorrigible": {
-  gap: [
-    "He's an ___ flirt who winked at the nurse while she was setting his broken arm.",
-    "Grandma is an ___ cheat at cards, and has been caught with aces up her cardigan for fifty years.",
-    "My beagle is an ___ thief, and after three trainers and a locked pantry he still got the ham.",
-    "The magistrate called him ___, noting it was his ninth conviction for the same trick.",
-    "She's an ___ gossip, and telling her to keep a secret only makes her dial faster.",
-    "Our ___ halfback has been fined for backchat every season and still can't help himself."
+  examples: [
+    "He's an incorrigible flirt who winked at the nurse while she was setting his broken arm.",
+    "Grandma is an incorrigible cheat at cards, and has been caught with aces up her cardigan for fifty years.",
+    "My beagle is an incorrigible thief, and after three trainers and a locked pantry he still got the ham.",
+    "The magistrate called him incorrigible, noting it was his ninth conviction for the same trick.",
+    "She's an incorrigible gossip, and telling her to keep a secret only makes her dial faster.",
+    "Our incorrigible halfback has been fined for backchat every season and still can't help himself."
   ],
   right: [
     "My travelling companion is an incorrigible over-packer who took a kettle to Everest.",
@@ -1708,13 +1708,13 @@ const SENTENCES = {
 },
 
 "Reproach": {
-  gap: [
-    "You can't ___ yourself for missing the signs, because nobody else saw them either.",
-    "She didn't shout or ___ him when he came home at four, just handed him the baby.",
-    "Mum never fails to ___ me for not ringing, usually within ten seconds of picking up.",
-    "I wanted to ___ the waiter for forgetting us, but he looked close to tears already.",
-    "The coach was careful not to ___ the young goalkeeper for the mistake in front of the others.",
-    "It seems unfair to ___ the nurses for delays that were caused by budget cuts."
+  examples: [
+    "You can't reproach yourself for missing the signs, because nobody else saw them either.",
+    "She didn't shout or reproach him when he came home at four, just handed him the baby.",
+    "Mum never fails to reproach me for not ringing, usually within ten seconds of picking up.",
+    "I wanted to reproach the waiter for forgetting us, but he looked close to tears already.",
+    "The coach was careful not to reproach the young goalkeeper for the mistake in front of the others.",
+    "It seems unfair to reproach the nurses for delays that were caused by budget cuts."
   ],
   right: [
     "He had no right to reproach her for working late when he'd done the same for years.",
@@ -1729,13 +1729,13 @@ const SENTENCES = {
 },
 
 "Comport": {
-  gap: [
-    "Ambassadors are expected to ___ themselves with dignity, even after the third toast.",
-    "Her version of events doesn't ___ with what the security camera shows.",
-    "Players must ___ themselves properly on tour, which rules out last year's incident with the golf buggy.",
-    "The new policy doesn't ___ with the company's promise to put staff first.",
-    "Nan taught us how to ___ ourselves at a formal dinner: backs straight, elbows in, phones away.",
-    "Visitors to the shrine are asked to ___ themselves quietly and cover their shoulders."
+  examples: [
+    "Ambassadors are expected to comport themselves with dignity, even after the third toast.",
+    "Her version of events doesn't comport with what the security camera shows.",
+    "Players must comport themselves properly on tour, which rules out last year's incident with the golf buggy.",
+    "The new policy doesn't comport with the company's promise to put staff first.",
+    "Nan taught us how to comport ourselves at a formal dinner: backs straight, elbows in, phones away.",
+    "Visitors to the shrine are asked to comport themselves quietly and cover their shoulders."
   ],
   right: [
     "He knows how to comport himself in front of a hostile crowd.",
@@ -1750,13 +1750,13 @@ const SENTENCES = {
 },
 
 "Paragon": {
-  gap: [
-    "She's held up as a ___ of fitness: 82 years old and swimming two kilometres before breakfast.",
-    "My sister was a ___ of patience through the whole eleven-hour flight with three toddlers.",
-    "The bank sold itself as a ___ of honesty, right up until the arrests.",
-    "I'm no ___ of tidiness, but even I was shocked by the state of his car.",
-    "He was regarded as a ___ of fair play, and once called himself out when the umpire had missed it.",
-    "Every parent at the school gate seems to know some ___ of virtue whose child never eats sugar."
+  examples: [
+    "She's held up as a paragon of fitness: 82 years old and swimming two kilometres before breakfast.",
+    "My sister was a paragon of patience through the whole eleven-hour flight with three toddlers.",
+    "The bank sold itself as a paragon of honesty, right up until the arrests.",
+    "I'm no paragon of tidiness, but even I was shocked by the state of his car.",
+    "He was regarded as a paragon of fair play, and once called himself out when the umpire had missed it.",
+    "Every parent at the school gate seems to know some paragon of virtue whose child never eats sugar."
   ],
   right: [
     "The little town is a paragon of good planning, with a school, shops and a park all in walking distance.",
@@ -1771,13 +1771,13 @@ const SENTENCES = {
 },
 
 "Avocation": {
-  gap: [
-    "By day she's a tax lawyer, but her ___ is building ukuleles in the garage.",
-    "Birdwatching began as his ___ and slowly took over his weekends, his savings and his marriage.",
-    "Dr Singh's ___ is magic, and he's been known to find a coin behind a patient's ear.",
-    "The senator's ___ was beekeeping, and colleagues learnt to expect honey at Christmas.",
-    "Coaching the under-nines was only ever an ___, squeezed in between shifts at the hospital.",
-    "On every work trip she finds time for her ___, photographing old train stations."
+  examples: [
+    "By day she's a tax lawyer, but her avocation is building ukuleles in the garage.",
+    "Birdwatching began as his avocation and slowly took over his weekends, his savings and his marriage.",
+    "Dr Singh's avocation is magic, and he's been known to find a coin behind a patient's ear.",
+    "The senator's avocation was beekeeping, and colleagues learnt to expect honey at Christmas.",
+    "Coaching the under-nines was only ever an avocation, squeezed in between shifts at the hospital.",
+    "On every work trip she finds time for her avocation, photographing old train stations."
   ],
   right: [
     "His avocation as a weekend blacksmith explains the burns on his hands.",
@@ -1792,13 +1792,13 @@ const SENTENCES = {
 },
 
 "Intrepid": {
-  gap: [
-    "The ___ reporter filed her story from a rooftop while shells were landing two streets away.",
-    "Our ___ toddler climbed the big slide, shooed off her father and went down head first.",
-    "Only the most ___ diners order the live octopus.",
-    "Two ___ pensioners are riding a tandem from Perth to Cairns with nothing but a tent and a teapot.",
-    "An ___ goalkeeper, she'd dive at anyone's boots without a second thought.",
-    "While the rest of us stood on chairs, our ___ receptionist caught the snake in a wastepaper bin."
+  examples: [
+    "The intrepid reporter filed her story from a rooftop while shells were landing two streets away.",
+    "Our intrepid toddler climbed the big slide, shooed off her father and went down head first.",
+    "Only the most intrepid diners order the live octopus.",
+    "Two intrepid pensioners are riding a tandem from Perth to Cairns with nothing but a tent and a teapot.",
+    "An intrepid goalkeeper, she'd dive at anyone's boots without a second thought.",
+    "While the rest of us stood on chairs, our intrepid receptionist caught the snake in a wastepaper bin."
   ],
   right: [
     "The museum celebrates intrepid women who crossed Antarctica on skis.",
@@ -1813,13 +1813,13 @@ const SENTENCES = {
 },
 
 "Dissolute": {
-  gap: [
-    "The ___ prince gambled away two palaces and died at 31 of drink.",
-    "He spent his twenties in a ___ haze of nightclubs, affairs and breakfast champagne.",
-    "The band's tell-all memoir covers their most ___ years, including the week they can't remember in Berlin.",
-    "The coach has cleaned up a ___ squad known more for its all-night parties than its tackling.",
-    "Her uncle led a ___ life on the Riviera, funded by other men's wives.",
-    "The firm's ___ Friday lunches, which ended on Sunday, were banned after the lawsuit."
+  examples: [
+    "The dissolute prince gambled away two palaces and died at 31 of drink.",
+    "He spent his twenties in a dissolute haze of nightclubs, affairs and breakfast champagne.",
+    "The band's tell-all memoir covers their most dissolute years, including the week they can't remember in Berlin.",
+    "The coach has cleaned up a dissolute squad known more for its all-night parties than its tackling.",
+    "Her uncle led a dissolute life on the Riviera, funded by other men's wives.",
+    "The firm's dissolute Friday lunches, which ended on Sunday, were banned after the lawsuit."
   ],
   right: [
     "Byron is remembered as both a great poet and a dissolute charmer.",
@@ -1834,13 +1834,13 @@ const SENTENCES = {
 },
 
 "Contumacious": {
-  gap: [
-    "The judge fined the ___ witness, who'd ignored three court orders and called her \"love\".",
-    "One ___ monk refused to obey the abbot and was sent to a monastery in the mountains.",
-    "The ___ student wore his cap in every class, mostly because every teacher had told him to take it off.",
-    "League officials banned the ___ coach, who kept giving interviews after being ordered to stop.",
-    "A ___ passenger lit a second cigarette while the crew were still confiscating the first.",
-    "The housing committee dreads Mr Lau, a ___ tenant who treats every rule as a personal challenge."
+  examples: [
+    "The judge fined the contumacious witness, who'd ignored three court orders and called her \"love\".",
+    "One contumacious monk refused to obey the abbot and was sent to a monastery in the mountains.",
+    "The contumacious student wore his cap in every class, mostly because every teacher had told him to take it off.",
+    "League officials banned the contumacious coach, who kept giving interviews after being ordered to stop.",
+    "A contumacious passenger lit a second cigarette while the crew were still confiscating the first.",
+    "The housing committee dreads Mr Lau, a contumacious tenant who treats every rule as a personal challenge."
   ],
   right: [
     "The bishop called the priest contumacious for preaching after he'd been forbidden to.",
@@ -1855,13 +1855,13 @@ const SENTENCES = {
 },
 
 "Sycophantic": {
-  gap: [
-    "The ___ interviewer called the president \"a genius\" twice before asking his first question.",
-    "He's surrounded by ___ hangers-on who laugh at all his jokes and never pay for drinks.",
-    "Every time the boss changes her hair, the same ___ trio rush over to admire it.",
-    "The player's ___ agent told him he was the best in the world, even after he was dropped.",
-    "The state newspaper runs a daily ___ poem about the leader's wisdom.",
-    "Our tour guide became quite ___ once he realised my father owned a hotel chain."
+  examples: [
+    "The sycophantic interviewer called the president \"a genius\" twice before asking his first question.",
+    "He's surrounded by sycophantic hangers-on who laugh at all his jokes and never pay for drinks.",
+    "Every time the boss changes her hair, the same sycophantic trio rush over to admire it.",
+    "The player's sycophantic agent told him he was the best in the world, even after he was dropped.",
+    "The state newspaper runs a daily sycophantic poem about the leader's wisdom.",
+    "Our tour guide became quite sycophantic once he realised my father owned a hotel chain."
   ],
   right: [
     "The reviews from his own employees were embarrassingly sycophantic.",
@@ -1876,13 +1876,13 @@ const SENTENCES = {
 },
 
 "Autodidactic": {
-  gap: [
-    "He's an ___ chef who never set foot in a cooking school and now has two Michelin stars.",
-    "Her ___ grasp of Korean came from years of soap operas and a second-hand dictionary.",
-    "The engineer was entirely ___, having built his first radio at nine from library books.",
-    "The chess champion is ___, and has never had a coach in her life.",
-    "Many of our best programmers are ___, and learnt to code in their bedrooms.",
-    "Our guide was an ___ linguist who'd picked up five languages from passing tourists."
+  examples: [
+    "He's an autodidactic chef who never set foot in a cooking school and now has two Michelin stars.",
+    "Her autodidactic grasp of Korean came from years of soap operas and a second-hand dictionary.",
+    "The engineer was entirely autodidactic, having built his first radio at nine from library books.",
+    "The chess champion is autodidactic, and has never had a coach in her life.",
+    "Many of our best programmers are autodidactic, and learnt to code in their bedrooms.",
+    "Our guide was an autodidactic linguist who'd picked up five languages from passing tourists."
   ],
   right: [
     "Van Gogh was largely autodidactic, apart from a few short spells in studios.",
@@ -1897,13 +1897,13 @@ const SENTENCES = {
 },
 
 "Priggish": {
-  gap: [
-    "Her ___ cousin refused to toast the bride because champagne \"sends the wrong message to children\".",
-    "He gave us a ___ lecture about jaywalking while we stood at an empty road at midnight.",
-    "The ___ prefect reported his own brother for having an untucked shirt.",
-    "Commentators mocked the ___ rule banning players from celebrating a goal with a hug.",
-    "It may sound ___, but I really do think you should return the extra dollar he gave you.",
-    "One ___ member of the book club wouldn't read anything with swearing in it, and told us we shouldn't either."
+  examples: [
+    "Her priggish cousin refused to toast the bride because champagne \"sends the wrong message to children\".",
+    "He gave us a priggish lecture about jaywalking while we stood at an empty road at midnight.",
+    "The priggish prefect reported his own brother for having an untucked shirt.",
+    "Commentators mocked the priggish rule banning players from celebrating a goal with a hug.",
+    "It may sound priggish, but I really do think you should return the extra dollar he gave you.",
+    "One priggish member of the book club wouldn't read anything with swearing in it, and told us we shouldn't either."
   ],
   right: [
     "The hero of the novel is so priggish that you end up cheering for the villain.",
@@ -1918,13 +1918,13 @@ const SENTENCES = {
 },
 
 "Punctilious": {
-  gap: [
-    "The butler was ___ about place settings and measured the gap between the forks.",
-    "She's so ___ that she sends a thank-you card for a thank-you card.",
-    "The embassy's ___ protocol officer made the king wait because the anthems were in the wrong order.",
-    "The umpire is ___ and checks the height of the net before every set.",
-    "Our accountant is ___ about receipts and once queried a 40-cent carrot.",
-    "Our host in Kyoto was ___ about the tea ceremony, correcting how far we turned the bowl."
+  examples: [
+    "The butler was punctilious about place settings and measured the gap between the forks.",
+    "She's so punctilious that she sends a thank-you card for a thank-you card.",
+    "The embassy's punctilious protocol officer made the king wait because the anthems were in the wrong order.",
+    "The umpire is punctilious and checks the height of the net before every set.",
+    "Our accountant is punctilious about receipts and once queried a 40-cent carrot.",
+    "Our host in Kyoto was punctilious about the tea ceremony, correcting how far we turned the bowl."
   ],
   right: [
     "He's punctilious in paying his debts, down to the last cent.",
@@ -1939,13 +1939,13 @@ const SENTENCES = {
 },
 
 "Temerity": {
-  gap: [
-    "He had the ___ to ask for a pay rise an hour after crashing the company car.",
-    "One fan had the ___ to tell the world champion how to fix her backhand.",
-    "A junior senator had the ___ to interrupt the prime minister in the middle of a speech.",
-    "My housemate had the ___ to eat my leftovers and then complain they were too salty.",
-    "No one had the ___ to tell the emperor that his new robes looked ridiculous.",
-    "She had the ___ to send back the soup at a restaurant run by her own mother-in-law."
+  examples: [
+    "He had the temerity to ask for a pay rise an hour after crashing the company car.",
+    "One fan had the temerity to tell the world champion how to fix her backhand.",
+    "A junior senator had the temerity to interrupt the prime minister in the middle of a speech.",
+    "My housemate had the temerity to eat my leftovers and then complain they were too salty.",
+    "No one had the temerity to tell the emperor that his new robes looked ridiculous.",
+    "She had the temerity to send back the soup at a restaurant run by her own mother-in-law."
   ],
   right: [
     "I can't believe he had the temerity to park in the chairman's spot.",
@@ -1960,13 +1960,13 @@ const SENTENCES = {
 },
 
 "Foible": {
-  gap: [
-    "His one ___ is that he can't leave the house without checking the iron, even when he hasn't used it.",
-    "Sharing an office with Ravi means putting up with his one ___, which is humming while he types.",
-    "After forty years of marriage, she regards his fear of pigeons as a charming ___.",
-    "Every great batter has a ___, and his is insisting on putting the left pad on first.",
-    "The biography forgives the queen's every ___, including the secret love of professional wrestling.",
-    "Her only ___ as a travel companion is that she must photograph every single meal."
+  examples: [
+    "His one foible is that he can't leave the house without checking the iron, even when he hasn't used it.",
+    "Sharing an office with Ravi means putting up with his one foible, which is humming while he types.",
+    "After forty years of marriage, she regards his fear of pigeons as a charming foible.",
+    "Every great batter has a foible, and his is insisting on putting the left pad on first.",
+    "The biography forgives the queen's every foible, including the secret love of professional wrestling.",
+    "Her only foible as a travel companion is that she must photograph every single meal."
   ],
   right: [
     "Talking to his plants is a harmless foible, and the plants seem to like it.",
@@ -1981,13 +1981,13 @@ const SENTENCES = {
 },
 
 "Rascality": {
-  gap: [
-    "Tying the teacher's shoelaces together was exactly the sort of ___ you'd expect from those two.",
-    "The market was famous for its ___, and you counted your change, your fingers and your children.",
-    "Grandad's stories of boyhood ___ usually involve a stolen watermelon and an angry farmer.",
-    "The old fight promoter was loved for his ___, selling the same front-row seat three times with a wink.",
-    "The papers enjoyed the ___ of the candidate who'd voted twice and kissed every baby in town.",
-    "There's a gleam of ___ in her eye that means somebody's about to find a frog in their lunchbox."
+  examples: [
+    "Tying the teacher's shoelaces together was exactly the sort of rascality you'd expect from those two.",
+    "The market was famous for its rascality, and you counted your change, your fingers and your children.",
+    "Grandad's stories of boyhood rascality usually involve a stolen watermelon and an angry farmer.",
+    "The old fight promoter was loved for his rascality, selling the same front-row seat three times with a wink.",
+    "The papers enjoyed the rascality of the candidate who'd voted twice and kissed every baby in town.",
+    "There's a gleam of rascality in her eye that means somebody's about to find a frog in their lunchbox."
   ],
   right: [
     "The pirate museum celebrates two centuries of rascality on the high seas.",
@@ -2002,13 +2002,13 @@ const SENTENCES = {
 },
 
 "Recalcitrant": {
-  gap: [
-    "The ___ donkey sat down in the middle of the track and nothing would shift him.",
-    "I spent the morning fighting a ___ printer that flatly refused to recognise its own ink.",
-    "A few ___ states are still refusing to sign the water agreement.",
-    "The coach dropped two ___ players who kept skipping training and ignoring the curfew.",
-    "It took three of us and a biscuit to get the ___ toddler into his car seat.",
-    "Staff who'd been ___ about the new system were finally won over by a shorter day."
+  examples: [
+    "The recalcitrant donkey sat down in the middle of the track and nothing would shift him.",
+    "I spent the morning fighting a recalcitrant printer that flatly refused to recognise its own ink.",
+    "A few recalcitrant states are still refusing to sign the water agreement.",
+    "The coach dropped two recalcitrant players who kept skipping training and ignoring the curfew.",
+    "It took three of us and a biscuit to get the recalcitrant toddler into his car seat.",
+    "Staff who'd been recalcitrant about the new system were finally won over by a shorter day."
   ],
   right: [
     "The recalcitrant zip on my suitcase nearly made us miss the train.",
@@ -2023,13 +2023,13 @@ const SENTENCES = {
 },
 
 "Magnanimous": {
-  gap: [
-    "___ in victory, she hugged her opponent and told the crowd he'd deserved to win.",
-    "It was ___ of Lena to wish her ex well at his wedding, and even dance with the bride.",
-    "The winning candidate gave a ___ speech praising the woman he'd just beaten.",
-    "He'd been badly treated by the firm, yet was ___ enough to train his own replacement.",
-    "The guesthouse owner was ___ about the broken window and wouldn't let us pay a cent.",
-    "My brother crashed my car, and I was less than ___ about it."
+  examples: [
+    "Magnanimous in victory, she hugged her opponent and told the crowd he'd deserved to win.",
+    "It was magnanimous of Lena to wish her ex well at his wedding, and even dance with the bride.",
+    "The winning candidate gave a magnanimous speech praising the woman he'd just beaten.",
+    "He'd been badly treated by the firm, yet was magnanimous enough to train his own replacement.",
+    "The guesthouse owner was magnanimous about the broken window and wouldn't let us pay a cent.",
+    "My brother crashed my car, and I was less than magnanimous about it."
   ],
   right: [
     "In a magnanimous gesture, the team shared its prize money with the side it had knocked out.",
@@ -2044,13 +2044,13 @@ const SENTENCES = {
 },
 
 "Conjecture": {
-  gap: [
-    "Nobody saw who took the painting, so for now every theory is pure ___.",
-    "The cause of the crash is still a matter of ___, and investigators won't report until June.",
-    "There's been plenty of ___ in the office about who's replacing Helen, but nobody actually knows.",
-    "What dinosaurs sounded like is largely ___, since vocal cords don't fossilise.",
-    "Transfer talk is mostly ___ at this stage, and the club hasn't confirmed a thing.",
-    "Why the locals painted every door blue is a matter of ___, but our guide had four good stories."
+  examples: [
+    "Nobody saw who took the painting, so for now every theory is pure conjecture.",
+    "The cause of the crash is still a matter of conjecture, and investigators won't report until June.",
+    "There's been plenty of conjecture in the office about who's replacing Helen, but nobody actually knows.",
+    "What dinosaurs sounded like is largely conjecture, since vocal cords don't fossilise.",
+    "Transfer talk is mostly conjecture at this stage, and the club hasn't confirmed a thing.",
+    "Why the locals painted every door blue is a matter of conjecture, but our guide had four good stories."
   ],
   right: [
     "The biography is short on facts about his childhood and long on conjecture.",
@@ -2065,13 +2065,13 @@ const SENTENCES = {
 },
 
 "Confound": {
-  gap: [
-    "The magician's last trick continues to ___ even other magicians.",
-    "The Aussies hope to ___ the experts again by winning with a team nobody has heard of.",
-    "Her recovery continues to ___ doctors, who'd given her six months to live in 2009.",
-    "Tokyo's station signs can ___ even seasoned travellers, so leave an extra half hour.",
-    "My nan's crossword answers regularly ___ the rest of us, and she won't explain them.",
-    "The latest jobs figures ___ economists, who'd predicted exactly the opposite."
+  examples: [
+    "The magician's last trick continues to confound even other magicians.",
+    "The Aussies hope to confound the experts again by winning with a team nobody has heard of.",
+    "Her recovery continues to confound doctors, who'd given her six months to live in 2009.",
+    "Tokyo's station signs can confound even seasoned travellers, so leave an extra half hour.",
+    "My nan's crossword answers regularly confound the rest of us, and she won't explain them.",
+    "The latest jobs figures confound economists, who'd predicted exactly the opposite."
   ],
   right: [
     "The puzzle was designed to confound anyone who tried to solve it by logic alone.",
@@ -2086,13 +2086,13 @@ const SENTENCES = {
 },
 
 "Incredulous": {
-  gap: [
-    "She was ___ when the mechanic told her the noise was a possum.",
-    "\"You paid how much?\" he asked, ___, holding up the tiny handbag.",
-    "Commentators were ___ as the last-placed team scored its sixth goal in ten minutes.",
-    "I gave the customs officer an ___ look when he asked if the walking stick was a weapon.",
-    "Staff were ___ when they heard that the man who'd sunk the company was getting a bonus.",
-    "Residents watched, ___, as the council painted a bike lane straight into a tree."
+  examples: [
+    "She was incredulous when the mechanic told her the noise was a possum.",
+    "\"You paid how much?\" he asked, incredulous, holding up the tiny handbag.",
+    "Commentators were incredulous as the last-placed team scored its sixth goal in ten minutes.",
+    "I gave the customs officer an incredulous look when he asked if the walking stick was a weapon.",
+    "Staff were incredulous when they heard that the man who'd sunk the company was getting a bonus.",
+    "Residents watched, incredulous, as the council painted a bike lane straight into a tree."
   ],
   right: [
     "He read the letter three times with an incredulous grin: he really had won the house.",
@@ -2107,13 +2107,13 @@ const SENTENCES = {
 },
 
 "Multifarious": {
-  gap: [
-    "The corner shop's ___ stock includes fishing bait, wedding cards, batteries and fresh samosas.",
-    "Her ___ talents run from welding to opera to training falcons.",
-    "The causes of the housing crisis are ___: planning, tax, wages and migration all play a part.",
-    "The caretaker's ___ duties take in plumbing, gardening, night security and the school pantomime.",
-    "The decathlon tests an athlete's ___ skills, from pole vault to the 1,500 metres.",
-    "The night market's ___ stalls sell everything from grilled squid to second-hand saxophones."
+  examples: [
+    "The corner shop's multifarious stock includes fishing bait, wedding cards, batteries and fresh samosas.",
+    "Her multifarious talents run from welding to opera to training falcons.",
+    "The causes of the housing crisis are multifarious: planning, tax, wages and migration all play a part.",
+    "The caretaker's multifarious duties take in plumbing, gardening, night security and the school pantomime.",
+    "The decathlon tests an athlete's multifarious skills, from pole vault to the 1,500 metres.",
+    "The night market's multifarious stalls sell everything from grilled squid to second-hand saxophones."
   ],
   right: [
     "He has multifarious business interests, including a vineyard, a gym chain and a funeral home.",
@@ -2128,13 +2128,13 @@ const SENTENCES = {
 },
 
 "Delineate": {
-  gap: [
-    "The contract should clearly ___ which repairs are yours and which are the landlord's.",
-    "White stones ___ the edge of the track, so walkers can follow it in the fog.",
-    "The report fails to ___ who was responsible for what on the night of the fire.",
-    "Fresh paint will ___ the three-point line before Friday's game.",
-    "We sat down as a share house to ___ who does the bins, who does the bathroom and who pays when.",
-    "My new boss likes to ___ everybody's role on a giant chart, with arrows."
+  examples: [
+    "The contract should clearly delineate which repairs are yours and which are the landlord's.",
+    "White stones delineate the edge of the track, so walkers can follow it in the fog.",
+    "The report fails to delineate who was responsible for what on the night of the fire.",
+    "Fresh paint will delineate the three-point line before Friday's game.",
+    "We sat down as a share house to delineate who does the bins, who does the bathroom and who pays when.",
+    "My new boss likes to delineate everybody's role on a giant chart, with arrows."
   ],
   right: [
     "The map uses dotted lines to delineate the old tribal boundaries.",
@@ -2149,13 +2149,13 @@ const SENTENCES = {
 },
 
 "Elucidate": {
-  gap: [
-    "Could you ___ that last point? I understood everything up to the word \"however\".",
-    "The diagrams on page nine ___ what three pages of text had only muddied.",
-    "Asked to ___ his comments about tax, the minister simply repeated them more slowly.",
-    "The coach used salt and pepper shakers to ___ the new defensive system over lunch.",
-    "The museum's audio guide helps to ___ paintings that would otherwise look like spilt soup.",
-    "I asked the mechanic to ___, and he drew me a picture of a very sad gearbox."
+  examples: [
+    "Could you elucidate that last point? I understood everything up to the word \"however\".",
+    "The diagrams on page nine elucidate what three pages of text had only muddied.",
+    "Asked to elucidate his comments about tax, the minister simply repeated them more slowly.",
+    "The coach used salt and pepper shakers to elucidate the new defensive system over lunch.",
+    "The museum's audio guide helps to elucidate paintings that would otherwise look like spilt soup.",
+    "I asked the mechanic to elucidate, and he drew me a picture of a very sad gearbox."
   ],
   right: [
     "The letters found in the attic elucidate the strange terms of his will.",
@@ -2170,13 +2170,13 @@ const SENTENCES = {
 },
 
 "Tacit": {
-  gap: [
-    "There's a ___ rule in our office that whoever empties the coffee pot makes the next one.",
-    "By saying nothing, the minister gave ___ approval to the plan.",
-    "We had a ___ agreement that neither of us would ever mention the karaoke night.",
-    "Surfers at this beach follow a ___ code about who gets which wave, and nobody will explain it to you.",
-    "Both captains had a ___ understanding that the final over wouldn't get nasty.",
-    "Haggling here relies on a ___ bargain: you pretend to walk away, and he pretends to be hurt."
+  examples: [
+    "There's a tacit rule in our office that whoever empties the coffee pot makes the next one.",
+    "By saying nothing, the minister gave tacit approval to the plan.",
+    "We had a tacit agreement that neither of us would ever mention the karaoke night.",
+    "Surfers at this beach follow a tacit code about who gets which wave, and nobody will explain it to you.",
+    "Both captains had a tacit understanding that the final over wouldn't get nasty.",
+    "Haggling here relies on a tacit bargain: you pretend to walk away, and he pretends to be hurt."
   ],
   right: [
     "Her silence was taken as tacit consent, and the builders started on Monday.",
@@ -2191,13 +2191,13 @@ const SENTENCES = {
 },
 
 "Heuristic": {
-  gap: [
-    "\"If the pan's smoking, it's too hot\" is a good ___ for new cooks.",
-    "Chess players rely on a simple ___, such as controlling the centre, when they can't calculate every move.",
-    "My packing ___ is to lay everything out, then take half the clothes and twice the money.",
-    "\"Never invest in what you can't explain\" is a ___ that has saved her clients a fortune.",
-    "Doctors in a busy emergency ward use a quick ___ to decide who needs to be seen first.",
-    "I've got a dating ___: if they're rude to the waiter, there's no second date."
+  examples: [
+    "\"If the pan's smoking, it's too hot\" is a good heuristic for new cooks.",
+    "Chess players rely on a simple heuristic, such as controlling the centre, when they can't calculate every move.",
+    "My packing heuristic is to lay everything out, then take half the clothes and twice the money.",
+    "\"Never invest in what you can't explain\" is a heuristic that has saved her clients a fortune.",
+    "Doctors in a busy emergency ward use a quick heuristic to decide who needs to be seen first.",
+    "I've got a dating heuristic: if they're rude to the waiter, there's no second date."
   ],
   right: [
     "The software uses a heuristic to guess which emails are junk.",
@@ -2212,13 +2212,13 @@ const SENTENCES = {
 },
 
 "Paradox": {
-  gap: [
-    "It's a ___ that the more choice we have in the supermarket, the less happy we are with what we pick.",
-    "Here's the ___ of our family: we only ever get along when we're arguing.",
-    "The ___ of air travel is that you spend all day rushing in order to sit still.",
-    "Her coaching is built on a ___, that to run faster you first have to relax.",
-    "Economists call it a ___ that countries with huge oil wealth are often poor.",
-    "It sounds like a ___, but our busiest staff are the ones with time to help."
+  examples: [
+    "It's a paradox that the more choice we have in the supermarket, the less happy we are with what we pick.",
+    "Here's the paradox of our family: we only ever get along when we're arguing.",
+    "The paradox of air travel is that you spend all day rushing in order to sit still.",
+    "Her coaching is built on a paradox, that to run faster you first have to relax.",
+    "Economists call it a paradox that countries with huge oil wealth are often poor.",
+    "It sounds like a paradox, but our busiest staff are the ones with time to help."
   ],
   right: [
     "\"This statement is false\" is a famous paradox that has kept philosophers awake for centuries.",
@@ -2233,13 +2233,13 @@ const SENTENCES = {
 },
 
 "Myopic": {
-  gap: [
-    "Cutting the training budget was ___, and five years later the company has nobody who can do the job.",
-    "It's ___ to sell off the parks for housing and then wonder where children will play.",
-    "The club's ___ focus on this week's result has left it without any young players coming through.",
-    "Without my glasses I'm so ___ that I once waved at a letterbox.",
-    "She called the energy plan ___ because it ignored everything past the next election.",
-    "We made the ___ decision to save $20 on the hostel, and paid for it with bedbugs."
+  examples: [
+    "Cutting the training budget was myopic, and five years later the company has nobody who can do the job.",
+    "It's myopic to sell off the parks for housing and then wonder where children will play.",
+    "The club's myopic focus on this week's result has left it without any young players coming through.",
+    "Without my glasses I'm so myopic that I once waved at a letterbox.",
+    "She called the energy plan myopic because it ignored everything past the next election.",
+    "We made the myopic decision to save $20 on the hostel, and paid for it with bedbugs."
   ],
   right: [
     "His myopic obsession with quarterly profits almost ruined the firm.",
@@ -2254,13 +2254,13 @@ const SENTENCES = {
 },
 
 "Congruent": {
-  gap: [
-    "His actions weren't ___ with his promises, so in the end we stopped listening to the promises.",
-    "The two witnesses gave ___ accounts of the robbery, down to the colour of the getaway van.",
-    "I left the job because its values weren't ___ with mine.",
-    "The coach wants a style of play ___ with the players she actually has.",
-    "Cut two ___ triangles from the felt, so that one fits exactly on top of the other.",
-    "Cruise ships of that size aren't ___ with the quiet, unspoilt image the island sells."
+  examples: [
+    "His actions weren't congruent with his promises, so in the end we stopped listening to the promises.",
+    "The two witnesses gave congruent accounts of the robbery, down to the colour of the getaway van.",
+    "I left the job because its values weren't congruent with mine.",
+    "The coach wants a style of play congruent with the players she actually has.",
+    "Cut two congruent triangles from the felt, so that one fits exactly on top of the other.",
+    "Cruise ships of that size aren't congruent with the quiet, unspoilt image the island sells."
   ],
   right: [
     "The DNA results were congruent with the story she'd told all along.",
@@ -2275,13 +2275,13 @@ const SENTENCES = {
 },
 
 "Anachronistic": {
-  gap: [
-    "The film is set in 1850, so the hero's wristwatch is a bit ___.",
-    "The courtroom wigs look ___ next to the laptops and video screens.",
-    "The club's ban on women in the front bar was ___ even when I joined in the nineties.",
-    "Paying for everything by cheque makes my father seem charmingly ___ at the supermarket.",
-    "Steam trains still run there, an ___ sight against the glass towers.",
-    "An ___ rule still requires our office to keep a fax machine in case the bank calls."
+  examples: [
+    "The film is set in 1850, so the hero's wristwatch is a bit anachronistic.",
+    "The courtroom wigs look anachronistic next to the laptops and video screens.",
+    "The club's ban on women in the front bar was anachronistic even when I joined in the nineties.",
+    "Paying for everything by cheque makes my father seem charmingly anachronistic at the supermarket.",
+    "Steam trains still run there, an anachronistic sight against the glass towers.",
+    "An anachronistic rule still requires our office to keep a fax machine in case the bank calls."
   ],
   right: [
     "Critics enjoyed the anachronistic pop songs in the Tudor drama.",
@@ -2296,13 +2296,13 @@ const SENTENCES = {
 },
 
 "Unerringly": {
-  gap: [
-    "My daughter can ___ find the one muddy puddle in a dry car park.",
-    "The homing pigeon flew ___ back to its loft from 400 kilometres away.",
-    "He has ___ good taste in music, and every album he's recommended has been a winner.",
-    "She threw ___, hitting the stumps from the boundary three times in one afternoon.",
-    "The old fisherman steered us ___ through the reef in the dark, without a light or a map.",
-    "Our receptionist ___ guesses which callers are trying to sell something."
+  examples: [
+    "My daughter can unerringly find the one muddy puddle in a dry car park.",
+    "The homing pigeon flew unerringly back to its loft from 400 kilometres away.",
+    "He has unerringly good taste in music, and every album he's recommended has been a winner.",
+    "She threw unerringly, hitting the stumps from the boundary three times in one afternoon.",
+    "The old fisherman steered us unerringly through the reef in the dark, without a light or a map.",
+    "Our receptionist unerringly guesses which callers are trying to sell something."
   ],
   right: [
     "The polls were unerringly accurate this time, right down to the last seat.",
@@ -2317,13 +2317,13 @@ const SENTENCES = {
 },
 
 "Haphazardly": {
-  gap: [
-    "Books were stacked so ___ that finding the one on tax took me all afternoon.",
-    "The town grew ___, with streets that stop dead in the middle of paddocks.",
-    "Vaccines were handed out so ___ that some villages got double doses and others got none.",
-    "He packed ___, and arrived in Oslo with four belts and no trousers.",
-    "The under-sevens ran about ___ after the ball, and at one point both keepers were in the same goal.",
-    "Files had been named so ___ that the final version was called \"draft_old_2_USE\"."
+  examples: [
+    "Books were stacked so haphazardly that finding the one on tax took me all afternoon.",
+    "The town grew haphazardly, with streets that stop dead in the middle of paddocks.",
+    "Vaccines were handed out so haphazardly that some villages got double doses and others got none.",
+    "He packed haphazardly, and arrived in Oslo with four belts and no trousers.",
+    "The under-sevens ran about haphazardly after the ball, and at one point both keepers were in the same goal.",
+    "Files had been named so haphazardly that the final version was called \"draft_old_2_USE\"."
   ],
   right: [
     "Cars were parked haphazardly across the lawn, some of them facing each other.",
@@ -2338,13 +2338,13 @@ const SENTENCES = {
 },
 
 "Extraneously": {
-  gap: [
-    "The report was padded ___ with charts that had nothing to do with the question.",
-    "He kept commenting ___ on the decor while we were trying to discuss the lease.",
-    "The lawyer objected that details of her client's divorce had been ___ introduced into a case about a fence.",
-    "The film ___ throws in a car chase that the story never needed.",
-    "My aunt tells a good travel story, but she ___ includes what everyone had for breakfast.",
-    "The commentator rambled ___ about his garden while two goals went in."
+  examples: [
+    "The report was padded extraneously with charts that had nothing to do with the question.",
+    "He kept commenting extraneously on the decor while we were trying to discuss the lease.",
+    "The lawyer objected that details of her client's divorce had been extraneously introduced into a case about a fence.",
+    "The film extraneously throws in a car chase that the story never needed.",
+    "My aunt tells a good travel story, but she extraneously includes what everyone had for breakfast.",
+    "The commentator rambled extraneously about his garden while two goals went in."
   ],
   right: [
     "The essay was marked down for extraneously quoting poets who had nothing to do with the topic.",
@@ -2359,13 +2359,13 @@ const SENTENCES = {
 },
 
 "Fanciful": {
-  gap: [
-    "The idea that we could renovate the whole house in a weekend now seems ___.",
-    "He told the kids a ___ story about a dragon who worked at the post office.",
-    "The court rejected his ___ claim that the drugs had been planted by a seagull.",
-    "Talk of the club winning the title is ___ when it hasn't won a game since May.",
-    "The brochure's ___ map shows a beach where there's really a cement works.",
-    "She had a ___ notion of opening a cafe for cats, until she saw the health regulations."
+  examples: [
+    "The idea that we could renovate the whole house in a weekend now seems fanciful.",
+    "He told the kids a fanciful story about a dragon who worked at the post office.",
+    "The court rejected his fanciful claim that the drugs had been planted by a seagull.",
+    "Talk of the club winning the title is fanciful when it hasn't won a game since May.",
+    "The brochure's fanciful map shows a beach where there's really a cement works.",
+    "She had a fanciful notion of opening a cafe for cats, until she saw the health regulations."
   ],
   right: [
     "The ceiling is painted with fanciful creatures, half fish and half lion.",
@@ -2380,13 +2380,13 @@ const SENTENCES = {
 },
 
 "Paradigmatic": {
-  gap: [
-    "Finland is the ___ case that every education expert reaches for when they talk about good schools.",
-    "Her start-up is the ___ Silicon Valley success: a garage, a big idea and a billion dollars by thirty.",
-    "The 1999 final is often shown to young players as the ___ comeback.",
-    "For many travellers Santorini is the ___ Greek island, all white walls and blue domes.",
-    "Lawyers study the 1932 snail-in-the-bottle case as the ___ example of negligence.",
-    "My grandparents' marriage was ___ of their generation: one job, one house and separate armchairs."
+  examples: [
+    "Finland is the paradigmatic case that every education expert reaches for when they talk about good schools.",
+    "Her start-up is the paradigmatic Silicon Valley success: a garage, a big idea and a billion dollars by thirty.",
+    "The 1999 final is often shown to young players as the paradigmatic comeback.",
+    "For many travellers Santorini is the paradigmatic Greek island, all white walls and blue domes.",
+    "Lawyers study the 1932 snail-in-the-bottle case as the paradigmatic example of negligence.",
+    "My grandparents' marriage was paradigmatic of their generation: one job, one house and separate armchairs."
   ],
   right: [
     "Darwin's finches are the paradigmatic example of evolution in action.",
@@ -2401,13 +2401,13 @@ const SENTENCES = {
 },
 
 "Acuity": {
-  gap: [
-    "At 91 she still had the mental ___ to beat her grandchildren at chess and tell them where they went wrong.",
-    "An eagle's visual ___ lets it spot a rabbit from three kilometres up.",
-    "The interviewer's ___ was obvious from the one question that made the minister go pale.",
-    "Tests showed the batter's visual ___ was so good that she could read the seam on a ball at full pace.",
-    "Jet lag had dulled my ___ to the point where I tried to pay for coffee with my passport.",
-    "She was hired for her political ___, and saw the leadership challenge coming months before anyone else."
+  examples: [
+    "At 91 she still had the mental acuity to beat her grandchildren at chess and tell them where they went wrong.",
+    "An eagle's visual acuity lets it spot a rabbit from three kilometres up.",
+    "The interviewer's acuity was obvious from the one question that made the minister go pale.",
+    "Tests showed the batter's visual acuity was so good that she could read the seam on a ball at full pace.",
+    "Jet lag had dulled my acuity to the point where I tried to pay for coffee with my passport.",
+    "She was hired for her political acuity, and saw the leadership challenge coming months before anyone else."
   ],
   right: [
     "Sleep loss affects mental acuity as badly as a few drinks.",
@@ -2422,13 +2422,13 @@ const SENTENCES = {
 },
 
 "Salient": {
-  gap: [
-    "Skip the history, Dave, and just give me the ___ points before my next meeting.",
-    "The most ___ fact in the whole report was buried in a footnote on page 212.",
-    "The guidebook runs to 800 pages, so I photographed the ___ bits and left it at home.",
-    "The commentator summed up the ___ moments of a five-day Test in under a minute.",
-    "Her red hair was her most ___ feature, and the first thing every witness mentioned.",
-    "When you tell Mum about the crash, perhaps leave out one ___ detail: that it was her car."
+  examples: [
+    "Skip the history, Dave, and just give me the salient points before my next meeting.",
+    "The most salient fact in the whole report was buried in a footnote on page 212.",
+    "The guidebook runs to 800 pages, so I photographed the salient bits and left it at home.",
+    "The commentator summed up the salient moments of a five-day Test in under a minute.",
+    "Her red hair was her most salient feature, and the first thing every witness mentioned.",
+    "When you tell Mum about the crash, perhaps leave out one salient detail: that it was her car."
   ],
   right: [
     "The judge asked both lawyers to stick to the salient issues.",
@@ -2443,13 +2443,13 @@ const SENTENCES = {
 },
 
 "Ostensibly": {
-  gap: [
-    "He came round ___ to return a book, but stayed for dinner and asked about my sister twice.",
-    "The trip was ___ for research, although the only thing anyone studied was the wine list.",
-    "The two parties are ___ rivals, but they vote the same way on almost everything.",
-    "She took the ___ dull job in the archives so that she could photograph the secret files.",
-    "The player was rested, ___ with a tight hamstring, on the same day he fell out with the coach.",
-    "My flatmate was ___ working from home, yet somehow finished three seasons of a cooking show."
+  examples: [
+    "He came round ostensibly to return a book, but stayed for dinner and asked about my sister twice.",
+    "The trip was ostensibly for research, although the only thing anyone studied was the wine list.",
+    "The two parties are ostensibly rivals, but they vote the same way on almost everything.",
+    "She took the ostensibly dull job in the archives so that she could photograph the secret files.",
+    "The player was rested, ostensibly with a tight hamstring, on the same day he fell out with the coach.",
+    "My flatmate was ostensibly working from home, yet somehow finished three seasons of a cooking show."
   ],
   right: [
     "The fund was ostensibly set up to help widows, but most of the money went on a yacht.",
@@ -2464,13 +2464,13 @@ const SENTENCES = {
 },
 
 "Cogitate": {
-  gap: [
-    "I need to ___ on your offer over the weekend before I sign anything.",
-    "Dad retires to the shed to ___, and comes back an hour later with a plan for the drains.",
-    "The committee will ___ for another month before telling us what was obvious in March.",
-    "Long train journeys are perfect for anyone who likes to stare out of the window and ___.",
-    "The chess champion would ___ for forty minutes and then move a single pawn.",
-    "Don't just ___ about asking her out, Tim, she's moving to Canada on Friday."
+  examples: [
+    "I need to cogitate on your offer over the weekend before I sign anything.",
+    "Dad retires to the shed to cogitate, and comes back an hour later with a plan for the drains.",
+    "The committee will cogitate for another month before telling us what was obvious in March.",
+    "Long train journeys are perfect for anyone who likes to stare out of the window and cogitate.",
+    "The chess champion would cogitate for forty minutes and then move a single pawn.",
+    "Don't just cogitate about asking her out, Tim, she's moving to Canada on Friday."
   ],
   right: [
     "He likes to cogitate in the bath, and has solved some of his best cases there.",
@@ -2485,13 +2485,13 @@ const SENTENCES = {
 },
 
 "Vacillate": {
-  gap: [
-    "I ___ between the salmon and the steak every time, then panic and order the soup.",
-    "Leaders who ___ in a crisis lose the trust of everyone waiting for orders.",
-    "We ___ every year between camping and a resort, and by the time we choose, both are booked out.",
-    "Managers can't afford to ___ when a client wants a yes or no by five o'clock.",
-    "Selectors continue to ___ over the last spot, naming one player at breakfast and another by lunch.",
-    "Teenagers ___ between wanting a lift and wanting you to park three streets away."
+  examples: [
+    "I vacillate between the salmon and the steak every time, then panic and order the soup.",
+    "Leaders who vacillate in a crisis lose the trust of everyone waiting for orders.",
+    "We vacillate every year between camping and a resort, and by the time we choose, both are booked out.",
+    "Managers can't afford to vacillate when a client wants a yes or no by five o'clock.",
+    "Selectors continue to vacillate over the last spot, naming one player at breakfast and another by lunch.",
+    "Teenagers vacillate between wanting a lift and wanting you to park three streets away."
   ],
   right: [
     "She tends to vacillate over big purchases and has test-driven the same car four times.",
@@ -2506,13 +2506,13 @@ const SENTENCES = {
 },
 
 "Obfuscate": {
-  gap: [
-    "Banks use pages of tiny print to ___ how much the loan will really cost.",
-    "Asked about the missing funds, the minister did his best to ___, talking for six minutes without an answer.",
-    "Our IT guy uses jargon to ___ the fact that he's just turned it off and on again.",
-    "The club tried to ___ the size of its debt by listing the stadium under three different names.",
-    "Airlines love to ___ the true price of a ticket, adding fees until the last click.",
-    "When I asked who'd eaten the cake, the kids tried to ___ with a long story about a raccoon."
+  examples: [
+    "Banks use pages of tiny print to obfuscate how much the loan will really cost.",
+    "Asked about the missing funds, the minister did his best to obfuscate, talking for six minutes without an answer.",
+    "Our IT guy uses jargon to obfuscate the fact that he's just turned it off and on again.",
+    "The club tried to obfuscate the size of its debt by listing the stadium under three different names.",
+    "Airlines love to obfuscate the true price of a ticket, adding fees until the last click.",
+    "When I asked who'd eaten the cake, the kids tried to obfuscate with a long story about a raccoon."
   ],
   right: [
     "The report seems designed to obfuscate who made the decision.",
@@ -2527,13 +2527,13 @@ const SENTENCES = {
 },
 
 "Equivocation": {
-  gap: [
-    "\"Did you read my email or not?\" she snapped. \"I want a yes or a no, and no more ___.\"",
-    "After weeks of ___ about whether he'd run again, the senator finally gave a straight answer.",
-    "The surgeon told us without ___ that the leg could not be saved.",
-    "\"It was mostly fine\" is the kind of ___ you use when you've hated your friend's play.",
-    "The coach backed his captain without a trace of ___: \"She plays, full stop.\"",
-    "The travel company's reply was pure ___, full of phrases like \"subject to availability\" and \"in due course\"."
+  examples: [
+    "\"Did you read my email or not?\" she snapped. \"I want a yes or a no, and no more equivocation.\"",
+    "After weeks of equivocation about whether he'd run again, the senator finally gave a straight answer.",
+    "The surgeon told us without equivocation that the leg could not be saved.",
+    "\"It was mostly fine\" is the kind of equivocation you use when you've hated your friend's play.",
+    "The coach backed his captain without a trace of equivocation: \"She plays, full stop.\"",
+    "The travel company's reply was pure equivocation, full of phrases like \"subject to availability\" and \"in due course\"."
   ],
   right: [
     "His equivocation about where he'd been that night made detectives suspicious.",
@@ -2548,13 +2548,13 @@ const SENTENCES = {
 },
 
 "Prevarication": {
-  gap: [
-    "\"The dog ate it\" was the latest ___ in a term-long campaign to avoid handing in the essay.",
-    "After an hour of ___, the witness finally admitted that she'd been in the house all along.",
-    "His ___ about the dent lasted until I pointed out the matching paint on the letterbox.",
-    "The inquiry grew tired of the bank's ___, with each executive claiming to have forgotten the meeting.",
-    "I asked the coach if I was being dropped and got ten minutes of ___ about \"squad balance\".",
-    "The tour company's ___ over refunds went from \"a system error\" to \"a public holiday in Peru\"."
+  examples: [
+    "\"The dog ate it\" was the latest prevarication in a term-long campaign to avoid handing in the essay.",
+    "After an hour of prevarication, the witness finally admitted that she'd been in the house all along.",
+    "His prevarication about the dent lasted until I pointed out the matching paint on the letterbox.",
+    "The inquiry grew tired of the bank's prevarication, with each executive claiming to have forgotten the meeting.",
+    "I asked the coach if I was being dropped and got ten minutes of prevarication about \"squad balance\".",
+    "The tour company's prevarication over refunds went from \"a system error\" to \"a public holiday in Peru\"."
   ],
   right: [
     "Her prevarication about her age began at forty and never stopped.",
@@ -2569,13 +2569,13 @@ const SENTENCES = {
 },
 
 "Aberration": {
-  gap: [
-    "Last week's 38-degree day was an ___, and we're back to jumpers and rain.",
-    "He'd never been late in nine years, so Tuesday was clearly an ___.",
-    "The team insists that the 7-nil loss was an ___ and not a sign of things to come.",
-    "One bad review among four hundred good ones is probably an ___, so we booked the hotel anyway.",
-    "Economists dismissed the sudden jump in prices as an ___ caused by the floods.",
-    "Her kindness to me that day was an ___, and by Monday she was back to slamming doors."
+  examples: [
+    "Last week's 38-degree day was an aberration, and we're back to jumpers and rain.",
+    "He'd never been late in nine years, so Tuesday was clearly an aberration.",
+    "The team insists that the 7-nil loss was an aberration and not a sign of things to come.",
+    "One bad review among four hundred good ones is probably an aberration, so we booked the hotel anyway.",
+    "Economists dismissed the sudden jump in prices as an aberration caused by the floods.",
+    "Her kindness to me that day was an aberration, and by Monday she was back to slamming doors."
   ],
   right: [
     "In a moment of aberration, he put the phone in the fridge and the milk in his bag.",
@@ -2590,13 +2590,13 @@ const SENTENCES = {
 },
 
 "Intransigence": {
-  gap: [
-    "The talks collapsed because of ___ on both sides, with neither willing to give up a single dollar.",
-    "Thanks to one neighbour's ___ over the fence, the whole street's renovation is on hold.",
-    "Management's ___ on weekend pay has led to a third strike this year.",
-    "My toddler's ___ on the subject of shoes meant that we missed the plane.",
-    "The player's ___ over his contract cost him the season: he wanted four years and wouldn't hear of three.",
-    "Faced with my flatmate's ___ about the heater, I bought a second jumper."
+  examples: [
+    "The talks collapsed because of intransigence on both sides, with neither willing to give up a single dollar.",
+    "Thanks to one neighbour's intransigence over the fence, the whole street's renovation is on hold.",
+    "Management's intransigence on weekend pay has led to a third strike this year.",
+    "My toddler's intransigence on the subject of shoes meant that we missed the plane.",
+    "The player's intransigence over his contract cost him the season: he wanted four years and wouldn't hear of three.",
+    "Faced with my flatmate's intransigence about the heater, I bought a second jumper."
   ],
   right: [
     "The ambassador blamed the other side's intransigence for the lack of a ceasefire.",
@@ -2611,13 +2611,13 @@ const SENTENCES = {
 },
 
 "Inextricable": {
-  gap: [
-    "There's an ___ link between the town and its steelworks: if one goes, so does the other.",
-    "Over thirty years of business, the brothers' finances had become an ___ tangle.",
-    "Fishing nets had wrapped the whale in an ___ knot that took divers six hours to cut through.",
-    "The haka and the All Blacks are ___, and nobody can picture one without the other.",
-    "In Naples, food and family are so ___ that our walking tour ended at the guide's grandmother's table.",
-    "In her memoir, grief and humour are ___, and you're never sure which one is making you cry."
+  examples: [
+    "There's an inextricable link between the town and its steelworks: if one goes, so does the other.",
+    "Over thirty years of business, the brothers' finances had become an inextricable tangle.",
+    "Fishing nets had wrapped the whale in an inextricable knot that took divers six hours to cut through.",
+    "The haka and the All Blacks are inextricable, and nobody can picture one without the other.",
+    "In Naples, food and family are so inextricable that our walking tour ended at the guide's grandmother's table.",
+    "In her memoir, grief and humour are inextricable, and you're never sure which one is making you cry."
   ],
   right: [
     "The fates of the two airlines are inextricable, since they share planes, pilots and debts.",
@@ -2632,13 +2632,13 @@ const SENTENCES = {
 },
 
 "Superfluous": {
-  gap: [
-    "The boss had already emailed, called and texted, so the meeting was completely ___.",
-    "With a summer this hot, the heated pool was ___, and we never once switched it on.",
-    "An editor's job is to cut every ___ word, including, in this sentence, \"very\" and \"really\".",
-    "Two umpires and eleven cameras made the third official seem ___.",
-    "The guard waved us through without a glance, which made our folder of documents ___.",
-    "You've brought a salad to a barbecue at Con's place? Sweet, but ___."
+  examples: [
+    "The boss had already emailed, called and texted, so the meeting was completely superfluous.",
+    "With a summer this hot, the heated pool was superfluous, and we never once switched it on.",
+    "An editor's job is to cut every superfluous word, including, in this sentence, \"very\" and \"really\".",
+    "Two umpires and eleven cameras made the third official seem superfluous.",
+    "The guard waved us through without a glance, which made our folder of documents superfluous.",
+    "You've brought a salad to a barbecue at Con's place? Sweet, but superfluous."
   ],
   right: [
     "Once the bridge opened, the ferry became superfluous.",
@@ -2653,13 +2653,13 @@ const SENTENCES = {
 },
 
 "Expedient": {
-  gap: [
-    "Blaming the intern was ___, but everyone knew who had really lost the file.",
-    "The government found it ___ to drop the policy a week before the election.",
-    "It might be ___ to tell Nan you love the jumper, even if you never wear it.",
-    "The captain made the ___ choice to play for a draw, which got a point and a chorus of boos.",
-    "Cutting the safety course was an ___ way to save money, and it ended in a lawsuit.",
-    "Hitching a ride with a bridal party was the most ___ way out of Naples during the strike."
+  examples: [
+    "Blaming the intern was expedient, but everyone knew who had really lost the file.",
+    "The government found it expedient to drop the policy a week before the election.",
+    "It might be expedient to tell Nan you love the jumper, even if you never wear it.",
+    "The captain made the expedient choice to play for a draw, which got a point and a chorus of boos.",
+    "Cutting the safety course was an expedient way to save money, and it ended in a lawsuit.",
+    "Hitching a ride with a bridal party was the most expedient way out of Naples during the strike."
   ],
   right: [
     "Politicians tend to support whichever side is politically expedient at the time.",
@@ -2674,13 +2674,13 @@ const SENTENCES = {
 },
 
 "Expediency": {
-  gap: [
-    "He voted for the bill out of political ___, not because he believed a word of it.",
-    "The school chose ___ over fairness and punished the whole class instead of finding the culprit.",
-    "Their merger was a matter of ___: neither firm liked the other, but both needed the cash.",
-    "Picking the sponsor's son was pure ___: he wasn't good enough, but the club needed the money.",
-    "Friendships built on ___ don't survive a house move, especially one with a piano.",
-    "For the sake of ___ we skipped the queue by pretending to be with the school group, and I'm not proud of it."
+  examples: [
+    "He voted for the bill out of political expediency, not because he believed a word of it.",
+    "The school chose expediency over fairness and punished the whole class instead of finding the culprit.",
+    "Their merger was a matter of expediency: neither firm liked the other, but both needed the cash.",
+    "Picking the sponsor's son was pure expediency: he wasn't good enough, but the club needed the money.",
+    "Friendships built on expediency don't survive a house move, especially one with a piano.",
+    "For the sake of expediency we skipped the queue by pretending to be with the school group, and I'm not proud of it."
   ],
   right: [
     "History will judge whether the treaty was wisdom or mere expediency.",
@@ -2695,13 +2695,13 @@ const SENTENCES = {
 },
 
 "Probity": {
-  gap: [
-    "After the bribery scandal, the council hired an outsider of known ___ to run its finances.",
-    "The treasurer's ___ was never in doubt: she once drove back to the shop to return ten cents.",
-    "Judges must show complete ___, which is why she refused even a free coffee.",
-    "A referee's ___ matters more than his fitness, and this one had just bought a very nice car.",
-    "My uncle has all the ___ of a used-car salesman, so count your change.",
-    "We trusted our guide's ___ enough to hand over the whole group's cash, and he brought back every receipt."
+  examples: [
+    "After the bribery scandal, the council hired an outsider of known probity to run its finances.",
+    "The treasurer's probity was never in doubt: she once drove back to the shop to return ten cents.",
+    "Judges must show complete probity, which is why she refused even a free coffee.",
+    "A referee's probity matters more than his fitness, and this one had just bought a very nice car.",
+    "My uncle has all the probity of a used-car salesman, so count your change.",
+    "We trusted our guide's probity enough to hand over the whole group's cash, and he brought back every receipt."
   ],
   right: [
     "The bank spent years rebuilding its reputation for probity.",
@@ -2716,13 +2716,13 @@ const SENTENCES = {
 },
 
 "Sagacious": {
-  gap: [
-    "Her grandfather gave her one ___ piece of advice: never buy a boat.",
-    "The ___ old coach said nothing at half-time except \"Kick it to Mia\", and they won by ten.",
-    "A ___ investor, he sold everything the month before the crash.",
-    "We relied on our ___ skipper, who took one look at the clouds and turned for home.",
-    "The village elder was so ___ that couples walked for two days to have her settle an argument.",
-    "My most ___ friend listened to the whole saga, sipped her tea and said, \"You already know, don't you?\""
+  examples: [
+    "Her grandfather gave her one sagacious piece of advice: never buy a boat.",
+    "The sagacious old coach said nothing at half-time except \"Kick it to Mia\", and they won by ten.",
+    "A sagacious investor, he sold everything the month before the crash.",
+    "We relied on our sagacious skipper, who took one look at the clouds and turned for home.",
+    "The village elder was so sagacious that couples walked for two days to have her settle an argument.",
+    "My most sagacious friend listened to the whole saga, sipped her tea and said, \"You already know, don't you?\""
   ],
   right: [
     "It was a sagacious decision to rent for a year before buying.",
@@ -2737,13 +2737,13 @@ const SENTENCES = {
 },
 
 "Banal": {
-  gap: [
-    "The conversation was so ___ that we'd covered the weather twice and were moving on to bins.",
-    "Her lyrics are ___, rhyming \"heart\" with \"apart\" and \"fire\" with \"desire\".",
-    "The coach's quotes were as ___ as ever: one week at a time, full credit to the boys.",
-    "The award for the most ___ travel photo goes to my brother, for his shot of a hotel kettle.",
-    "The chief executive's speech was a string of ___ slogans like \"Together we can\" and \"Dream big\".",
-    "Most crime turns out to be ___: no masterminds, just somebody who wanted a television."
+  examples: [
+    "The conversation was so banal that we'd covered the weather twice and were moving on to bins.",
+    "Her lyrics are banal, rhyming \"heart\" with \"apart\" and \"fire\" with \"desire\".",
+    "The coach's quotes were as banal as ever: one week at a time, full credit to the boys.",
+    "The award for the most banal travel photo goes to my brother, for his shot of a hotel kettle.",
+    "The chief executive's speech was a string of banal slogans like \"Together we can\" and \"Dream big\".",
+    "Most crime turns out to be banal: no masterminds, just somebody who wanted a television."
   ],
   right: [
     "I was hoping for wisdom from the guru and got a banal remark about drinking more water.",
@@ -2758,13 +2758,13 @@ const SENTENCES = {
 },
 
 "Eponymous": {
-  gap: [
-    "At Gino's, the ___ owner still makes the pasta himself every morning.",
-    "Jane Eyre's ___ heroine starts out as an unwanted orphan.",
-    "The band's ___ first album had their name on the front and not much else.",
-    "Few visitors to Mount Cook know anything about its ___ captain.",
-    "Dr Alzheimer first described the ___ disease in 1906.",
-    "I've finally met the ___ Dave of Dave's Discount Tyres, and he drives on bald ones."
+  examples: [
+    "At Gino's, the eponymous owner still makes the pasta himself every morning.",
+    "Jane Eyre's eponymous heroine starts out as an unwanted orphan.",
+    "The band's eponymous first album had their name on the front and not much else.",
+    "Few visitors to Mount Cook know anything about its eponymous captain.",
+    "Dr Alzheimer first described the eponymous disease in 1906.",
+    "I've finally met the eponymous Dave of Dave's Discount Tyres, and he drives on bald ones."
   ],
   right: [
     "The eponymous hero of \"Shrek\" is an ogre who wants to be left alone.",
@@ -2779,13 +2779,13 @@ const SENTENCES = {
 },
 
 "Indispensable": {
-  gap: [
-    "A head torch is ___ on this hike, because half of it is through a tunnel.",
-    "Mai has become so ___ to the office that when she went on leave nobody could open the safe.",
-    "The Red Cross says clean water is ___, and without it the camp will have to close within days.",
-    "She's the one truly ___ player in the side, and they haven't won a game without her.",
-    "Google Translate proved ___ in rural Hungary, where my four words of German got us nowhere.",
-    "For a flat with no lift, a friend with strong arms is ___."
+  examples: [
+    "A head torch is indispensable on this hike, because half of it is through a tunnel.",
+    "Mai has become so indispensable to the office that when she went on leave nobody could open the safe.",
+    "The Red Cross says clean water is indispensable, and without it the camp will have to close within days.",
+    "She's the one truly indispensable player in the side, and they haven't won a game without her.",
+    "Google Translate proved indispensable in rural Hungary, where my four words of German got us nowhere.",
+    "For a flat with no lift, a friend with strong arms is indispensable."
   ],
   right: [
     "Sleep is indispensable to learning, which is bad news for students who cram all night.",
@@ -2800,13 +2800,13 @@ const SENTENCES = {
 },
 
 "Supposition": {
-  gap: [
-    "Police warned that the kidnapping theory was pure ___, as they hadn't found a shred of evidence.",
-    "The whole budget rests on the ___ that sales will double, and nobody has asked what happens if they don't.",
-    "I'd packed for the beach on the ___ that Portugal would be warm in March.",
-    "My ___ that the blue cheese was meant to be blue turned out to be half right.",
-    "The bookies' odds were based on the ___ that the champion would be fit, and she wasn't.",
-    "I worked on the ___ that Tom had told Jess, and that's how I ruined the surprise."
+  examples: [
+    "Police warned that the kidnapping theory was pure supposition, as they hadn't found a shred of evidence.",
+    "The whole budget rests on the supposition that sales will double, and nobody has asked what happens if they don't.",
+    "I'd packed for the beach on the supposition that Portugal would be warm in March.",
+    "My supposition that the blue cheese was meant to be blue turned out to be half right.",
+    "The bookies' odds were based on the supposition that the champion would be fit, and she wasn't.",
+    "I worked on the supposition that Tom had told Jess, and that's how I ruined the surprise."
   ],
   right: [
     "His theory is clever, but it's built on one supposition after another.",
@@ -2821,13 +2821,13 @@ const SENTENCES = {
 },
 
 "Notwithstanding": {
-  gap: [
-    "She drew a crowd of two thousand, the pouring rain ___.",
-    "The flight was a joy, the screaming baby in row twelve ___.",
-    "The company kept clearing the forest, three court orders ___.",
-    "Their friendship survived, a few loud arguments ___.",
-    "He outran defenders half his age, two dodgy knees ___.",
-    "I like working here, the broken air conditioning ___."
+  examples: [
+    "She drew a crowd of two thousand, the pouring rain notwithstanding.",
+    "The flight was a joy, the screaming baby in row twelve notwithstanding.",
+    "The company kept clearing the forest, three court orders notwithstanding.",
+    "Their friendship survived, a few loud arguments notwithstanding.",
+    "He outran defenders half his age, two dodgy knees notwithstanding.",
+    "I like working here, the broken air conditioning notwithstanding."
   ],
   right: [
     "Notwithstanding the cost, the council voted to rebuild the pier.",
@@ -2842,13 +2842,13 @@ const SENTENCES = {
 },
 
 "Irrespective": {
-  gap: [
-    "Everyone pays the same entry fee, ___ of age.",
-    "The rule applies to all staff, ___ of how long they've been here.",
-    "She treats every guest the same way, ___ of what they're wearing or what they drove up in.",
-    "The match will go ahead on Saturday ___ of the weather, so bring a raincoat.",
-    "He books the aisle seat every time, ___ of how short the flight is.",
-    "Under the new law, every child gets a free lunch, ___ of what their parents earn."
+  examples: [
+    "Everyone pays the same entry fee, irrespective of age.",
+    "The rule applies to all staff, irrespective of how long they've been here.",
+    "She treats every guest the same way, irrespective of what they're wearing or what they drove up in.",
+    "The match will go ahead on Saturday irrespective of the weather, so bring a raincoat.",
+    "He books the aisle seat every time, irrespective of how short the flight is.",
+    "Under the new law, every child gets a free lunch, irrespective of what their parents earn."
   ],
   right: [
     "The shop gives refunds irrespective of whether you've kept the receipt.",
@@ -2863,13 +2863,13 @@ const SENTENCES = {
 },
 
 "Tendentious": {
-  gap: [
-    "The documentary is so ___ that it never mentions a single fact that hurts its argument.",
-    "Calling the tax cut \"a gift to the lazy\" was a ___ way for a newspaper to report it.",
-    "The museum's ___ guide blamed every war in history on the neighbouring country.",
-    "The coach's ___ version of events left out the two red cards and his own shouting.",
-    "My uncle sends round ___ articles about windfarms, all written by the same coal company.",
-    "The consultant's ___ report on the perils of standing desks was paid for by a firm that sells office chairs."
+  examples: [
+    "The documentary is so tendentious that it never mentions a single fact that hurts its argument.",
+    "Calling the tax cut \"a gift to the lazy\" was a tendentious way for a newspaper to report it.",
+    "The museum's tendentious guide blamed every war in history on the neighbouring country.",
+    "The coach's tendentious version of events left out the two red cards and his own shouting.",
+    "My uncle sends round tendentious articles about windfarms, all written by the same coal company.",
+    "The consultant's tendentious report on the perils of standing desks was paid for by a firm that sells office chairs."
   ],
   right: [
     "Historians dismiss the book as a tendentious attack on the queen.",
@@ -2884,13 +2884,13 @@ const SENTENCES = {
 },
 
 "Syllogism": {
-  gap: [
-    "\"All cats are mammals, and Kevin is a cat, so Kevin is a mammal\" is a perfect ___.",
-    "My son tried a ___ at bedtime: big kids stay up late, I'm a big kid, so I stay up late.",
-    "The barrister set out her case as a ___, two simple facts and a conclusion nobody could escape.",
-    "First-year philosophy began with a ___ about Socrates, who was a man and therefore mortal.",
-    "The ad works like a faulty ___: champions eat this cereal, you eat it, so you're a champion.",
-    "The pundit's ___ went: good teams win away, we won away, so we must be a good team."
+  examples: [
+    "\"All cats are mammals, and Kevin is a cat, so Kevin is a mammal\" is a perfect syllogism.",
+    "My son tried a syllogism at bedtime: big kids stay up late, I'm a big kid, so I stay up late.",
+    "The barrister set out her case as a syllogism, two simple facts and a conclusion nobody could escape.",
+    "First-year philosophy began with a syllogism about Socrates, who was a man and therefore mortal.",
+    "The ad works like a faulty syllogism: champions eat this cereal, you eat it, so you're a champion.",
+    "The pundit's syllogism went: good teams win away, we won away, so we must be a good team."
   ],
   right: [
     "The logic puzzle gives you the first two lines of a syllogism and asks for the third.",
@@ -2905,13 +2905,13 @@ const SENTENCES = {
 },
 
 "Axiomatic": {
-  gap: [
-    "In my family it's ___ that Mum is right, and nobody has ever bothered to ask why.",
-    "It's ___ in real estate that location matters most, and no agent would dream of arguing.",
-    "Among backpackers it's ___ that the hostel with the best reviews has the worst showers.",
-    "It's practically ___ in cricket that catches win matches, and every junior can recite it.",
-    "We treat it as ___ that people are innocent until proven guilty.",
-    "It was ___ in our office that you never, ever emailed Judith before ten."
+  examples: [
+    "In my family it's axiomatic that Mum is right, and nobody has ever bothered to ask why.",
+    "It's axiomatic in real estate that location matters most, and no agent would dream of arguing.",
+    "Among backpackers it's axiomatic that the hostel with the best reviews has the worst showers.",
+    "It's practically axiomatic in cricket that catches win matches, and every junior can recite it.",
+    "We treat it as axiomatic that people are innocent until proven guilty.",
+    "It was axiomatic in our office that you never, ever emailed Judith before ten."
   ],
   right: [
     "It's axiomatic that you can't spend the same dollar twice.",
@@ -2926,13 +2926,13 @@ const SENTENCES = {
 },
 
 "Sophistry": {
-  gap: [
-    "Calling a pay cut \"a chance to grow\" is pure ___, and nobody on the factory floor fell for it.",
-    "He argued that since everyone dies eventually, smoking can't really hurt you, a neat bit of ___.",
-    "The senator's claim that he hadn't lied, only \"shared a different truth\", was breathtaking ___.",
-    "With a lawyer's ___ she proved that the last biscuit was technically mine and therefore hers.",
-    "The cyclist's excuse, that he hadn't cheated because everyone was cheating, was dismissed as ___.",
-    "The timeshare salesman used such slick ___ that we'd almost signed before we spotted the trick."
+  examples: [
+    "Calling a pay cut \"a chance to grow\" is pure sophistry, and nobody on the factory floor fell for it.",
+    "He argued that since everyone dies eventually, smoking can't really hurt you, a neat bit of sophistry.",
+    "The senator's claim that he hadn't lied, only \"shared a different truth\", was breathtaking sophistry.",
+    "With a lawyer's sophistry she proved that the last biscuit was technically mine and therefore hers.",
+    "The cyclist's excuse, that he hadn't cheated because everyone was cheating, was dismissed as sophistry.",
+    "The timeshare salesman used such slick sophistry that we'd almost signed before we spotted the trick."
   ],
   right: [
     "The judge saw through the sophistry and asked for a straight answer.",
@@ -2947,13 +2947,13 @@ const SENTENCES = {
 },
 
 "Intransigent": {
-  gap: [
-    "The two sides are so ___ that they can't even agree on the shape of the table.",
-    "I offered to pay half, then two-thirds, but the ___ seller wouldn't come down by a cent.",
-    "My three-year-old is ___ about the blue cup, and no other cup on earth will do.",
-    "The league offered a compromise on match days, but the ___ players' union threw it out.",
-    "Six countries signed, and the one ___ holdout sank the whole climate deal.",
-    "The hotel was ___ about its no-refund policy, even after we showed them the hospital bill."
+  examples: [
+    "The two sides are so intransigent that they can't even agree on the shape of the table.",
+    "I offered to pay half, then two-thirds, but the intransigent seller wouldn't come down by a cent.",
+    "My three-year-old is intransigent about the blue cup, and no other cup on earth will do.",
+    "The league offered a compromise on match days, but the intransigent players' union threw it out.",
+    "Six countries signed, and the one intransigent holdout sank the whole climate deal.",
+    "The hotel was intransigent about its no-refund policy, even after we showed them the hospital bill."
   ],
   right: [
     "The more we pleaded, the more intransigent the landlord became.",
@@ -2968,13 +2968,13 @@ const SENTENCES = {
 },
 
 "Perspicacious": {
-  gap: [
-    "A ___ teacher noticed that the class clown was really just hungry.",
-    "Her most ___ comment was that we weren't fighting about the dishes at all.",
-    "The ___ journalist spotted the one line in the budget that everybody else had missed.",
-    "It was ___ of the coach to see a future champion in a skinny kid who couldn't catch.",
-    "A ___ fellow passenger noticed I was lost before I did, and pointed me to platform nine.",
-    "Our new manager was ___ enough to work out within a week who really ran the office."
+  examples: [
+    "A perspicacious teacher noticed that the class clown was really just hungry.",
+    "Her most perspicacious comment was that we weren't fighting about the dishes at all.",
+    "The perspicacious journalist spotted the one line in the budget that everybody else had missed.",
+    "It was perspicacious of the coach to see a future champion in a skinny kid who couldn't catch.",
+    "A perspicacious fellow passenger noticed I was lost before I did, and pointed me to platform nine.",
+    "Our new manager was perspicacious enough to work out within a week who really ran the office."
   ],
   right: [
     "The diary is full of perspicacious remarks about the people she met at court.",
@@ -2989,13 +2989,13 @@ const SENTENCES = {
 },
 
 "Inchoate": {
-  gap: [
-    "The plan is still ___, just a few words on a napkin and a lot of enthusiasm.",
-    "She woke with the ___ beginnings of a song in her head and reached for the piano.",
-    "The protest movement was ___ at first, with no leaders, no slogans and no clear demands.",
-    "In those first weeks our friendship was still ___, and we didn't yet know if we'd keep it up.",
-    "The club's rebuild is at an ___ stage: a new coach, half a squad and no home ground.",
-    "On the long drive home an ___ worry began to form, though I couldn't have said about what."
+  examples: [
+    "The plan is still inchoate, just a few words on a napkin and a lot of enthusiasm.",
+    "She woke with the inchoate beginnings of a song in her head and reached for the piano.",
+    "The protest movement was inchoate at first, with no leaders, no slogans and no clear demands.",
+    "In those first weeks our friendship was still inchoate, and we didn't yet know if we'd keep it up.",
+    "The club's rebuild is at an inchoate stage: a new coach, half a squad and no home ground.",
+    "On the long drive home an inchoate worry began to form, though I couldn't have said about what."
   ],
   right: [
     "He had an inchoate sense that something was wrong, but couldn't name it.",
@@ -3010,13 +3010,13 @@ const SENTENCES = {
 },
 
 "Germanely": {
-  gap: [
-    "He wandered off into stories about his boat, then at last spoke ___, answering the question we'd actually asked.",
-    "In a good job interview you answer briefly and ___, and leave out the story about your cousin's llama.",
-    "The witness kept describing her garden, so the lawyer asked her to speak more ___ to the charge.",
-    "\"Nice hat,\" said the co-pilot, and then, more ___ to our situation, \"We're out of fuel.\"",
-    "At the school funding meeting one parent talked about his holiday, while another ___ raised the leaking roof.",
-    "Fans kept asking about her haircut, until one asked ___ about the race she'd just won."
+  examples: [
+    "He wandered off into stories about his boat, then at last spoke germanely, answering the question we'd actually asked.",
+    "In a good job interview you answer briefly and germanely, and leave out the story about your cousin's llama.",
+    "The witness kept describing her garden, so the lawyer asked her to speak more germanely to the charge.",
+    "\"Nice hat,\" said the co-pilot, and then, more germanely to our situation, \"We're out of fuel.\"",
+    "At the school funding meeting one parent talked about his holiday, while another germanely raised the leaking roof.",
+    "Fans kept asking about her haircut, until one asked germanely about the race she'd just won."
   ],
   right: [
     "We'd been planning the dinner for an hour when Ari asked, germanely, who was paying.",
@@ -3031,13 +3031,13 @@ const SENTENCES = {
 },
 
 "Baleful": {
-  gap: [
-    "The cat gave me a ___ stare from the top of the wardrobe, where I'd banished the vacuum cleaner.",
-    "The villain's ___ laugh echoes through the cave just before the lights go out.",
-    "The prison guard fixed us with a ___ glare until we put the camera away.",
-    "A ___ yellow sky hung over the town in the hours before the cyclone.",
-    "The minister blamed the ___ influence of gambling money on local sport.",
-    "The fast bowler shot the batter a ___ look, and the next ball was at his throat."
+  examples: [
+    "The cat gave me a baleful stare from the top of the wardrobe, where I'd banished the vacuum cleaner.",
+    "The villain's baleful laugh echoes through the cave just before the lights go out.",
+    "The prison guard fixed us with a baleful glare until we put the camera away.",
+    "A baleful yellow sky hung over the town in the hours before the cyclone.",
+    "The minister blamed the baleful influence of gambling money on local sport.",
+    "The fast bowler shot the batter a baleful look, and the next ball was at his throat."
   ],
   right: [
     "The crow sat on the gatepost, watching us with one baleful eye.",
@@ -3052,13 +3052,13 @@ const SENTENCES = {
 },
 
 "Philistine": {
-  gap: [
-    "Call me a ___, but I'd rather watch the footy than sit through four hours of opera.",
-    "The developer was branded a ___ for knocking down a 200-year-old theatre to build a car park.",
-    "My brother's a proud ___ who walked through the Louvre in eleven minutes to get to the cafe.",
-    "The arts minister turned out to be a ___ who'd never read a novel and bragged about it.",
-    "Only a ___ would use a first edition to prop up a wobbly table.",
-    "At the gallery opening, some ___ hung his coat on the sculpture."
+  examples: [
+    "Call me a philistine, but I'd rather watch the footy than sit through four hours of opera.",
+    "The developer was branded a philistine for knocking down a 200-year-old theatre to build a car park.",
+    "My brother's a proud philistine who walked through the Louvre in eleven minutes to get to the cafe.",
+    "The arts minister turned out to be a philistine who'd never read a novel and bragged about it.",
+    "Only a philistine would use a first edition to prop up a wobbly table.",
+    "At the gallery opening, some philistine hung his coat on the sculpture."
   ],
   right: [
     "He felt like a philistine for falling asleep during the ballet.",
@@ -3073,13 +3073,13 @@ const SENTENCES = {
 },
 
 "Chicanery": {
-  gap: [
-    "The audit uncovered years of financial ___, including invoices from a company run by the treasurer's dog.",
-    "He won the election through ___: dead people voted, and some of them voted twice.",
-    "It took a bit of ___ with a fake moustache to get into the same free tasting three times.",
-    "The club was fined for ___ over player payments, with cash handed over in cereal boxes.",
-    "Legal ___ kept the case out of court for nine years, until the last witness had died.",
-    "Our taxi driver's ___ with the meter turned a ten-minute ride into a $90 one."
+  examples: [
+    "The audit uncovered years of financial chicanery, including invoices from a company run by the treasurer's dog.",
+    "He won the election through chicanery: dead people voted, and some of them voted twice.",
+    "It took a bit of chicanery with a fake moustache to get into the same free tasting three times.",
+    "The club was fined for chicanery over player payments, with cash handed over in cereal boxes.",
+    "Legal chicanery kept the case out of court for nine years, until the last witness had died.",
+    "Our taxi driver's chicanery with the meter turned a ten-minute ride into a $90 one."
   ],
   right: [
     "The documentary exposes the chicanery behind the city's biggest property deal.",
@@ -3094,13 +3094,13 @@ const SENTENCES = {
 },
 
 "Implacable": {
-  gap: [
-    "The two families have been ___ enemies since 1962, when somebody moved a fence.",
-    "No apology would soften her, and she stayed ___ until the day he died.",
-    "The rebels faced an ___ foe who refused every offer of a truce.",
-    "His ___ rival chased him through six tournaments and never once shook his hand.",
-    "The jungle is an ___ opponent, and it swallowed the old railway within ten years.",
-    "I grovelled, I bought flowers and I cleaned the oven, but my flatmate was ___ about the broken vase."
+  examples: [
+    "The two families have been implacable enemies since 1962, when somebody moved a fence.",
+    "No apology would soften her, and she stayed implacable until the day he died.",
+    "The rebels faced an implacable foe who refused every offer of a truce.",
+    "His implacable rival chased him through six tournaments and never once shook his hand.",
+    "The jungle is an implacable opponent, and it swallowed the old railway within ten years.",
+    "I grovelled, I bought flowers and I cleaned the oven, but my flatmate was implacable about the broken vase."
   ],
   right: [
     "An implacable critic of the mine, he protested at the gates every Friday for 20 years.",
@@ -3115,13 +3115,13 @@ const SENTENCES = {
 },
 
 "Immutable": {
-  gap: [
-    "The laws of physics are ___, no matter how late you are for work.",
-    "It's an ___ rule of our share house that nobody touches Ben's cheese.",
-    "Travellers learn one ___ truth: the gate is always at the far end of the airport.",
-    "Party leaders insisted that the date of the vote was ___, and then moved it a week later.",
-    "Nothing about a sports team is ___, and even the colours have changed three times.",
-    "My grandmother's Christmas menu is ___ and hasn't altered by a single pea since 1958."
+  examples: [
+    "The laws of physics are immutable, no matter how late you are for work.",
+    "It's an immutable rule of our share house that nobody touches Ben's cheese.",
+    "Travellers learn one immutable truth: the gate is always at the far end of the airport.",
+    "Party leaders insisted that the date of the vote was immutable, and then moved it a week later.",
+    "Nothing about a sports team is immutable, and even the colours have changed three times.",
+    "My grandmother's Christmas menu is immutable and hasn't altered by a single pea since 1958."
   ],
   right: [
     "The past is immutable, so there's no sense in lying awake over it.",
@@ -3136,13 +3136,13 @@ const SENTENCES = {
 },
 
 "Anathema": {
-  gap: [
-    "Tinned spaghetti is ___ to my Italian mother-in-law, who left the room when I opened it.",
-    "Raising taxes is ___ to the party, and any member who suggests it is shown the door.",
-    "The idea of a day without the internet is ___ to my teenagers.",
-    "Playing for a draw was ___ to her, and she attacked even when her side was miles ahead.",
-    "Package tours were always ___ to my parents, who'd rather be lost than led.",
-    "Working from home is ___ to the new boss, who likes to see everyone at a desk by eight."
+  examples: [
+    "Tinned spaghetti is anathema to my Italian mother-in-law, who left the room when I opened it.",
+    "Raising taxes is anathema to the party, and any member who suggests it is shown the door.",
+    "The idea of a day without the internet is anathema to my teenagers.",
+    "Playing for a draw was anathema to her, and she attacked even when her side was miles ahead.",
+    "Package tours were always anathema to my parents, who'd rather be lost than led.",
+    "Working from home is anathema to the new boss, who likes to see everyone at a desk by eight."
   ],
   right: [
     "Waste was anathema to people who'd lived through the Depression.",
@@ -3157,13 +3157,13 @@ const SENTENCES = {
 },
 
 "Meretricious": {
-  gap: [
-    "Behind the casino's ___ glitter there's a car park, a pawnshop and a lot of sad people.",
-    "The reviewer called the show ___, all lasers and costumes with nothing to say.",
-    "He won her over with ___ flattery that he'd clearly used a hundred times before.",
-    "The candidate's ad was ___, with soaring music and sunsets covering up the lack of a single policy.",
-    "The resort has a ___ charm that fades once you notice that the marble is plastic.",
-    "It was a ___ job title, \"Global Visionary\", for someone who ordered the stationery."
+  examples: [
+    "Behind the casino's meretricious glitter there's a car park, a pawnshop and a lot of sad people.",
+    "The reviewer called the show meretricious, all lasers and costumes with nothing to say.",
+    "He won her over with meretricious flattery that he'd clearly used a hundred times before.",
+    "The candidate's ad was meretricious, with soaring music and sunsets covering up the lack of a single policy.",
+    "The resort has a meretricious charm that fades once you notice that the marble is plastic.",
+    "It was a meretricious job title, \"Global Visionary\", for someone who ordered the stationery."
   ],
   right: [
     "The novel is packed with meretricious twists that fall apart when you think about them.",
@@ -3178,13 +3178,13 @@ const SENTENCES = {
 },
 
 "Clandestine": {
-  gap: [
-    "The two chief executives held ___ meetings in a motorway cafe so that nobody would hear about the merger.",
-    "During the occupation she ran a ___ radio station from a convent cellar.",
-    "Their ___ affair was exposed when they both called in sick on the same day, in matching sunburn.",
-    "The coach was sacked after ___ talks with a rival club in the back of a van.",
-    "Teenagers hold ___ parties in the old quarry, and the location only goes out at midnight.",
-    "We were led down an alley to a ___ bar behind a fridge door."
+  examples: [
+    "The two chief executives held clandestine meetings in a motorway cafe so that nobody would hear about the merger.",
+    "During the occupation she ran a clandestine radio station from a convent cellar.",
+    "Their clandestine affair was exposed when they both called in sick on the same day, in matching sunburn.",
+    "The coach was sacked after clandestine talks with a rival club in the back of a van.",
+    "Teenagers hold clandestine parties in the old quarry, and the location only goes out at midnight.",
+    "We were led down an alley to a clandestine bar behind a fridge door."
   ],
   right: [
     "Smugglers used a clandestine airstrip in the jungle.",
@@ -3199,13 +3199,13 @@ const SENTENCES = {
 },
 
 "Disaffection": {
-  gap: [
-    "Turnout has halved in ten years, a sign of growing ___ with both major parties.",
-    "Staff ___ has been building since the bonuses were cut, and a third of the team are job-hunting.",
-    "There's so much ___ among the fans that half the season tickets weren't renewed.",
-    "The school set up a music program to tackle ___ among teenagers who'd stopped turning up.",
-    "Once proud to fly with the national airline, regulars now feel such ___ that they've cut up their loyalty cards.",
-    "The album spoke to the ___ of young people in towns where the factories had closed."
+  examples: [
+    "Turnout has halved in ten years, a sign of growing disaffection with both major parties.",
+    "Staff disaffection has been building since the bonuses were cut, and a third of the team are job-hunting.",
+    "There's so much disaffection among the fans that half the season tickets weren't renewed.",
+    "The school set up a music program to tackle disaffection among teenagers who'd stopped turning up.",
+    "Once proud to fly with the national airline, regulars now feel such disaffection that they've cut up their loyalty cards.",
+    "The album spoke to the disaffection of young people in towns where the factories had closed."
   ],
   right: [
     "Disaffection among the troops grew when their pay stopped coming.",
@@ -3220,13 +3220,13 @@ const SENTENCES = {
 },
 
 "Ecclesiastical": {
-  gap: [
-    "The museum's ___ collection includes bishops' robes, altar cloths and a saint's elbow.",
-    "The dispute over who could be made a priest went to an ___ court.",
-    "Our tour of York was mostly ___, with four churches, a chapel and a convent before lunch.",
-    "She's an expert in ___ architecture and can date a spire from half a mile away.",
-    "His firm specialises in ___ tailoring and makes robes for three archbishops.",
-    "The reporter covers ___ affairs, and her biggest year was when two popes met."
+  examples: [
+    "The museum's ecclesiastical collection includes bishops' robes, altar cloths and a saint's elbow.",
+    "The dispute over who could be made a priest went to an ecclesiastical court.",
+    "Our tour of York was mostly ecclesiastical, with four churches, a chapel and a convent before lunch.",
+    "She's an expert in ecclesiastical architecture and can date a spire from half a mile away.",
+    "His firm specialises in ecclesiastical tailoring and makes robes for three archbishops.",
+    "The reporter covers ecclesiastical affairs, and her biggest year was when two popes met."
   ],
   right: [
     "Much of the old city was once ecclesiastical land, owned by the local monks.",
@@ -3241,13 +3241,13 @@ const SENTENCES = {
 },
 
 "Fervour": {
-  gap: [
-    "The crowd sang the anthem with such ___ that the windows of the commentary box shook.",
-    "She took up composting with the ___ of a religious convert, and now we all get lectured about eggshells.",
-    "Nationalist ___ swept the country in the weeks before the referendum.",
-    "He sells vacuum cleaners with a ___ most people save for their football team.",
-    "In Naples, Diego Maradona is still worshipped with a ___ normally reserved for saints.",
-    "The preacher's ___ had people weeping in the aisles."
+  examples: [
+    "The crowd sang the anthem with such fervour that the windows of the commentary box shook.",
+    "She took up composting with the fervour of a religious convert, and now we all get lectured about eggshells.",
+    "Nationalist fervour swept the country in the weeks before the referendum.",
+    "He sells vacuum cleaners with a fervour most people save for their football team.",
+    "In Naples, Diego Maradona is still worshipped with a fervour normally reserved for saints.",
+    "The preacher's fervour had people weeping in the aisles."
   ],
   right: [
     "The early days of the revolution were full of fervour and very short on food.",
@@ -3262,13 +3262,13 @@ const SENTENCES = {
 },
 
 "Bellicose": {
-  gap: [
-    "The general's ___ speech, all missiles and revenge, sent markets tumbling.",
-    "After four beers he gets ___ and offers to fight the jukebox.",
-    "The two countries traded ___ threats, and warships were moved closer to the coast.",
-    "Our ___ rooster attacks the postie, the dog and his own reflection.",
-    "The boxer's ___ promises to \"end\" his opponent sold a lot of tickets.",
-    "The chairman's ___ letter declared war on the rival supermarket and promised \"no prisoners\"."
+  examples: [
+    "The general's bellicose speech, all missiles and revenge, sent markets tumbling.",
+    "After four beers he gets bellicose and offers to fight the jukebox.",
+    "The two countries traded bellicose threats, and warships were moved closer to the coast.",
+    "Our bellicose rooster attacks the postie, the dog and his own reflection.",
+    "The boxer's bellicose promises to \"end\" his opponent sold a lot of tickets.",
+    "The chairman's bellicose letter declared war on the rival supermarket and promised \"no prisoners\"."
   ],
   right: [
     "The senator has dropped his bellicose tone and now talks about peace.",
@@ -3283,13 +3283,13 @@ const SENTENCES = {
 },
 
 "Glib": {
-  gap: [
-    "\"Just be yourself\" is the kind of ___ advice you get from people who've never been nervous.",
-    "The minister's ___ answer, \"These things happen\", enraged the families of the victims.",
-    "The salesman was so ___ that he had a smooth reply ready before I'd finished the question.",
-    "It's ___ to say that the team \"just needed to want it more\" when half of them had the flu.",
-    "He gave a ___ apology that sounded as if he'd read it off a cereal box.",
-    "The travel blogger's ___ claim that \"anyone can quit their job and see the world\" ignores the rent."
+  examples: [
+    "\"Just be yourself\" is the kind of glib advice you get from people who've never been nervous.",
+    "The minister's glib answer, \"These things happen\", enraged the families of the victims.",
+    "The salesman was so glib that he had a smooth reply ready before I'd finished the question.",
+    "It's glib to say that the team \"just needed to want it more\" when half of them had the flu.",
+    "He gave a glib apology that sounded as if he'd read it off a cereal box.",
+    "The travel blogger's glib claim that \"anyone can quit their job and see the world\" ignores the rent."
   ],
   right: [
     "I don't mean to sound glib, but it's only a car, and nobody was hurt.",
@@ -3304,13 +3304,13 @@ const SENTENCES = {
 },
 
 "Callous": {
-  gap: [
-    "Sacking 300 people by text message was ___, even by that company's standards.",
-    "The driver's ___ decision to leave the injured cyclist on the road shocked the judge.",
-    "It seemed ___ to ask about the will while the coffin was still in the church.",
-    "His ___ joke about the flood victims cost him his radio show.",
-    "Abandoning your dog because it's old is as ___ as it gets.",
-    "The captain's ___ comment that the injured player was \"no great loss\" split the dressing room."
+  examples: [
+    "Sacking 300 people by text message was callous, even by that company's standards.",
+    "The driver's callous decision to leave the injured cyclist on the road shocked the judge.",
+    "It seemed callous to ask about the will while the coffin was still in the church.",
+    "His callous joke about the flood victims cost him his radio show.",
+    "Abandoning your dog because it's old is as callous as it gets.",
+    "The captain's callous comment that the injured player was \"no great loss\" split the dressing room."
   ],
   right: [
     "How can you be so callous about your own brother?",
@@ -3325,13 +3325,13 @@ const SENTENCES = {
 },
 
 "Magnanimity": {
-  gap: [
-    "In a rare show of ___, the winner insisted on sharing the gold medal with the runner who'd stopped to help her.",
-    "Mandela's ___ towards the men who'd jailed him astonished the world.",
-    "He could have sued his old partner, but had the ___ to let it go and wish him luck.",
-    "She greeted her ex's new wife with such ___ that the whole wedding breathed out.",
-    "The rival firm showed unexpected ___ and offered us desks after the fire.",
-    "We'd dented our host's scooter, but with great ___ he laughed and poured us another ouzo."
+  examples: [
+    "In a rare show of magnanimity, the winner insisted on sharing the gold medal with the runner who'd stopped to help her.",
+    "Mandela's magnanimity towards the men who'd jailed him astonished the world.",
+    "He could have sued his old partner, but had the magnanimity to let it go and wish him luck.",
+    "She greeted her ex's new wife with such magnanimity that the whole wedding breathed out.",
+    "The rival firm showed unexpected magnanimity and offered us desks after the fire.",
+    "We'd dented our host's scooter, but with great magnanimity he laughed and poured us another ouzo."
   ],
   right: [
     "The general was known for his magnanimity towards defeated armies.",
@@ -3346,13 +3346,13 @@ const SENTENCES = {
 },
 
 "Clemency": {
-  gap: [
-    "The governor granted ___ to three prisoners who'd been on death row for decades.",
-    "Lawyers begged for ___, pointing out that the girl had stolen bread for her brothers.",
-    "The king showed ___ to the rebels and sent them home instead of to the gallows.",
-    "Her family flew to Jakarta to plead for ___ before the sentence could be carried out.",
-    "The tribunal showed no ___ and gave the player the maximum ban.",
-    "I asked the library for ___ over my $84 fine, on the grounds that the dog had eaten the book."
+  examples: [
+    "The governor granted clemency to three prisoners who'd been on death row for decades.",
+    "Lawyers begged for clemency, pointing out that the girl had stolen bread for her brothers.",
+    "The king showed clemency to the rebels and sent them home instead of to the gallows.",
+    "Her family flew to Jakarta to plead for clemency before the sentence could be carried out.",
+    "The tribunal showed no clemency and gave the player the maximum ban.",
+    "I asked the library for clemency over my $84 fine, on the grounds that the dog had eaten the book."
   ],
   right: [
     "Thousands signed a petition asking the president for clemency.",
@@ -3367,13 +3367,13 @@ const SENTENCES = {
 },
 
 "Perfidious": {
-  gap: [
-    "The ___ adviser had been selling the prince's secrets to his enemies for years.",
-    "My ___ sister promised to keep quiet about the tattoo, then told Mum before I'd got my shoes off.",
-    "Fans burnt the shirt of the ___ striker who'd kissed the badge in May and joined their rivals in June.",
-    "The ally's ___ attack came just two days after the peace treaty was signed.",
-    "He called his old business partner a ___ snake for copying the recipe and opening across the road.",
-    "Our ___ guide took the deposit, swore he'd be back at dawn and was never seen again."
+  examples: [
+    "The perfidious adviser had been selling the prince's secrets to his enemies for years.",
+    "My perfidious sister promised to keep quiet about the tattoo, then told Mum before I'd got my shoes off.",
+    "Fans burnt the shirt of the perfidious striker who'd kissed the badge in May and joined their rivals in June.",
+    "The ally's perfidious attack came just two days after the peace treaty was signed.",
+    "He called his old business partner a perfidious snake for copying the recipe and opening across the road.",
+    "Our perfidious guide took the deposit, swore he'd be back at dawn and was never seen again."
   ],
   right: [
     "In the play, a perfidious friend poisons Othello's mind against his wife.",
@@ -3388,13 +3388,13 @@ const SENTENCES = {
 },
 
 "Turpitude": {
-  gap: [
-    "The contract lets the studio sack any actor guilty of moral ___, such as a drink-driving conviction.",
-    "His diaries reveal a life of staggering ___: bribes, blackmail and three secret families.",
-    "The visa form asks whether you've ever been convicted of a crime involving moral ___.",
-    "The bishop thundered from the pulpit about the ___ of a city full of brothels and gin.",
-    "The league can cancel a player's deal for ___, and nobody was surprised when it cancelled his.",
-    "My grandmother considers tattoos a sign of ___, and has prayed for my ankle since 2015."
+  examples: [
+    "The contract lets the studio sack any actor guilty of moral turpitude, such as a drink-driving conviction.",
+    "His diaries reveal a life of staggering turpitude: bribes, blackmail and three secret families.",
+    "The visa form asks whether you've ever been convicted of a crime involving moral turpitude.",
+    "The bishop thundered from the pulpit about the turpitude of a city full of brothels and gin.",
+    "The league can cancel a player's deal for turpitude, and nobody was surprised when it cancelled his.",
+    "My grandmother considers tattoos a sign of turpitude, and has prayed for my ankle since 2015."
   ],
   right: [
     "The tabloids feasted on the turpitude of the royal court.",
@@ -3409,13 +3409,13 @@ const SENTENCES = {
 },
 
 "Mendacity": {
-  gap: [
-    "His ___ was so complete that even his name and his war medals turned out to be invented.",
-    "The fact-checkers counted 41 false claims in one speech, a new record for ___ even by his standards.",
-    "After years of her ex's ___ about where he'd been, she doesn't trust anyone who works late.",
-    "The estate agent's ___ ran from \"sea views\" to \"quiet street\", and neither was within a kilometre of the truth.",
-    "The cyclist's ___ fell apart when his teammates told the inquiry about the blood bags.",
-    "The travel website was a monument to ___, and the \"five-star villa\" was a shed with a hose."
+  examples: [
+    "His mendacity was so complete that even his name and his war medals turned out to be invented.",
+    "The fact-checkers counted 41 false claims in one speech, a new record for mendacity even by his standards.",
+    "After years of her ex's mendacity about where he'd been, she doesn't trust anyone who works late.",
+    "The estate agent's mendacity ran from \"sea views\" to \"quiet street\", and neither was within a kilometre of the truth.",
+    "The cyclist's mendacity fell apart when his teammates told the inquiry about the blood bags.",
+    "The travel website was a monument to mendacity, and the \"five-star villa\" was a shed with a hose."
   ],
   right: [
     "The play is about a family so steeped in mendacity that nobody can say a true word at dinner.",
@@ -3430,13 +3430,13 @@ const SENTENCES = {
 },
 
 "Unscrupulous": {
-  gap: [
-    "___ landlords are charging students $300 a week to sleep in a laundry.",
-    "An ___ agent told the teenage footballer that his parents didn't need to see the contract.",
-    "The elderly couple lost their savings to an ___ broker who knew the company was about to fold.",
-    "An ___ taxi driver took us from the airport to our hotel by way of the next country.",
-    "My ___ cousin sold me a car he knew had no brakes.",
-    "Puppies from ___ breeders are often sick, and some of them die within a week."
+  examples: [
+    "Unscrupulous landlords are charging students $300 a week to sleep in a laundry.",
+    "An unscrupulous agent told the teenage footballer that his parents didn't need to see the contract.",
+    "The elderly couple lost their savings to an unscrupulous broker who knew the company was about to fold.",
+    "An unscrupulous taxi driver took us from the airport to our hotel by way of the next country.",
+    "My unscrupulous cousin sold me a car he knew had no brakes.",
+    "Puppies from unscrupulous breeders are often sick, and some of them die within a week."
   ],
   right: [
     "The unscrupulous editor paid thieves for the actor's medical records.",
@@ -3451,13 +3451,13 @@ const SENTENCES = {
 },
 
 "Licentious": {
-  gap: [
-    "The emperor's ___ parties lasted for days, and guests were asked to leave their clothes at the gate.",
-    "The novel was banned in 1890 for its ___ scenes in a Paris brothel.",
-    "The port had a ___ reputation, and sailors talked about its bars for the rest of the voyage.",
-    "The preacher warned against ___ dancing, by which he meant any dancing where the hips moved.",
-    "His ___ behaviour on the work trip, with two clients' husbands, ended his career.",
-    "The sports star's ___ private life filled the Sunday papers until his wife threw him out."
+  examples: [
+    "The emperor's licentious parties lasted for days, and guests were asked to leave their clothes at the gate.",
+    "The novel was banned in 1890 for its licentious scenes in a Paris brothel.",
+    "The port had a licentious reputation, and sailors talked about its bars for the rest of the voyage.",
+    "The preacher warned against licentious dancing, by which he meant any dancing where the hips moved.",
+    "His licentious behaviour on the work trip, with two clients' husbands, ended his career.",
+    "The sports star's licentious private life filled the Sunday papers until his wife threw him out."
   ],
   right: [
     "Restoration comedies are full of licentious lords chasing other men's wives.",
@@ -3472,13 +3472,13 @@ const SENTENCES = {
 },
 
 "Impious": {
-  gap: [
-    "Wearing a bikini in the temple was seen as ___, and the tourists were asked to leave at once.",
-    "The ___ thief stole the gold cup from the altar and drank beer out of it.",
-    "It felt a bit ___ to check the football score during my nephew's baptism.",
-    "The film was denounced as ___ for showing the prophet telling jokes.",
-    "My ___ uncle says grace as \"Two, four, six, eight, bog in, don't wait\".",
-    "Socrates was put to death for ___ teachings that insulted the gods of Athens."
+  examples: [
+    "Wearing a bikini in the temple was seen as impious, and the tourists were asked to leave at once.",
+    "The impious thief stole the gold cup from the altar and drank beer out of it.",
+    "It felt a bit impious to check the football score during my nephew's baptism.",
+    "The film was denounced as impious for showing the prophet telling jokes.",
+    "My impious uncle says grace as \"Two, four, six, eight, bog in, don't wait\".",
+    "Socrates was put to death for impious teachings that insulted the gods of Athens."
   ],
   right: [
     "The monks were horrified by the impious graffiti on the chapel wall.",
@@ -3493,13 +3493,13 @@ const SENTENCES = {
 },
 
 "Malignity": {
-  gap: [
-    "There was real ___ in the anonymous letters, which listed every one of her failures.",
-    "Iago's ___ towards Othello seems to have no cause at all, and that's what makes him frightening.",
-    "She'd expected a rival, but not someone with the ___ to ring her boss and make up a crime.",
-    "The umpire had made one bad call, and the ___ of the online abuse shocked even his critics.",
-    "The old king's ___ was legendary: he once had a cook hanged for a lukewarm soup.",
-    "I've never forgotten the ___ in that border guard's smile as he tore up our papers."
+  examples: [
+    "There was real malignity in the anonymous letters, which listed every one of her failures.",
+    "Iago's malignity towards Othello seems to have no cause at all, and that's what makes him frightening.",
+    "She'd expected a rival, but not someone with the malignity to ring her boss and make up a crime.",
+    "The umpire had made one bad call, and the malignity of the online abuse shocked even his critics.",
+    "The old king's malignity was legendary: he once had a cook hanged for a lukewarm soup.",
+    "I've never forgotten the malignity in that border guard's smile as he tore up our papers."
   ],
   right: [
     "His apology was so loaded with malignity that it hurt more than the insult.",
@@ -3514,13 +3514,13 @@ const SENTENCES = {
 },
 
 "Abstemious": {
-  gap: [
-    "He's so ___ that his idea of a wild night is a second cup of herbal tea.",
-    "After a month of Christmas feasting, we've agreed on an ___ January: soup, water and early nights.",
-    "The ___ monks live on bread, beans and one egg a week.",
-    "Jockeys have to be ___, and the champion hasn't eaten a dessert since 2011.",
-    "The client was ___ at lunch, waving away the wine and eating half a salad.",
-    "Our ___ travelling companion sipped mineral water all the way through the whisky tour."
+  examples: [
+    "He's so abstemious that his idea of a wild night is a second cup of herbal tea.",
+    "After a month of Christmas feasting, we've agreed on an abstemious January: soup, water and early nights.",
+    "The abstemious monks live on bread, beans and one egg a week.",
+    "Jockeys have to be abstemious, and the champion hasn't eaten a dessert since 2011.",
+    "The client was abstemious at lunch, waving away the wine and eating half a salad.",
+    "Our abstemious travelling companion sipped mineral water all the way through the whisky tour."
   ],
   right: [
     "The premier was abstemious by nature and never touched alcohol.",
@@ -3535,13 +3535,13 @@ const SENTENCES = {
 },
 
 "Rapacious": {
-  gap: [
-    "___ developers have bought up the whole foreshore and plan to squeeze in nine towers.",
-    "The ___ bank charged a fee for paying a fee.",
-    "The empire's ___ governors stripped the colony of its gold, its timber and even its church bells.",
-    "Hotels turned ___ during the Games, charging $2,000 a night for a room without a window.",
-    "The club's ___ owners raised ticket prices three times in a year and sold the training ground.",
-    "My ___ brother had divided up Nan's jewellery before she'd finished her last cup of tea."
+  examples: [
+    "Rapacious developers have bought up the whole foreshore and plan to squeeze in nine towers.",
+    "The rapacious bank charged a fee for paying a fee.",
+    "The empire's rapacious governors stripped the colony of its gold, its timber and even its church bells.",
+    "Hotels turned rapacious during the Games, charging $2,000 a night for a room without a window.",
+    "The club's rapacious owners raised ticket prices three times in a year and sold the training ground.",
+    "My rapacious brother had divided up Nan's jewellery before she'd finished her last cup of tea."
   ],
   right: [
     "The novel's rapacious lawyer charges widows by the minute.",
@@ -3556,13 +3556,13 @@ const SENTENCES = {
 },
 
 "Voracious": {
-  gap: [
-    "She's a ___ reader who gets through four novels a week and takes two to the beach.",
-    "Teenage boys have ___ appetites, and ours once ate a loaf of bread while waiting for dinner.",
-    "The algorithm is ___ and needs millions of photos a day to keep learning.",
-    "Locusts are so ___ that a swarm can strip a field before lunch.",
-    "A ___ learner, he'd picked up enough Thai in three weeks to argue with the taxi drivers.",
-    "The striker has a ___ appetite for goals and sulks if she gets only two in a match."
+  examples: [
+    "She's a voracious reader who gets through four novels a week and takes two to the beach.",
+    "Teenage boys have voracious appetites, and ours once ate a loaf of bread while waiting for dinner.",
+    "The algorithm is voracious and needs millions of photos a day to keep learning.",
+    "Locusts are so voracious that a swarm can strip a field before lunch.",
+    "A voracious learner, he'd picked up enough Thai in three weeks to argue with the taxi drivers.",
+    "The striker has a voracious appetite for goals and sulks if she gets only two in a match."
   ],
   right: [
     "The city's voracious demand for water has emptied three dams.",
@@ -3577,13 +3577,13 @@ const SENTENCES = {
 },
 
 "Emollient": {
-  gap: [
-    "The chairwoman's ___ tone calmed a room that had come ready to throw chairs.",
-    "For cracked heels, rub in an ___ cream before bed and wear socks.",
-    "After the minister's rant, his deputy sent out an ___ statement about \"valued friends across the sea\".",
-    "Every family needs an ___ aunt who can change the subject before the plates start flying.",
-    "The captain was fiery, so it fell to the ___ coach to smooth things over with the referee.",
-    "The hotel's manager, all ___ smiles and free cocktails, soon had the angry guests laughing."
+  examples: [
+    "The chairwoman's emollient tone calmed a room that had come ready to throw chairs.",
+    "For cracked heels, rub in an emollient cream before bed and wear socks.",
+    "After the minister's rant, his deputy sent out an emollient statement about \"valued friends across the sea\".",
+    "Every family needs an emollient aunt who can change the subject before the plates start flying.",
+    "The captain was fiery, so it fell to the emollient coach to smooth things over with the referee.",
+    "The hotel's manager, all emollient smiles and free cocktails, soon had the angry guests laughing."
   ],
   right: [
     "He's more emollient in private than his fierce speeches suggest.",
@@ -3598,13 +3598,13 @@ const SENTENCES = {
 },
 
 "Supplication": {
-  gap: [
-    "He sank to his knees in ___, begging the guard to let his children through.",
-    "The dog sat under the table with one paw raised in ___ every time I picked up my fork.",
-    "Pilgrims crowd the shrine, their hands raised in ___ to the saint of lost causes.",
-    "The striker spread his arms in ___, but the referee had already reached for the red card.",
-    "His voicemail began as an apology and ended in tearful ___: \"Please, please pick up.\"",
-    "The mayor went to the capital in ___, pleading for money to rebuild the flooded town."
+  examples: [
+    "He sank to his knees in supplication, begging the guard to let his children through.",
+    "The dog sat under the table with one paw raised in supplication every time I picked up my fork.",
+    "Pilgrims crowd the shrine, their hands raised in supplication to the saint of lost causes.",
+    "The striker spread his arms in supplication, but the referee had already reached for the red card.",
+    "His voicemail began as an apology and ended in tearful supplication: \"Please, please pick up.\"",
+    "The mayor went to the capital in supplication, pleading for money to rebuild the flooded town."
   ],
   right: [
     "Her prayers that night were pure supplication, asking only that he live until morning.",
@@ -3619,13 +3619,13 @@ const SENTENCES = {
 },
 
 "Execrable": {
-  gap: [
-    "The coffee was so ___ that I poured it into a pot plant, and the plant died.",
-    "His singing is ___, and the neighbours have offered to pay for lessons or silence.",
-    "The film is ___, easily the worst thing I've ever paid to see.",
-    "The visitors' tackling was ___, and the under-twelves would have done better.",
-    "Conditions in the camp were ___, with one tap for 900 people and no medicine at all.",
-    "The writer's ___ spelling drove three editors to early retirement."
+  examples: [
+    "The coffee was so execrable that I poured it into a pot plant, and the plant died.",
+    "His singing is execrable, and the neighbours have offered to pay for lessons or silence.",
+    "The film is execrable, easily the worst thing I've ever paid to see.",
+    "The visitors' tackling was execrable, and the under-twelves would have done better.",
+    "Conditions in the camp were execrable, with one tap for 900 people and no medicine at all.",
+    "The writer's execrable spelling drove three editors to early retirement."
   ],
   right: [
     "The food on the overnight train was execrable, but the company was wonderful.",
@@ -3640,13 +3640,13 @@ const SENTENCES = {
 },
 
 "Malignant": {
-  gap: [
-    "The scan showed the lump was ___, and she started treatment the next day.",
-    "There was something ___ about his smile, as though he were picturing us all at the bottom of a well.",
-    "The story is about a ___ spirit that drives one family after another out of the house.",
-    "A few ___ accounts spread lies about the nurse until she had to move towns.",
-    "The rival coach's ___ rumour about the swimmer's drug test was meant to destroy her.",
-    "One ___ colleague can poison a whole office, and ours had a talent for setting friends against each other."
+  examples: [
+    "The scan showed the lump was malignant, and she started treatment the next day.",
+    "There was something malignant about his smile, as though he were picturing us all at the bottom of a well.",
+    "The story is about a malignant spirit that drives one family after another out of the house.",
+    "A few malignant accounts spread lies about the nurse until she had to move towns.",
+    "The rival coach's malignant rumour about the swimmer's drug test was meant to destroy her.",
+    "One malignant colleague can poison a whole office, and ours had a talent for setting friends against each other."
   ],
   right: [
     "Surgeons removed a malignant tumour the size of a golf ball.",
@@ -3661,13 +3661,13 @@ const SENTENCES = {
 },
 
 "Insipid": {
-  gap: [
-    "The soup was so ___ that I thought they'd forgotten everything except the water.",
-    "His new album is ___, twelve songs you'll have forgotten by the time you reach the car.",
-    "The ___ tea on the plane tasted as if the bag had been waved at the cup from a distance.",
-    "After last year's thriller, Sunday's final was an ___ affair with two shots on goal.",
-    "The candidate's speech was ___, without one idea that anyone could love or hate.",
-    "I went on a date with a man so ___ that I can only remember his umbrella."
+  examples: [
+    "The soup was so insipid that I thought they'd forgotten everything except the water.",
+    "His new album is insipid, twelve songs you'll have forgotten by the time you reach the car.",
+    "The insipid tea on the plane tasted as if the bag had been waved at the cup from a distance.",
+    "After last year's thriller, Sunday's final was an insipid affair with two shots on goal.",
+    "The candidate's speech was insipid, without one idea that anyone could love or hate.",
+    "I went on a date with a man so insipid that I can only remember his umbrella."
   ],
   right: [
     "The walls were painted an insipid beige that made the whole office feel sleepy.",
@@ -3682,13 +3682,13 @@ const SENTENCES = {
 },
 
 "Venal": {
-  gap: [
-    "The ___ customs officer would let anything through for a carton of cigarettes.",
-    "Under the old regime even the judges were ___, and a verdict cost about as much as a goat.",
-    "The inquiry named nine ___ councillors who'd taken cash in return for building permits.",
-    "The boxing judges were so ___ that the result was known before the fighters had got their gloves on.",
-    "At the checkpoint a ___ policeman rubbed his fingers together and smiled at our passports.",
-    "One ___ supplier had been slipping our purchasing manager $500 a month to win every order."
+  examples: [
+    "The venal customs officer would let anything through for a carton of cigarettes.",
+    "Under the old regime even the judges were venal, and a verdict cost about as much as a goat.",
+    "The inquiry named nine venal councillors who'd taken cash in return for building permits.",
+    "The boxing judges were so venal that the result was known before the fighters had got their gloves on.",
+    "At the checkpoint a venal policeman rubbed his fingers together and smiled at our passports.",
+    "One venal supplier had been slipping our purchasing manager $500 a month to win every order."
   ],
   right: [
     "The film is about a venal senator who sells his vote once too often.",
@@ -3703,13 +3703,13 @@ const SENTENCES = {
 },
 
 "Iniquity": {
-  gap: [
-    "The museum doesn't hide from the ___ of slavery or the fortunes that were built on it.",
-    "Nan called the casino a den of ___, then asked if they validated parking.",
-    "Campaigners called it an ___ that a cleaner paid more tax than the billionaire whose office she cleaned.",
-    "The bishop railed against the ___ of men who starved their workers and prayed in the front row.",
-    "It was an ___ that she was banned for a year while the men who'd supplied the drugs walked free.",
-    "Our guide spoke quietly about the ___ of the camp, and nobody took a photograph."
+  examples: [
+    "The museum doesn't hide from the iniquity of slavery or the fortunes that were built on it.",
+    "Nan called the casino a den of iniquity, then asked if they validated parking.",
+    "Campaigners called it an iniquity that a cleaner paid more tax than the billionaire whose office she cleaned.",
+    "The bishop railed against the iniquity of men who starved their workers and prayed in the front row.",
+    "It was an iniquity that she was banned for a year while the men who'd supplied the drugs walked free.",
+    "Our guide spoke quietly about the iniquity of the camp, and nobody took a photograph."
   ],
   right: [
     "He spent his life fighting the iniquity of child labour.",
@@ -3724,13 +3724,13 @@ const SENTENCES = {
 },
 
 "Opprobrium": {
-  gap: [
-    "The chief executive's $9 million bonus drew ___ from unions, shareholders and his own mother.",
-    "She faced public ___ after the video of her shouting at a busker went around the world.",
-    "Bowling underarm to win the match earned the brothers the ___ of an entire nation.",
-    "The country risked international ___ by going ahead with the whale hunt.",
-    "I knew that taking the last parking spot at playgroup would bring down the ___ of every parent there.",
-    "Tourists who carve their names into the Colosseum deserve all the ___ they get."
+  examples: [
+    "The chief executive's $9 million bonus drew opprobrium from unions, shareholders and his own mother.",
+    "She faced public opprobrium after the video of her shouting at a busker went around the world.",
+    "Bowling underarm to win the match earned the brothers the opprobrium of an entire nation.",
+    "The country risked international opprobrium by going ahead with the whale hunt.",
+    "I knew that taking the last parking spot at playgroup would bring down the opprobrium of every parent there.",
+    "Tourists who carve their names into the Colosseum deserve all the opprobrium they get."
   ],
   right: [
     "The word was once a term of opprobrium, but the community has claimed it back.",
@@ -3745,13 +3745,13 @@ const SENTENCES = {
 },
 
 "Pernicious": {
-  gap: [
-    "Gossip is ___ in a small office, and by Friday two people weren't speaking.",
-    "Experts warn of the ___ effect of social media on teenagers' sleep and confidence.",
-    "The myth that real men don't see doctors is ___, and it's killing my dad's generation.",
-    "Betting ads have a ___ influence on young fans, who now talk about odds instead of goals.",
-    "Lantana is a ___ weed that has choked out half the national park.",
-    "The ___ idea that tourists are fair game for a scam has ruined the town's name."
+  examples: [
+    "Gossip is pernicious in a small office, and by Friday two people weren't speaking.",
+    "Experts warn of the pernicious effect of social media on teenagers' sleep and confidence.",
+    "The myth that real men don't see doctors is pernicious, and it's killing my dad's generation.",
+    "Betting ads have a pernicious influence on young fans, who now talk about odds instead of goals.",
+    "Lantana is a pernicious weed that has choked out half the national park.",
+    "The pernicious idea that tourists are fair game for a scam has ruined the town's name."
   ],
   right: [
     "The report calls plastic pollution a pernicious threat to sea life.",
@@ -3766,13 +3766,13 @@ const SENTENCES = {
 },
 
 "Indecorous": {
-  gap: [
-    "It was thought ___ for the duchess to be seen eating chips on a bus.",
-    "There was an ___ scramble for the last prawns, and two aunts are no longer on speaking terms.",
-    "Parliament descended into ___ shouting, and one MP threw a shoe.",
-    "The club secretary said that swimming naked in the trophy fountain was \"___ and not to be repeated\".",
-    "I thought it ___ of him to start flirting with the widow at the wake.",
-    "Our guide hinted that hitching up our skirts to paddle in the sacred pool would be ___."
+  examples: [
+    "It was thought indecorous for the duchess to be seen eating chips on a bus.",
+    "There was an indecorous scramble for the last prawns, and two aunts are no longer on speaking terms.",
+    "Parliament descended into indecorous shouting, and one MP threw a shoe.",
+    "The club secretary said that swimming naked in the trophy fountain was \"Indecorous and not to be repeated\".",
+    "I thought it indecorous of him to start flirting with the widow at the wake.",
+    "Our guide hinted that hitching up our skirts to paddle in the sacred pool would be indecorous."
   ],
   right: [
     "His indecorous remarks about the bride's ex brought the toast to an early end.",
@@ -3787,13 +3787,13 @@ const SENTENCES = {
 },
 
 "Scurrilous": {
-  gap: [
-    "The magazine printed a ___ story claiming that the bishop ran a casino, and had to pay him $2 million.",
-    "Somebody had written a ___ poem about the headmaster on the toilet wall, and it rhymed rather well.",
-    "The candidate's team spread ___ rumours that her opponent had once eaten a neighbour's cat.",
-    "The player is suing over a ___ claim that he bet against his own team.",
-    "A ___ email about the finance director's love life went to all 900 staff.",
-    "The guidebook's author took ___ delight in calling the town's mayor a drunk and its chef a poisoner."
+  examples: [
+    "The magazine printed a scurrilous story claiming that the bishop ran a casino, and had to pay him $2 million.",
+    "Somebody had written a scurrilous poem about the headmaster on the toilet wall, and it rhymed rather well.",
+    "The candidate's team spread scurrilous rumours that her opponent had once eaten a neighbour's cat.",
+    "The player is suing over a scurrilous claim that he bet against his own team.",
+    "A scurrilous email about the finance director's love life went to all 900 staff.",
+    "The guidebook's author took scurrilous delight in calling the town's mayor a drunk and its chef a poisoner."
   ],
   right: [
     "He dismissed the article as scurrilous gossip and refused to answer questions.",
@@ -3808,13 +3808,13 @@ const SENTENCES = {
 },
 
 "Pontificate": {
-  gap: [
-    "My father-in-law likes to ___ about the right way to barbecue, usually while someone else is cooking.",
-    "Radio hosts love to ___ on how to fix schools they haven't set foot in for forty years.",
-    "Ex-players ___ from the commentary box about how much tougher it was in their day.",
-    "Give him one glass of red and he'll ___ on French wine as though he'd invented it.",
-    "I don't want to ___, but after twenty years in this job I do think I know how to fill a skip.",
-    "Every hostel has one bearded traveller who'll ___ for hours about the \"real\" India."
+  examples: [
+    "My father-in-law likes to pontificate about the right way to barbecue, usually while someone else is cooking.",
+    "Radio hosts love to pontificate on how to fix schools they haven't set foot in for forty years.",
+    "Ex-players pontificate from the commentary box about how much tougher it was in their day.",
+    "Give him one glass of red and he'll pontificate on French wine as though he'd invented it.",
+    "I don't want to pontificate, but after twenty years in this job I do think I know how to fill a skip.",
+    "Every hostel has one bearded traveller who'll pontificate for hours about the \"real\" India."
   ],
   right: [
     "Politicians shouldn't pontificate about poverty from the back of a limousine.",
@@ -3829,13 +3829,13 @@ const SENTENCES = {
 },
 
 "Proselytise": {
-  gap: [
-    "He gave up sugar in March, and by April he'd begun to ___ at every dinner party.",
-    "Missionaries were sent to ___ among the islanders, and came home with better fishing skills.",
-    "The law bans religious groups from trying to ___ in public schools.",
-    "Nobody minds that you're a cyclist, Greg, but please don't ___ during the meeting.",
-    "Retired players travel the country to ___ for women's rugby and sign up new fans.",
-    "The couple in the next campervan tried to ___ us into joining a commune outside Nimbin."
+  examples: [
+    "He gave up sugar in March, and by April he'd begun to proselytise at every dinner party.",
+    "Missionaries were sent to proselytise among the islanders, and came home with better fishing skills.",
+    "The law bans religious groups from trying to proselytise in public schools.",
+    "Nobody minds that you're a cyclist, Greg, but please don't proselytise during the meeting.",
+    "Retired players travel the country to proselytise for women's rugby and sign up new fans.",
+    "The couple in the next campervan tried to proselytise us into joining a commune outside Nimbin."
   ],
   right: [
     "She's a vegan, but she doesn't proselytise, and she'll happily watch you eat a steak.",
@@ -3850,13 +3850,13 @@ const SENTENCES = {
 },
 
 "Portent": {
-  gap: [
-    "The birds had gone silent, and the old fishermen took it as a ___ of the storm to come.",
-    "Breaking a mirror on the morning of the wedding seemed a dark ___, but they've been happy for 30 years.",
-    "Some economists saw the bank's collapse as a ___ of a much bigger crash.",
-    "When the captain tripped over the trophy at the toss, superstitious fans saw a ___ of defeat.",
-    "The new boss bringing in her own pot plants was a ___ that she planned to stay.",
-    "Medieval travellers thought a comet was a ___ of plague, war or the death of a king."
+  examples: [
+    "The birds had gone silent, and the old fishermen took it as a portent of the storm to come.",
+    "Breaking a mirror on the morning of the wedding seemed a dark portent, but they've been happy for 30 years.",
+    "Some economists saw the bank's collapse as a portent of a much bigger crash.",
+    "When the captain tripped over the trophy at the toss, superstitious fans saw a portent of defeat.",
+    "The new boss bringing in her own pot plants was a portent that she planned to stay.",
+    "Medieval travellers thought a comet was a portent of plague, war or the death of a king."
   ],
   right: [
     "The empty shops on the high street were a portent of the town's decline.",
@@ -3871,13 +3871,13 @@ const SENTENCES = {
 },
 
 "Despot": {
-  gap: [
-    "The ___ ruled for 40 years, jailed anyone who laughed at his hat and named a month after his mother.",
-    "Our building manager is a petty ___ who's banned balls, bikes and barbecues.",
-    "Rebels stormed the palace, but the ___ had already fled with the gold reserves.",
-    "My two-year-old is a tiny ___ who decides when we eat, when we sleep and which socks I wear.",
-    "Under the previous coach, a ___ who fined players for smiling, the team had stopped enjoying football.",
-    "On our tour of the ruined palace, we learnt how the ___ had his own architects blinded."
+  examples: [
+    "The despot ruled for 40 years, jailed anyone who laughed at his hat and named a month after his mother.",
+    "Our building manager is a petty despot who's banned balls, bikes and barbecues.",
+    "Rebels stormed the palace, but the despot had already fled with the gold reserves.",
+    "My two-year-old is a tiny despot who decides when we eat, when we sleep and which socks I wear.",
+    "Under the previous coach, a despot who fined players for smiling, the team had stopped enjoying football.",
+    "On our tour of the ruined palace, we learnt how the despot had his own architects blinded."
   ],
   right: [
     "He started out as a reformer and ended up a despot.",
@@ -3892,13 +3892,13 @@ const SENTENCES = {
 },
 
 "Cabal": {
-  gap: [
-    "A ___ of senior ministers met in secret at a beach house to plot the prime minister's downfall.",
-    "It turned out that the whole committee was run by a ___ of four retirees who met in the sauna.",
-    "The conspiracy theorist believes a shadowy ___ controls the weather, the banks and his toaster.",
-    "Three of the directors formed a ___, swapped votes in private and forced the founder out.",
-    "Rumour has it that a ___ of former players decides who gets picked, over whisky in a locked room.",
-    "The palace tour ends in the cellar where a ___ of nobles planned to poison the king."
+  examples: [
+    "A cabal of senior ministers met in secret at a beach house to plot the prime minister's downfall.",
+    "It turned out that the whole committee was run by a cabal of four retirees who met in the sauna.",
+    "The conspiracy theorist believes a shadowy cabal controls the weather, the banks and his toaster.",
+    "Three of the directors formed a cabal, swapped votes in private and forced the founder out.",
+    "Rumour has it that a cabal of former players decides who gets picked, over whisky in a locked room.",
+    "The palace tour ends in the cellar where a cabal of nobles planned to poison the king."
   ],
   right: [
     "The book claims that a cabal of generals ran the country from behind the scenes.",
@@ -3913,13 +3913,13 @@ const SENTENCES = {
 },
 
 "Dogwhistle": {
-  gap: [
-    "To most people \"family values\" sounded harmless, but it was a ___ that his hardline supporters understood at once.",
-    "Reporters asked whether the phrase \"real Australians\" was a ___ to voters who dislike migrants.",
-    "His tweet looked innocent enough, but the number in it was a ___ to extremists.",
-    "In our office, \"cultural fit\" had become a ___ for \"nobody over fifty\".",
-    "The club's talk of \"protecting our traditions\" was heard as a ___ to fans who didn't want women on the board.",
-    "The resort's promise of \"a certain kind of guest\" was a ___, and the people it meant to keep out got the message."
+  examples: [
+    "To most people \"family values\" sounded harmless, but it was a dogwhistle that his hardline supporters understood at once.",
+    "Reporters asked whether the phrase \"real Australians\" was a dogwhistle to voters who dislike migrants.",
+    "His tweet looked innocent enough, but the number in it was a dogwhistle to extremists.",
+    "In our office, \"cultural fit\" had become a dogwhistle for \"nobody over fifty\".",
+    "The club's talk of \"protecting our traditions\" was heard as a dogwhistle to fans who didn't want women on the board.",
+    "The resort's promise of \"a certain kind of guest\" was a dogwhistle, and the people it meant to keep out got the message."
   ],
   right: [
     "The senator denied that \"inner-city elites\" was a dogwhistle aimed at anti-Semites.",
@@ -3934,13 +3934,13 @@ const SENTENCES = {
 },
 
 "Rapprochement": {
-  gap: [
-    "After 20 years without an embassy, the two countries are edging towards a ___.",
-    "My aunts hadn't spoken since the funeral, so their ___ over the pavlova was the highlight of Christmas.",
-    "The concert by the two orchestras, one from each side of the border, was a sign of ___.",
-    "Golf's rival tours announced a surprise ___, ending two years of lawsuits and insults.",
-    "It took a broken-down ferry and a shared blanket to bring about a ___ between the two feuding travellers.",
-    "Years of strikes ended in a slow ___ between the union and the airline, helped along by a joint cricket day."
+  examples: [
+    "After 20 years without an embassy, the two countries are edging towards a rapprochement.",
+    "My aunts hadn't spoken since the funeral, so their rapprochement over the pavlova was the highlight of Christmas.",
+    "The concert by the two orchestras, one from each side of the border, was a sign of rapprochement.",
+    "Golf's rival tours announced a surprise rapprochement, ending two years of lawsuits and insults.",
+    "It took a broken-down ferry and a shared blanket to bring about a rapprochement between the two feuding travellers.",
+    "Years of strikes ended in a slow rapprochement between the union and the airline, helped along by a joint cricket day."
   ],
   right: [
     "Nixon's visit in 1972 began a rapprochement between America and China.",
@@ -3955,13 +3955,13 @@ const SENTENCES = {
 },
 
 "Dispensation": {
-  gap: [
-    "The bishop granted them a special ___ to marry during Lent.",
-    "She was given ___ to bring her dog to work, because he can sniff out a seizure.",
-    "Players need a ___ from the league to take hay fever tablets that are on the banned list.",
-    "During the heatwave the exam board gave the school a ___ to let students sit in singlets and thongs.",
-    "The embassy gave us a ___ to travel without the usual permit, since the office had flooded.",
-    "Farmers were given a temporary ___ to drive their tractors on the freeway during the fires."
+  examples: [
+    "The bishop granted them a special dispensation to marry during Lent.",
+    "She was given dispensation to bring her dog to work, because he can sniff out a seizure.",
+    "Players need a dispensation from the league to take hay fever tablets that are on the banned list.",
+    "During the heatwave the exam board gave the school a dispensation to let students sit in singlets and thongs.",
+    "The embassy gave us a dispensation to travel without the usual permit, since the office had flooded.",
+    "Farmers were given a temporary dispensation to drive their tractors on the freeway during the fires."
   ],
   right: [
     "Under a royal dispensation, the swans can't be moved.",
@@ -3976,13 +3976,13 @@ const SENTENCES = {
 },
 
 "Parochial": {
-  gap: [
-    "Local papers can be ___: a war starts overseas, and the front page is a lost goat.",
-    "My uncle is so ___ that he regards the next town as a foreign country.",
-    "The state's ___ football fans boo anyone who was born across the border.",
-    "For a company that sells worldwide, its thinking is oddly ___, and every decision is about the home office.",
-    "After a year in Mumbai, my old worries about parking on our street seemed ___.",
-    "The senator's ___ speech was all about one bridge in his own electorate, and never mentioned the country."
+  examples: [
+    "Local papers can be parochial: a war starts overseas, and the front page is a lost goat.",
+    "My uncle is so parochial that he regards the next town as a foreign country.",
+    "The state's parochial football fans boo anyone who was born across the border.",
+    "For a company that sells worldwide, its thinking is oddly parochial, and every decision is about the home office.",
+    "After a year in Mumbai, my old worries about parking on our street seemed parochial.",
+    "The senator's parochial speech was all about one bridge in his own electorate, and never mentioned the country."
   ],
   right: [
     "She found village life friendly but a little parochial.",
@@ -3997,13 +3997,13 @@ const SENTENCES = {
 },
 
 "Bastion": {
-  gap: [
-    "The old members' club was the last ___ of male privilege in the city until the vote on Tuesday.",
-    "In an age of streaming, the village's record shop is a ___ of vinyl.",
-    "The university sees itself as a ___ of free speech, though it has just banned a poet.",
-    "Their home ground is the last ___ of five-day cricket, and they won't hear of floodlights.",
-    "We climbed up to the stone ___ jutting out from the castle wall, where archers had once held off a siege.",
-    "Her kitchen is a ___ of good manners: no phones, no hats and no reaching."
+  examples: [
+    "The old members' club was the last bastion of male privilege in the city until the vote on Tuesday.",
+    "In an age of streaming, the village's record shop is a bastion of vinyl.",
+    "The university sees itself as a bastion of free speech, though it has just banned a poet.",
+    "Their home ground is the last bastion of five-day cricket, and they won't hear of floodlights.",
+    "We climbed up to the stone bastion jutting out from the castle wall, where archers had once held off a siege.",
+    "Her kitchen is a bastion of good manners: no phones, no hats and no reaching."
   ],
   right: [
     "The island is the last bastion of a language spoken by only 90 people.",
@@ -4018,13 +4018,13 @@ const SENTENCES = {
 },
 
 "Panacea": {
-  gap: [
-    "Technology isn't a ___ for failing schools, whatever the tablet salesman tells you.",
-    "My grandmother believed that Vicks was a ___, good for colds, cuts, warts and sadness.",
-    "Exercise helps with a lot of things, but it's no ___, and you still need to see the doctor.",
-    "The minister warned that the new dam would not be a ___ for the region's water problems.",
-    "Our boss treats team-building days as a ___ for everything from low sales to broken chairs.",
-    "A new coach is no ___, and the club still has a leaky defence, no sponsor and a bad pitch."
+  examples: [
+    "Technology isn't a panacea for failing schools, whatever the tablet salesman tells you.",
+    "My grandmother believed that Vicks was a panacea, good for colds, cuts, warts and sadness.",
+    "Exercise helps with a lot of things, but it's no panacea, and you still need to see the doctor.",
+    "The minister warned that the new dam would not be a panacea for the region's water problems.",
+    "Our boss treats team-building days as a panacea for everything from low sales to broken chairs.",
+    "A new coach is no panacea, and the club still has a leaky defence, no sponsor and a bad pitch."
   ],
   right: [
     "Tourism was sold to the islanders as a panacea, but it brought problems of its own.",
@@ -4039,13 +4039,13 @@ const SENTENCES = {
 },
 
 "Importunity": {
-  gap: [
-    "Worn down by the ___ of the charity collectors, who rang twice a day, he finally gave them $50.",
-    "The beach sellers' ___ got so bad that we pretended to be asleep.",
-    "It was my daughter's sheer ___, forty requests before breakfast, that got us a rabbit.",
-    "The minister gave in to the ___ of the gun lobby, which had filled his office every day for a month.",
-    "The actor moved house to escape the ___ of fans who rang his bell at all hours.",
-    "Agents hounded the young swimmer with such ___ that her parents changed their phone number."
+  examples: [
+    "Worn down by the importunity of the charity collectors, who rang twice a day, he finally gave them $50.",
+    "The beach sellers' importunity got so bad that we pretended to be asleep.",
+    "It was my daughter's sheer importunity, forty requests before breakfast, that got us a rabbit.",
+    "The minister gave in to the importunity of the gun lobby, which had filled his office every day for a month.",
+    "The actor moved house to escape the importunity of fans who rang his bell at all hours.",
+    "Agents hounded the young swimmer with such importunity that her parents changed their phone number."
   ],
   right: [
     "Journalists' importunity drove the grieving family to lock their gates.",
@@ -4060,13 +4060,13 @@ const SENTENCES = {
 },
 
 "Prepossessing": {
-  gap: [
-    "The cafe isn't much to look at, and the ___ owner, all smiles and dimples, is the main reason people go in.",
-    "With its peeling paint and smell of cabbage, the guesthouse wasn't exactly ___, but the beds were lovely.",
-    "He was a ___ young man with an easy smile, and my mother was planning the wedding by dessert.",
-    "From the outside the restaurant is far from ___, wedged between a tyre shop and a public toilet.",
-    "The new candidate is ___ and polished, but voters are still waiting to hear a policy.",
-    "The goalkeeper wasn't a ___ sight, with two missing teeth and a broken nose, but he was the best in the league."
+  examples: [
+    "The cafe isn't much to look at, and the prepossessing owner, all smiles and dimples, is the main reason people go in.",
+    "With its peeling paint and smell of cabbage, the guesthouse wasn't exactly prepossessing, but the beds were lovely.",
+    "He was a prepossessing young man with an easy smile, and my mother was planning the wedding by dessert.",
+    "From the outside the restaurant is far from prepossessing, wedged between a tyre shop and a public toilet.",
+    "The new candidate is prepossessing and polished, but voters are still waiting to hear a policy.",
+    "The goalkeeper wasn't a prepossessing sight, with two missing teeth and a broken nose, but he was the best in the league."
   ],
   right: [
     "She has a prepossessing manner that puts strangers at ease at once.",
@@ -4081,13 +4081,13 @@ const SENTENCES = {
 },
 
 "Proximate": {
-  gap: [
-    "Speed was the ___ cause of the crash, but the deeper problem was a road that should never have been built.",
-    "The ___ cause of his resignation was a rude email, though he'd been unhappy for years.",
-    "Investigators said the ___ reason for the blackout was a fallen branch, and the real one was 20 years of neglect.",
-    "My cousin is my most ___ relative, since she lives two doors down.",
-    "The ___ trigger for their break-up was a burnt lasagne, but nobody thinks it was about the lasagne.",
-    "An own goal was the ___ cause of the defeat, but the team had been falling apart since March."
+  examples: [
+    "Speed was the proximate cause of the crash, but the deeper problem was a road that should never have been built.",
+    "The proximate cause of his resignation was a rude email, though he'd been unhappy for years.",
+    "Investigators said the proximate reason for the blackout was a fallen branch, and the real one was 20 years of neglect.",
+    "My cousin is my most proximate relative, since she lives two doors down.",
+    "The proximate trigger for their break-up was a burnt lasagne, but nobody thinks it was about the lasagne.",
+    "An own goal was the proximate cause of the defeat, but the team had been falling apart since March."
   ],
   right: [
     "The coroner named heart failure as the proximate cause of death.",
@@ -4102,13 +4102,13 @@ const SENTENCES = {
 },
 
 "Sclerotic": {
-  gap: [
-    "The ministry is so ___ that changing a light bulb takes three forms and a committee.",
-    "Once full of ideas, the company had grown ___, run by men who still dictated letters.",
-    "The country's ___ courts take nine years to settle a dispute about a hedge.",
-    "The national airline is ___, stuck with rules and planes from the 1980s.",
-    "Critics say the governing body is ___ and hasn't changed a rule since leather helmets.",
-    "Our book club has gone a bit ___: same wine, same cheese, same six authors."
+  examples: [
+    "The ministry is so sclerotic that changing a light bulb takes three forms and a committee.",
+    "Once full of ideas, the company had grown sclerotic, run by men who still dictated letters.",
+    "The country's sclerotic courts take nine years to settle a dispute about a hedge.",
+    "The national airline is sclerotic, stuck with rules and planes from the 1980s.",
+    "Critics say the governing body is sclerotic and hasn't changed a rule since leather helmets.",
+    "Our book club has gone a bit sclerotic: same wine, same cheese, same six authors."
   ],
   right: [
     "The party's sclerotic leadership had no answer to a 29-year-old with a phone.",
@@ -4123,13 +4123,13 @@ const SENTENCES = {
 },
 
 "Frenetic": {
-  gap: [
-    "The kitchen was ___ at eight o'clock, with six chefs shouting and a pan on fire.",
-    "After the ___ pace of Hong Kong, the silence of the island made my ears ring.",
-    "The last five minutes were ___, with three goals, two red cards and a dog on the pitch.",
-    "Trading was ___ after the announcement, as brokers yelled into two phones at once.",
-    "Mornings in our house are ___: lost shoes, burnt toast and somebody crying, usually me.",
-    "The DJ's set built to a ___ finish that had the whole tent jumping."
+  examples: [
+    "The kitchen was frenetic at eight o'clock, with six chefs shouting and a pan on fire.",
+    "After the frenetic pace of Hong Kong, the silence of the island made my ears ring.",
+    "The last five minutes were frenetic, with three goals, two red cards and a dog on the pitch.",
+    "Trading was frenetic after the announcement, as brokers yelled into two phones at once.",
+    "Mornings in our house are frenetic: lost shoes, burnt toast and somebody crying, usually me.",
+    "The DJ's set built to a frenetic finish that had the whole tent jumping."
   ],
   right: [
     "It was a frenetic week of packing, cleaning and saying goodbye.",
@@ -4144,13 +4144,13 @@ const SENTENCES = {
 },
 
 "Emanate": {
-  gap: [
-    "Delicious smells ___ from the bakery at 5 am, which is torture when you live upstairs.",
-    "Strange groans seemed to ___ from the office printer, followed by a puff of smoke.",
-    "The rumours about the coach appear to ___ from someone inside the dressing room.",
-    "Most of the ideas in this family ___ from my sister and are then claimed by my father.",
-    "Soft chanting would ___ from the temple at dawn and drift across the rice fields.",
-    "Police believe the threats ___ from a single computer in Brisbane."
+  examples: [
+    "Delicious smells emanate from the bakery at 5 am, which is torture when you live upstairs.",
+    "Strange groans seemed to emanate from the office printer, followed by a puff of smoke.",
+    "The rumours about the coach appear to emanate from someone inside the dressing room.",
+    "Most of the ideas in this family emanate from my sister and are then claimed by my father.",
+    "Soft chanting would emanate from the temple at dawn and drift across the rice fields.",
+    "Police believe the threats emanate from a single computer in Brisbane."
   ],
   right: [
     "Warmth and calm seem to emanate from her as soon as she walks into the ward.",
@@ -4165,13 +4165,13 @@ const SENTENCES = {
 },
 
 "Enfeebled": {
-  gap: [
-    "___ by months of illness, he needed both hands to lift a cup of tea.",
-    "The once-mighty union is now so ___ that it can't fill a room, let alone call a strike.",
-    "The rescued miners were ___ by hunger, and had to be carried to the ambulance.",
-    "An ___ government limped on for six months, losing vote after vote.",
-    "The side was ___ by injuries and had to field two teenagers and the kit man.",
-    "Our old dog was too ___ to manage the stairs, so we took turns carrying him."
+  examples: [
+    "Enfeebled by months of illness, he needed both hands to lift a cup of tea.",
+    "The once-mighty union is now so enfeebled that it can't fill a room, let alone call a strike.",
+    "The rescued miners were enfeebled by hunger, and had to be carried to the ambulance.",
+    "An enfeebled government limped on for six months, losing vote after vote.",
+    "The side was enfeebled by injuries and had to field two teenagers and the kit man.",
+    "Our old dog was too enfeebled to manage the stairs, so we took turns carrying him."
   ],
   right: [
     "The army, enfeebled by disease, surrendered without a fight.",
@@ -4186,13 +4186,13 @@ const SENTENCES = {
 },
 
 "Hegemony": {
-  gap: [
-    "For a century the British navy's ___ over the seas went almost unchallenged.",
-    "The two giant supermarkets' ___ has left small grocers with nowhere to go.",
-    "The club's ten-year ___ ended last night, when a team of part-timers knocked it off the top.",
-    "Backpackers complain about the ___ of English, which lets them travel the world without learning a word.",
-    "In our house Nan's ___ over the TV remote is absolute.",
-    "Smaller nations formed an alliance to resist the ___ of their powerful neighbour."
+  examples: [
+    "For a century the British navy's hegemony over the seas went almost unchallenged.",
+    "The two giant supermarkets' hegemony has left small grocers with nowhere to go.",
+    "The club's ten-year hegemony ended last night, when a team of part-timers knocked it off the top.",
+    "Backpackers complain about the hegemony of English, which lets them travel the world without learning a word.",
+    "In our house Nan's hegemony over the TV remote is absolute.",
+    "Smaller nations formed an alliance to resist the hegemony of their powerful neighbour."
   ],
   right: [
     "The essay is about the cultural hegemony of Hollywood.",
@@ -4207,13 +4207,13 @@ const SENTENCES = {
 },
 
 "Seditious": {
-  gap: [
-    "The printer was jailed for ___ pamphlets urging soldiers to turn on the king.",
-    "Under the colonial government, even singing the old anthem was treated as ___.",
-    "Three officers were charged with making ___ speeches calling for the overthrow of the president.",
-    "My manager treats any mention of the word \"union\" as ___, as if we were planning to storm the lift.",
-    "The travel ban was aimed at writers whose ___ books had stirred up trouble in the provinces.",
-    "In that household, suggesting that Dad's barbecue rules might be wrong was practically ___."
+  examples: [
+    "The printer was jailed for seditious pamphlets urging soldiers to turn on the king.",
+    "Under the colonial government, even singing the old anthem was treated as seditious.",
+    "Three officers were charged with making seditious speeches calling for the overthrow of the president.",
+    "My manager treats any mention of the word \"union\" as seditious, as if we were planning to storm the lift.",
+    "The travel ban was aimed at writers whose seditious books had stirred up trouble in the provinces.",
+    "In that household, suggesting that Dad's barbecue rules might be wrong was practically seditious."
   ],
   right: [
     "The play was banned as seditious because the villain looked a lot like the emperor.",
@@ -4228,13 +4228,13 @@ const SENTENCES = {
 },
 
 "Oligarchy": {
-  gap: [
-    "The country calls itself a democracy, but it's really an ___ run by six families.",
-    "When five men own all the newspapers and most of the senators, you've got an ___.",
-    "Ancient Sparta was an ___, with power held by a handful of elders.",
-    "The sport's governing body is an ___: eight old friends who've voted for each other since 1994.",
-    "The street committee has become an ___, and nothing happens unless the three founders agree.",
-    "Travelling through the capital, you can't miss the signs of ___: nine palaces, nine private jets and no buses."
+  examples: [
+    "The country calls itself a democracy, but it's really an oligarchy run by six families.",
+    "When five men own all the newspapers and most of the senators, you've got an oligarchy.",
+    "Ancient Sparta was an oligarchy, with power held by a handful of elders.",
+    "The sport's governing body is an oligarchy: eight old friends who've voted for each other since 1994.",
+    "The street committee has become an oligarchy, and nothing happens unless the three founders agree.",
+    "Travelling through the capital, you can't miss the signs of oligarchy: nine palaces, nine private jets and no buses."
   ],
   right: [
     "After the revolution, one oligarchy simply replaced another.",
@@ -4249,13 +4249,13 @@ const SENTENCES = {
 },
 
 "Internecine": {
-  gap: [
-    "The party tore itself apart in an ___ feud, and both factions lost their seats.",
-    "The family business collapsed after years of ___ warfare between the three brothers.",
-    "While the two marketing teams fought their ___ battle over the budget, a rival stole the client.",
-    "The club's ___ squabbles, with board against coach and coach against captain, sent it down a division.",
-    "Our tour group was so split by ___ bickering about the itinerary that two couples flew home early.",
-    "The band broke up after an ___ row that left neither the singer nor the drummer with the name."
+  examples: [
+    "The party tore itself apart in an internecine feud, and both factions lost their seats.",
+    "The family business collapsed after years of internecine warfare between the three brothers.",
+    "While the two marketing teams fought their internecine battle over the budget, a rival stole the client.",
+    "The club's internecine squabbles, with board against coach and coach against captain, sent it down a division.",
+    "Our tour group was so split by internecine bickering about the itinerary that two couples flew home early.",
+    "The band broke up after an internecine row that left neither the singer nor the drummer with the name."
   ],
   right: [
     "Centuries of internecine conflict left the clans too weak to resist the invaders.",
@@ -4270,13 +4270,13 @@ const SENTENCES = {
 },
 
 "Admonition": {
-  gap: [
-    "\"Don't swim after eating\" was my mother's constant ___, along with \"Wear a singlet\".",
-    "The referee let him off with a stern ___, but the next foul will mean a red card.",
-    "Despite the doctor's ___ to rest, he was back on the roof by Thursday.",
-    "The sign at the edge of the canyon carried a simple ___: \"Falling takes four seconds.\"",
-    "The judge's sharp ___ to the press followed a week of leaks from the jury room.",
-    "I got a gentle ___ from HR about the tone of my emails."
+  examples: [
+    "\"Don't swim after eating\" was my mother's constant admonition, along with \"Wear a singlet\".",
+    "The referee let him off with a stern admonition, but the next foul will mean a red card.",
+    "Despite the doctor's admonition to rest, he was back on the roof by Thursday.",
+    "The sign at the edge of the canyon carried a simple admonition: \"Falling takes four seconds.\"",
+    "The judge's sharp admonition to the press followed a week of leaks from the jury room.",
+    "I got a gentle admonition from HR about the tone of my emails."
   ],
   right: [
     "She ignored every admonition about the sun and came home the colour of a tomato.",
@@ -4291,13 +4291,13 @@ const SENTENCES = {
 },
 
 "Sonorous": {
-  gap: [
-    "The priest's ___ voice rolled around the cathedral like distant thunder.",
-    "He has the ___ tones of a newsreader, and can make a shopping list sound like history.",
-    "A ___ bell rang out from the monastery, and we felt it in our ribs.",
-    "The coach's ___ \"Well played\" could be heard from the far side of the oval.",
-    "The chairman opened the meeting in his ___ baritone, and everybody sat up a little straighter.",
-    "Grandad's ___ snoring shook the caravan and scared off a possum."
+  examples: [
+    "The priest's sonorous voice rolled around the cathedral like distant thunder.",
+    "He has the sonorous tones of a newsreader, and can make a shopping list sound like history.",
+    "A sonorous bell rang out from the monastery, and we felt it in our ribs.",
+    "The coach's sonorous \"Well played\" could be heard from the far side of the oval.",
+    "The chairman opened the meeting in his sonorous baritone, and everybody sat up a little straighter.",
+    "Grandad's sonorous snoring shook the caravan and scared off a possum."
   ],
   right: [
     "The cello is at its most sonorous on the lowest strings.",
@@ -4312,13 +4312,13 @@ const SENTENCES = {
 },
 
 "Resplendent": {
-  gap: [
-    "The bride was ___ in her grandmother's silk gown and a crown of wattle.",
-    "The peacock strutted across the lawn, ___ in blue and gold.",
-    "Our captain led us out, ___ in a new white blazer with gold buttons.",
-    "The ballroom was ___, with a thousand candles and gold leaf on every wall.",
-    "The chief executive arrived at the Christmas party ___ in a red velvet suit and bells.",
-    "At sunset the Taj Mahal was ___, glowing pink, and a whole busload of tourists fell silent."
+  examples: [
+    "The bride was resplendent in her grandmother's silk gown and a crown of wattle.",
+    "The peacock strutted across the lawn, resplendent in blue and gold.",
+    "Our captain led us out, resplendent in a new white blazer with gold buttons.",
+    "The ballroom was resplendent, with a thousand candles and gold leaf on every wall.",
+    "The chief executive arrived at the Christmas party resplendent in a red velvet suit and bells.",
+    "At sunset the Taj Mahal was resplendent, glowing pink, and a whole busload of tourists fell silent."
   ],
   right: [
     "The king sat on his throne, resplendent in ermine and jewels.",
@@ -4333,13 +4333,13 @@ const SENTENCES = {
 },
 
 "Plethoric": {
-  gap: [
-    "The ___ report, all 900 pages of it, could have been an email.",
-    "My mother-in-law's ___ Christmas dinner had four roasts, nine salads and seven puddings for six people.",
-    "The novel groans under its ___ prose, with five adjectives to every noun.",
-    "Critics mocked the ___ opening ceremony, with its 3,000 drummers, 40 elephants and nine singers.",
-    "The agency's ___ staff included two people whose only job was to water the same plant.",
-    "With 14 cushions on the bed, the hotel room felt ___ rather than luxurious."
+  examples: [
+    "The plethoric report, all 900 pages of it, could have been an email.",
+    "My mother-in-law's plethoric Christmas dinner had four roasts, nine salads and seven puddings for six people.",
+    "The novel groans under its plethoric prose, with five adjectives to every noun.",
+    "Critics mocked the plethoric opening ceremony, with its 3,000 drummers, 40 elephants and nine singers.",
+    "The agency's plethoric staff included two people whose only job was to water the same plant.",
+    "With 14 cushions on the bed, the hotel room felt plethoric rather than luxurious."
   ],
   right: [
     "The museum's plethoric collection fills six floors, and most of it is never seen.",
@@ -4354,13 +4354,13 @@ const SENTENCES = {
 },
 
 "Florid": {
-  gap: [
-    "His ___ love letter compared her to the moon, two goddesses and a well-kept lawn.",
-    "The estate agent's ___ description turned a garden shed into \"a rustic retreat kissed by morning light\".",
-    "The palace ceiling is a riot of ___ plasterwork: cherubs, grapes, ribbons and more cherubs.",
-    "The sports writer's ___ style needs three paragraphs of Greek myth before he gives you the score.",
-    "I got a ___ thank-you email that used the word \"humbled\" four times and never said what for.",
-    "The senator's ___ speech soared through eagles, oceans and destiny, and forgot to mention the budget."
+  examples: [
+    "His florid love letter compared her to the moon, two goddesses and a well-kept lawn.",
+    "The estate agent's florid description turned a garden shed into \"a rustic retreat kissed by morning light\".",
+    "The palace ceiling is a riot of florid plasterwork: cherubs, grapes, ribbons and more cherubs.",
+    "The sports writer's florid style needs three paragraphs of Greek myth before he gives you the score.",
+    "I got a florid thank-you email that used the word \"humbled\" four times and never said what for.",
+    "The senator's florid speech soared through eagles, oceans and destiny, and forgot to mention the budget."
   ],
   right: [
     "Her signature is a florid swirl that takes up half the page.",
@@ -4375,13 +4375,13 @@ const SENTENCES = {
 },
 
 "Baroque": {
-  gap: [
-    "The church is gloriously ___, with gold angels tumbling out of every corner.",
-    "The tax rules are so ___ that the guide to them has its own guide.",
-    "Our IT department's ___ system for booking a room involves two passwords, a token and a prayer.",
-    "The thriller's ___ plot has triple agents, secret twins and a code hidden in a cake.",
-    "Nan's ___ dressing table, all curls and gilt and mirrors, wouldn't fit through the door.",
-    "The fraud was ___ in its complexity, using 90 companies in 14 countries."
+  examples: [
+    "The church is gloriously baroque, with gold angels tumbling out of every corner.",
+    "The tax rules are so baroque that the guide to them has its own guide.",
+    "Our IT department's baroque system for booking a room involves two passwords, a token and a prayer.",
+    "The thriller's baroque plot has triple agents, secret twins and a code hidden in a cake.",
+    "Nan's baroque dressing table, all curls and gilt and mirrors, wouldn't fit through the door.",
+    "The fraud was baroque in its complexity, using 90 companies in 14 countries."
   ],
   right: [
     "His excuses grew more baroque each week, and the last one featured a kidnapped goat.",
@@ -4396,13 +4396,13 @@ const SENTENCES = {
 },
 
 "Tawdry": {
-  gap: [
-    "The pier was lined with ___ souvenir shops selling plastic dolphins and glitter snow globes.",
-    "The ___ details of the minister's affair came out one sequinned photo at a time.",
-    "The awards night looked ___ up close, with painted cardboard columns and flat sparkling wine.",
-    "She wore a ___ tiara from the two-dollar shop and told everyone it was an heirloom.",
-    "The boxing match was a ___ spectacle, with two faded stars swinging at each other for the money.",
-    "What had looked like Parisian glamour turned out to be a ___ bar with fake chandeliers and sticky seats."
+  examples: [
+    "The pier was lined with tawdry souvenir shops selling plastic dolphins and glitter snow globes.",
+    "The tawdry details of the minister's affair came out one sequinned photo at a time.",
+    "The awards night looked tawdry up close, with painted cardboard columns and flat sparkling wine.",
+    "She wore a tawdry tiara from the two-dollar shop and told everyone it was an heirloom.",
+    "The boxing match was a tawdry spectacle, with two faded stars swinging at each other for the money.",
+    "What had looked like Parisian glamour turned out to be a tawdry bar with fake chandeliers and sticky seats."
   ],
   right: [
     "The tree was hung with tawdry tinsel that had gone bald in patches.",
@@ -4417,13 +4417,13 @@ const SENTENCES = {
 },
 
 "Mellifluous": {
-  gap: [
-    "Her ___ voice could make the terms and conditions sound like a lullaby.",
-    "The magpie's ___ warble drifted in through the window with the smell of toast.",
-    "He reads audiobooks in a ___ Welsh accent that listeners describe as warm honey.",
-    "The crowd loved the commentator's ___ calls, as smooth and sweet on a wicket as on a tea break.",
-    "The flute's ___ solo was spoilt by somebody unwrapping a lolly in row three.",
-    "The station announcer in Kyoto was so ___ that we let two trains go by just to listen."
+  examples: [
+    "Her mellifluous voice could make the terms and conditions sound like a lullaby.",
+    "The magpie's mellifluous warble drifted in through the window with the smell of toast.",
+    "He reads audiobooks in a mellifluous Welsh accent that listeners describe as warm honey.",
+    "The crowd loved the commentator's mellifluous calls, as smooth and sweet on a wicket as on a tea break.",
+    "The flute's mellifluous solo was spoilt by somebody unwrapping a lolly in row three.",
+    "The station announcer in Kyoto was so mellifluous that we let two trains go by just to listen."
   ],
   right: [
     "The choir's mellifluous harmonies filled the old stone church.",
@@ -4438,13 +4438,13 @@ const SENTENCES = {
 },
 
 "Saccharine": {
-  gap: [
-    "The film is so ___ that even the dog gets a wedding.",
-    "The card had a ___ verse about angels and rainbows, and two kittens holding hands.",
-    "She greeted us with a ___ smile and a \"Hello, my darlings!\" that fooled nobody.",
-    "The airline's ___ ad, all hugs at arrivals and tinkling piano, has been on every break this week.",
-    "The club's ___ tribute video had slow-motion puppies, a choir and a crying mascot.",
-    "Our yoga teacher signs off with ___ messages like \"You are the universe's favourite sunrise\"."
+  examples: [
+    "The film is so saccharine that even the dog gets a wedding.",
+    "The card had a saccharine verse about angels and rainbows, and two kittens holding hands.",
+    "She greeted us with a saccharine smile and a \"Hello, my darlings!\" that fooled nobody.",
+    "The airline's saccharine ad, all hugs at arrivals and tinkling piano, has been on every break this week.",
+    "The club's saccharine tribute video had slow-motion puppies, a choir and a crying mascot.",
+    "Our yoga teacher signs off with saccharine messages like \"You are the universe's favourite sunrise\"."
   ],
   right: [
     "The song's saccharine lyrics have made it a favourite at weddings and a punishment everywhere else.",
@@ -4459,13 +4459,13 @@ const SENTENCES = {
 },
 
 "Operatic": {
-  gap: [
-    "He reacted to the parking ticket with ___ despair, sinking to his knees and shaking his fists at the sky.",
-    "The toddler's meltdown was ___, with a swoon, a shriek and a final collapse in aisle seven.",
-    "The defender fell with an ___ scream, rolled four times and then jogged away.",
-    "The chief executive's exit was ___: a slammed door, a flung lanyard and a speech from the fire escape.",
-    "In Naples even an argument over a parking spot is ___, with both men singing to the balconies.",
-    "The family feud took an ___ turn when Aunt Bev threw her wedding ring into the gravy."
+  examples: [
+    "He reacted to the parking ticket with operatic despair, sinking to his knees and shaking his fists at the sky.",
+    "The toddler's meltdown was operatic, with a swoon, a shriek and a final collapse in aisle seven.",
+    "The defender fell with an operatic scream, rolled four times and then jogged away.",
+    "The chief executive's exit was operatic: a slammed door, a flung lanyard and a speech from the fire escape.",
+    "In Naples even an argument over a parking spot is operatic, with both men singing to the balconies.",
+    "The family feud took an operatic turn when Aunt Bev threw her wedding ring into the gravy."
   ],
   right: [
     "The villain dies an operatic death that lasts a full eleven minutes.",
@@ -4480,13 +4480,13 @@ const SENTENCES = {
 },
 
 "Gesticulate": {
-  gap: [
-    "Italians ___ so much on the phone that you can follow the whole call from across the street.",
-    "She began to ___ wildly with a loaded fork, and a prawn landed in my lap.",
-    "The coach would ___ from the sideline like a man fighting off bees.",
-    "Newsreaders are trained not to ___, so their hands stay folded on the desk.",
-    "With no French at all, I had to ___ at the chemist until she worked out it was a blister.",
-    "Our lecturer tends to ___ as she talks, and has knocked over three glasses of water this term."
+  examples: [
+    "Italians gesticulate so much on the phone that you can follow the whole call from across the street.",
+    "She began to gesticulate wildly with a loaded fork, and a prawn landed in my lap.",
+    "The coach would gesticulate from the sideline like a man fighting off bees.",
+    "Newsreaders are trained not to gesticulate, so their hands stay folded on the desk.",
+    "With no French at all, I had to gesticulate at the chemist until she worked out it was a blister.",
+    "Our lecturer tends to gesticulate as she talks, and has knocked over three glasses of water this term."
   ],
   right: [
     "He can't tell a story without using both arms to gesticulate.",
@@ -4501,13 +4501,13 @@ const SENTENCES = {
 },
 
 "Effaced": {
-  gap: [
-    "Centuries of wind had ___ the names on the gravestones, and nobody knew who was buried there.",
-    "The new regime ___ every trace of the old king, chiselling his face off the coins.",
-    "The tide had ___ our footprints before we'd even reached the car park.",
-    "One bad final ___ the memory of a season in which they'd won 18 games.",
-    "A takeover meant a new logo, and by Monday the old company's name had been ___ from every door and mug.",
-    "Years of thumbs had ___ the numbers on my grandmother's oven, so we cooked by guesswork."
+  examples: [
+    "Centuries of wind had effaced the names on the gravestones, and nobody knew who was buried there.",
+    "The new regime effaced every trace of the old king, chiselling his face off the coins.",
+    "The tide had effaced our footprints before we'd even reached the car park.",
+    "One bad final effaced the memory of a season in which they'd won 18 games.",
+    "A takeover meant a new logo, and by Monday the old company's name had been effaced from every door and mug.",
+    "Years of thumbs had effaced the numbers on my grandmother's oven, so we cooked by guesswork."
   ],
   right: [
     "The mural was effaced overnight by a council worker with a tin of grey paint.",
@@ -4522,13 +4522,13 @@ const SENTENCES = {
 },
 
 "Gauche": {
-  gap: [
-    "He felt ___ at the embassy dinner, having drunk from the bowl that was meant for washing his fingers.",
-    "Asking how much the ring cost was a bit ___, even by Uncle Terry's standards.",
-    "As a ___ nineteen-year-old, I shook the queen's hand and told her she was shorter than I'd thought.",
-    "It's considered ___ to talk about salaries at work, which suits the people who set them.",
-    "Wearing the rival team's scarf to the awards night was a ___ mistake by the new sponsor.",
-    "In Tokyo I realised, mid-sentence, how ___ it was to blow my nose at the table."
+  examples: [
+    "He felt gauche at the embassy dinner, having drunk from the bowl that was meant for washing his fingers.",
+    "Asking how much the ring cost was a bit gauche, even by Uncle Terry's standards.",
+    "As a gauche nineteen-year-old, I shook the queen's hand and told her she was shorter than I'd thought.",
+    "It's considered gauche to talk about salaries at work, which suits the people who set them.",
+    "Wearing the rival team's scarf to the awards night was a gauche mistake by the new sponsor.",
+    "In Tokyo I realised, mid-sentence, how gauche it was to blow my nose at the table."
   ],
   right: [
     "He was sweet but gauche, and brought carnations to a man with hay fever.",
@@ -4543,13 +4543,13 @@ const SENTENCES = {
 },
 
 "Furtive": {
-  gap: [
-    "He took a ___ look over his shoulder and slipped the last Tim Tam into his pocket.",
-    "They exchanged ___ glances across the table, and I knew they'd already told Mum.",
-    "The batter's ___ rub of the ball with sandpaper was caught by three cameras.",
-    "A man in dark glasses made a ___ detour past the minister's car and slid an envelope under the wiper.",
-    "On the night bus I felt a ___ hand inching towards my bag, while its owner pretended to be asleep.",
-    "There's a lot of ___ online shopping in our office, and screens change when the boss walks past."
+  examples: [
+    "He took a furtive look over his shoulder and slipped the last Tim Tam into his pocket.",
+    "They exchanged furtive glances across the table, and I knew they'd already told Mum.",
+    "The batter's furtive rub of the ball with sandpaper was caught by three cameras.",
+    "A man in dark glasses made a furtive detour past the minister's car and slid an envelope under the wiper.",
+    "On the night bus I felt a furtive hand inching towards my bag, while its owner pretended to be asleep.",
+    "There's a lot of furtive online shopping in our office, and screens change when the boss walks past."
   ],
   right: [
     "The fox made a furtive dash across the lawn towards the chickens.",
@@ -4564,13 +4564,13 @@ const SENTENCES = {
 },
 
 "Colloquialisms": {
-  gap: [
-    "Exchange students learn that ___ like \"no worries\" and \"arvo\" aren't in the textbook.",
-    "The judge asked the witness to avoid ___, after nobody could agree on what \"a few bevvies\" meant.",
-    "My grandfather's ___ are pure 1950s, and everything good is still \"bonzer\".",
-    "Her novel is packed with Kiwi ___, from \"sweet as\" to \"yeah, nah\", and needed a glossary for American readers.",
-    "The style guide bans ___ in formal reports, so \"heaps of complaints\" became \"numerous complaints\".",
-    "Half the coach's half-time talk was ___, and the new French striker hadn't understood a word of it."
+  examples: [
+    "Exchange students learn that colloquialisms like \"no worries\" and \"arvo\" aren't in the textbook.",
+    "The judge asked the witness to avoid colloquialisms, after nobody could agree on what \"a few bevvies\" meant.",
+    "My grandfather's colloquialisms are pure 1950s, and everything good is still \"bonzer\".",
+    "Her novel is packed with Kiwi colloquialisms, from \"sweet as\" to \"yeah, nah\", and needed a glossary for American readers.",
+    "The style guide bans colloquialisms in formal reports, so \"heaps of complaints\" became \"numerous complaints\".",
+    "Half the coach's half-time talk was colloquialisms, and the new French striker hadn't understood a word of it."
   ],
   right: [
     "The translator struggled with colloquialisms such as \"flat out like a lizard drinking\".",
@@ -4585,13 +4585,13 @@ const SENTENCES = {
 },
 
 "Discursively": {
-  gap: [
-    "He answered ___, touching on his childhood, the price of fish and, in the end, the actual question.",
-    "She writes ___, so a chapter on tea will wander off to pirates and dentists before it gets back to the pot.",
-    "The senator spoke so ___ that the interpreter gave up somewhere between the dams and his dog.",
-    "Our guide chatted ___ as we walked, and we learnt more about his divorce than the castle.",
-    "Meetings run ___ when Phil's in the chair, drifting from sales to cricket to his knee.",
-    "The old coach talked ___ for an hour, one story leading to another, and never did name the team."
+  examples: [
+    "He answered discursively, touching on his childhood, the price of fish and, in the end, the actual question.",
+    "She writes discursively, so a chapter on tea will wander off to pirates and dentists before it gets back to the pot.",
+    "The senator spoke so discursively that the interpreter gave up somewhere between the dams and his dog.",
+    "Our guide chatted discursively as we walked, and we learnt more about his divorce than the castle.",
+    "Meetings run discursively when Phil's in the chair, drifting from sales to cricket to his knee.",
+    "The old coach talked discursively for an hour, one story leading to another, and never did name the team."
   ],
   right: [
     "The essay moves discursively from wine to war to the author's mother.",
@@ -4606,13 +4606,13 @@ const SENTENCES = {
 },
 
 "Farcical": {
-  gap: [
-    "The trial became ___ when the star witness turned out to be a parrot.",
-    "We had four weddings booked into one hall on the same day, and the result was ___.",
-    "The match was ___ by the end, with both goalkeepers sent off and a winger in the wrong shirt.",
-    "It's ___ that I need photo ID to collect the card I need in order to get photo ID.",
-    "Our airport transfer was ___: two drivers, three wrong hotels and a goat in the boot.",
-    "The launch was ___, with the app crashing each time the boss said \"reliable\"."
+  examples: [
+    "The trial became farcical when the star witness turned out to be a parrot.",
+    "We had four weddings booked into one hall on the same day, and the result was farcical.",
+    "The match was farcical by the end, with both goalkeepers sent off and a winger in the wrong shirt.",
+    "It's farcical that I need photo ID to collect the card I need in order to get photo ID.",
+    "Our airport transfer was farcical: two drivers, three wrong hotels and a goat in the boot.",
+    "The launch was farcical, with the app crashing each time the boss said \"reliable\"."
   ],
   right: [
     "The election descended into a farcical scene as ballot boxes were chased down the river.",
@@ -4627,13 +4627,13 @@ const SENTENCES = {
 },
 
 "Pellucid": {
-  gap: [
-    "The lagoon was so ___ that we could count the fish from the jetty.",
-    "She explains quantum physics in ___ prose that a twelve-year-old could follow.",
-    "The air was ___ after the rain, and you could see every ridge on the far mountains.",
-    "The judge's ruling was ___, and for once both sides agreed on exactly what it meant.",
-    "Thanks to the coach's ___ instructions, even I knew where to stand.",
-    "Unlike most manuals, this one is ___, and we had the cot built in ten minutes."
+  examples: [
+    "The lagoon was so pellucid that we could count the fish from the jetty.",
+    "She explains quantum physics in pellucid prose that a twelve-year-old could follow.",
+    "The air was pellucid after the rain, and you could see every ridge on the far mountains.",
+    "The judge's ruling was pellucid, and for once both sides agreed on exactly what it meant.",
+    "Thanks to the coach's pellucid instructions, even I knew where to stand.",
+    "Unlike most manuals, this one is pellucid, and we had the cot built in ten minutes."
   ],
   right: [
     "We drank from a pellucid stream high above the tree line.",
@@ -4648,13 +4648,13 @@ const SENTENCES = {
 },
 
 "Cadence": {
-  gap: [
-    "You could tell from the ___ of her speech, rising at the end of every line, that she came from Cork.",
-    "The rowers fell into an easy ___, and the boat began to glide.",
-    "The preacher's ___ carried the crowd along, each phrase building on the last like waves.",
-    "He reads his poems with a slow, rocking ___ that suits the sea stories.",
-    "I can't follow the words when my neighbours argue, but I know the ___ by heart: low, low, loud, door.",
-    "The office has its own ___, a tap of keys, a sigh, a kettle, and I missed it when I worked from home."
+  examples: [
+    "You could tell from the cadence of her speech, rising at the end of every line, that she came from Cork.",
+    "The rowers fell into an easy cadence, and the boat began to glide.",
+    "The preacher's cadence carried the crowd along, each phrase building on the last like waves.",
+    "He reads his poems with a slow, rocking cadence that suits the sea stories.",
+    "I can't follow the words when my neighbours argue, but I know the cadence by heart: low, low, loud, door.",
+    "The office has its own cadence, a tap of keys, a sigh, a kettle, and I missed it when I worked from home."
   ],
   right: [
     "The train's steady cadence put the whole carriage to sleep.",
@@ -4669,13 +4669,13 @@ const SENTENCES = {
 },
 
 "Lachrymose": {
-  gap: [
-    "Two glasses of sherry make Aunt Pam ___, and she'll weep over photos of dogs she's never met.",
-    "He gave a ___ farewell speech, stopping every few words to blow his nose.",
-    "The ballad is so ___ that the jukebox should come with a box of tissues.",
-    "The retiring champion was ___ at the press conference, dabbing her eyes with the towel.",
-    "Airport arrivals halls are ___ places, all sobbing grandmothers and damp cardboard signs.",
-    "The jury wasn't moved by the defendant's ___ testimony, since the tears seemed to arrive on cue."
+  examples: [
+    "Two glasses of sherry make Aunt Pam lachrymose, and she'll weep over photos of dogs she's never met.",
+    "He gave a lachrymose farewell speech, stopping every few words to blow his nose.",
+    "The ballad is so lachrymose that the jukebox should come with a box of tissues.",
+    "The retiring champion was lachrymose at the press conference, dabbing her eyes with the towel.",
+    "Airport arrivals halls are lachrymose places, all sobbing grandmothers and damp cardboard signs.",
+    "The jury wasn't moved by the defendant's lachrymose testimony, since the tears seemed to arrive on cue."
   ],
   right: [
     "The last chapter is a lachrymose goodbye between mother and daughter.",
@@ -4690,13 +4690,13 @@ const SENTENCES = {
 },
 
 "Stentorian": {
-  gap: [
-    "The sergeant's ___ bark carried across the parade ground and woke a baby two streets away.",
-    "\"Who ate my sandwich?\" came a ___ bellow from the office kitchen.",
-    "The town crier's ___ voice needs no microphone, and neither does his wife's.",
-    "From the back of the grandstand a ___ fan told the referee exactly where to get his eyes tested.",
-    "Our guide had a ___ voice and could round up forty tourists from the far side of the Colosseum.",
-    "The Speaker's ___ \"Order!\" silenced the whole chamber."
+  examples: [
+    "The sergeant's stentorian bark carried across the parade ground and woke a baby two streets away.",
+    "\"Who ate my sandwich?\" came a stentorian bellow from the office kitchen.",
+    "The town crier's stentorian voice needs no microphone, and neither does his wife's.",
+    "From the back of the grandstand a stentorian fan told the referee exactly where to get his eyes tested.",
+    "Our guide had a stentorian voice and could round up forty tourists from the far side of the Colosseum.",
+    "The Speaker's stentorian \"Order!\" silenced the whole chamber."
   ],
   right: [
     "He was a small man with a surprisingly stentorian voice.",
@@ -4711,13 +4711,13 @@ const SENTENCES = {
 },
 
 "Efface": {
-  gap: [
-    "The regime tried to ___ every record of the massacre, but one photograph survived.",
-    "Nothing could ___ the memory of that last-minute goal.",
-    "It takes the sea about an hour to ___ a whole day's sandcastles.",
-    "At parties he tends to ___ himself, standing behind the tallest pot plant.",
-    "She asked the tattooist to ___ her ex's name, or at least turn it into a dolphin.",
-    "A good assistant learns to ___ herself in meetings, so that the minister gets all the credit."
+  examples: [
+    "The regime tried to efface every record of the massacre, but one photograph survived.",
+    "Nothing could efface the memory of that last-minute goal.",
+    "It takes the sea about an hour to efface a whole day's sandcastles.",
+    "At parties he tends to efface himself, standing behind the tallest pot plant.",
+    "She asked the tattooist to efface her ex's name, or at least turn it into a dolphin.",
+    "A good assistant learns to efface herself in meetings, so that the minister gets all the credit."
   ],
   right: [
     "Vandals tried to efface the plaque with a hammer.",
@@ -4732,13 +4732,13 @@ const SENTENCES = {
 },
 
 "Pulchritude": {
-  gap: [
-    "The judges said the contest was about talent, not ___, but the swimsuit round suggested otherwise.",
-    "He spent so long admiring his own ___ in the shop window that he missed his bus.",
-    "The poet wrote 40 sonnets to her ___, praising her eyes, her neck and, oddly, her elbows.",
-    "The model joked that her ___ was mostly good lighting and a very patient make-up artist.",
-    "The captain's ___ has sold more underwear than his goals have sold shirts.",
-    "Tourists gathered on the beach to admire the ___ of the lifeguards."
+  examples: [
+    "The judges said the contest was about talent, not pulchritude, but the swimsuit round suggested otherwise.",
+    "He spent so long admiring his own pulchritude in the shop window that he missed his bus.",
+    "The poet wrote 40 sonnets to her pulchritude, praising her eyes, her neck and, oddly, her elbows.",
+    "The model joked that her pulchritude was mostly good lighting and a very patient make-up artist.",
+    "The captain's pulchritude has sold more underwear than his goals have sold shirts.",
+    "Tourists gathered on the beach to admire the pulchritude of the lifeguards."
   ],
   right: [
     "Hollywood has always valued pulchritude over acting ability.",
@@ -4753,13 +4753,13 @@ const SENTENCES = {
 },
 
 "Apotheosis": {
-  gap: [
-    "Winning gold in front of her home crowd was the ___ of her career, and she retired the next morning.",
-    "The nine-layer, flaming, singing cake was the ___ of my mother's baking.",
-    "Many critics see the Sydney Opera House as the ___ of modern design.",
-    "After his death the singer's ___ was complete, with shrines, candles and people praying to his jacket.",
-    "A private train carriage with its own bath is the ___ of luxury travel.",
-    "The new headquarters, with its slides and nap pods, is the ___ of start-up silliness."
+  examples: [
+    "Winning gold in front of her home crowd was the apotheosis of her career, and she retired the next morning.",
+    "The nine-layer, flaming, singing cake was the apotheosis of my mother's baking.",
+    "Many critics see the Sydney Opera House as the apotheosis of modern design.",
+    "After his death the singer's apotheosis was complete, with shrines, candles and people praying to his jacket.",
+    "A private train carriage with its own bath is the apotheosis of luxury travel.",
+    "The new headquarters, with its slides and nap pods, is the apotheosis of start-up silliness."
   ],
   right: [
     "In the ceiling painting, the emperor's apotheosis shows him being carried up to join the gods.",
@@ -4774,13 +4774,13 @@ const SENTENCES = {
 },
 
 "Espoused": {
-  gap: [
-    "He ___ the simple life in his books, which he wrote on a yacht.",
-    "The party had long ___ free trade, so the new tariffs came as a shock.",
-    "Most of the ideas she ___ at uni she'd dropped by the time she had a mortgage.",
-    "The coach ___ an attacking style, and his teams either won 5-4 or lost 5-4.",
-    "The guru ___ a diet of raw onions and moonlight, and we left the retreat a day early.",
-    "The company's ___ values are on the wall in the foyer, and nowhere else."
+  examples: [
+    "He espoused the simple life in his books, which he wrote on a yacht.",
+    "The party had long espoused free trade, so the new tariffs came as a shock.",
+    "Most of the ideas she espoused at uni she'd dropped by the time she had a mortgage.",
+    "The coach espoused an attacking style, and his teams either won 5-4 or lost 5-4.",
+    "The guru espoused a diet of raw onions and moonlight, and we left the retreat a day early.",
+    "The company's espoused values are on the wall in the foyer, and nowhere else."
   ],
   right: [
     "Gandhi espoused non-violence and inspired movements around the world.",
@@ -4795,13 +4795,13 @@ const SENTENCES = {
 },
 
 "Pantomime": {
-  gap: [
-    "The safety inspection was a ___: he tapped one pipe, nodded gravely and signed the form.",
-    "Our share house goes through the same ___ every week, where everybody pretends not to have seen the full bin.",
-    "The company's \"consultation\" was a ___, since the redundancy letters had already been printed.",
-    "The striker's ___ of agony ended the second the free kick was given.",
-    "Bargaining at the market is a ___ in which both sides pretend to be insulted and then have tea.",
-    "The leaders' handshake was pure ___ for the cameras, and they left by separate doors."
+  examples: [
+    "The safety inspection was a pantomime: he tapped one pipe, nodded gravely and signed the form.",
+    "Our share house goes through the same pantomime every week, where everybody pretends not to have seen the full bin.",
+    "The company's \"consultation\" was a pantomime, since the redundancy letters had already been printed.",
+    "The striker's pantomime of agony ended the second the free kick was given.",
+    "Bargaining at the market is a pantomime in which both sides pretend to be insulted and then have tea.",
+    "The leaders' handshake was pure pantomime for the cameras, and they left by separate doors."
   ],
   right: [
     "He went through a pantomime of searching his pockets when the bill arrived.",
@@ -4816,13 +4816,13 @@ const SENTENCES = {
 },
 
 "Decouple": {
-  gap: [
-    "The government wants to ___ economic growth from carbon emissions, so that one can rise while the other falls.",
-    "It took me years to ___ my sense of worth from my job title.",
-    "Railway staff had to ___ the last two carriages before the train could get up the hill.",
-    "The league plans to ___ the women's season from the men's so that the finals don't clash.",
-    "Some restaurants want to ___ wages from tips by raising prices and banning gratuities.",
-    "After the divorce they had to ___ two bank accounts, three phone plans and one very loyal dog."
+  examples: [
+    "The government wants to decouple economic growth from carbon emissions, so that one can rise while the other falls.",
+    "It took me years to decouple my sense of worth from my job title.",
+    "Railway staff had to decouple the last two carriages before the train could get up the hill.",
+    "The league plans to decouple the women's season from the men's so that the finals don't clash.",
+    "Some restaurants want to decouple wages from tips by raising prices and banning gratuities.",
+    "After the divorce they had to decouple two bank accounts, three phone plans and one very loyal dog."
   ],
   right: [
     "Engineers chose to decouple the billing software from the website so that one could crash without the other.",
@@ -4837,13 +4837,13 @@ const SENTENCES = {
 },
 
 "Bifurcate": {
-  gap: [
-    "Just past the old mill the track will ___, and you want the left-hand branch.",
-    "Rivers often ___ around an island and join up again further down.",
-    "The lungs' airways ___ again and again, until the smallest tubes are thinner than a hair.",
-    "Analysts expect the phone market to ___ into cheap models and luxury ones, with nothing in between.",
-    "The story starts to ___ in chapter six, following one twin to Paris and the other to prison.",
-    "The league may ___ after Christmas, with the top eight playing for the title and the rest to stay up."
+  examples: [
+    "Just past the old mill the track will bifurcate, and you want the left-hand branch.",
+    "Rivers often bifurcate around an island and join up again further down.",
+    "The lungs' airways bifurcate again and again, until the smallest tubes are thinner than a hair.",
+    "Analysts expect the phone market to bifurcate into cheap models and luxury ones, with nothing in between.",
+    "The story starts to bifurcate in chapter six, following one twin to Paris and the other to prison.",
+    "The league may bifurcate after Christmas, with the top eight playing for the title and the rest to stay up."
   ],
   right: [
     "The lightning seemed to bifurcate just above the church.",
@@ -4858,13 +4858,13 @@ const SENTENCES = {
 },
 
 "Dovetailed": {
-  gap: [
-    "Our holiday plans ___ perfectly: she needed a house in July, and we needed someone to feed the cat.",
-    "His skill at drawing ___ with her gift for words, and together they made eleven children's books.",
-    "The evidence from the phone records ___ neatly with the neighbour's story, and police made an arrest.",
-    "Her flights ___ so well that she stepped off one plane and straight onto the next.",
-    "The two shifts ___, so that one nurse was always arriving as the other left.",
-    "Her recovery ___ with the break in the season, and she didn't miss a game."
+  examples: [
+    "Our holiday plans dovetailed perfectly: she needed a house in July, and we needed someone to feed the cat.",
+    "His skill at drawing dovetailed with her gift for words, and together they made eleven children's books.",
+    "The evidence from the phone records dovetailed neatly with the neighbour's story, and police made an arrest.",
+    "Her flights dovetailed so well that she stepped off one plane and straight onto the next.",
+    "The two shifts dovetailed, so that one nurse was always arriving as the other left.",
+    "Her recovery dovetailed with the break in the season, and she didn't miss a game."
   ],
   right: [
     "The merger made sense because the firms' strengths dovetailed.",
@@ -4879,13 +4879,13 @@ const SENTENCES = {
 },
 
 "Ensconced": {
-  gap: [
-    "By the time we arrived, Grandpa was ___ in the best armchair with a blanket, a beer and the remote.",
-    "The cat is ___ on top of the warm router and has no plans to move.",
-    "Now firmly ___ in the corner office, she's ordered a sofa and a coffee machine.",
-    "After 11 years as leader he was so ___ that nobody could imagine the party without him.",
-    "We found a tiny bar and were soon ___ in a booth by the fire while the snow fell outside.",
-    "He's been ___ in the commentary box since he retired, and it would take a crane to get him out."
+  examples: [
+    "By the time we arrived, Grandpa was ensconced in the best armchair with a blanket, a beer and the remote.",
+    "The cat is ensconced on top of the warm router and has no plans to move.",
+    "Now firmly ensconced in the corner office, she's ordered a sofa and a coffee machine.",
+    "After 11 years as leader he was so ensconced that nobody could imagine the party without him.",
+    "We found a tiny bar and were soon ensconced in a booth by the fire while the snow fell outside.",
+    "He's been ensconced in the commentary box since he retired, and it would take a crane to get him out."
   ],
   right: [
     "She spent the long weekend ensconced in bed with a pile of crime novels.",
@@ -4900,13 +4900,13 @@ const SENTENCES = {
 },
 
 "Percolating": {
-  gap: [
-    "The idea for the book had been ___ in the back of her mind for years before she wrote a word.",
-    "Rainwater takes decades ___ down through the limestone to the caves below.",
-    "A rumour about redundancies has been ___ through the building since Monday, one floor at a time.",
-    "Support for the change has been ___ up from local branches, and head office is starting to notice.",
-    "The data-driven style of the top clubs is now ___ down to weekend teams with a laptop and a dad.",
-    "New fashions reach the islands slowly, ___ out from the capital over a year or two."
+  examples: [
+    "The idea for the book had been percolating in the back of her mind for years before she wrote a word.",
+    "Rainwater takes decades percolating down through the limestone to the caves below.",
+    "A rumour about redundancies has been percolating through the building since Monday, one floor at a time.",
+    "Support for the change has been percolating up from local branches, and head office is starting to notice.",
+    "The data-driven style of the top clubs is now percolating down to weekend teams with a laptop and a dad.",
+    "New fashions reach the islands slowly, percolating out from the capital over a year or two."
   ],
   right: [
     "Anger over the school closure has been percolating for months.",
@@ -4921,13 +4921,13 @@ const SENTENCES = {
 },
 
 "Suffused": {
-  gap: [
-    "At sunset the whole valley was ___ with a soft pink light.",
-    "The novel is ___ with a longing for Ireland that never quite breaks the surface.",
-    "Her face was ___ with pride as her son walked up to collect his medal.",
-    "The old chapel was ___ with the smell of wax and lilies.",
-    "The dressing room was ___ with a quiet confidence that we'd never felt before.",
-    "Nan's letters are ___ with such warmth that I can hear her voice in every line."
+  examples: [
+    "At sunset the whole valley was suffused with a soft pink light.",
+    "The novel is suffused with a longing for Ireland that never quite breaks the surface.",
+    "Her face was suffused with pride as her son walked up to collect his medal.",
+    "The old chapel was suffused with the smell of wax and lilies.",
+    "The dressing room was suffused with a quiet confidence that we'd never felt before.",
+    "Nan's letters are suffused with such warmth that I can hear her voice in every line."
   ],
   right: [
     "The bar was suffused with a blue glow from the fish tanks.",
@@ -4942,13 +4942,13 @@ const SENTENCES = {
 },
 
 "Mired": {
-  gap: [
-    "The stadium project is ___ in lawsuits, and not a brick has been laid in three years.",
-    "Heavy rain left the festival car park ___, and tractors spent all Sunday towing out hatchbacks.",
-    "The talks are ___ in arguments about who sits where.",
-    "I've been ___ in paperwork since Nan died, and the bank still wants one more form.",
-    "The side is ___ near the bottom of the table, with one win since August.",
-    "Our friendship got ___ in an old row about money that neither of us could climb out of."
+  examples: [
+    "The stadium project is mired in lawsuits, and not a brick has been laid in three years.",
+    "Heavy rain left the festival car park mired, and tractors spent all Sunday towing out hatchbacks.",
+    "The talks are mired in arguments about who sits where.",
+    "I've been mired in paperwork since Nan died, and the bank still wants one more form.",
+    "The side is mired near the bottom of the table, with one win since August.",
+    "Our friendship got mired in an old row about money that neither of us could climb out of."
   ],
   right: [
     "The country has been mired in recession for most of the decade.",
@@ -4963,13 +4963,13 @@ const SENTENCES = {
 },
 
 "Retrenchment": {
-  gap: [
-    "The jet was sold, nine offices closed and the free fruit stopped as the company began a painful ___.",
-    "The council's ___ means shorter library hours and no Christmas lights.",
-    "Facing empty seats and falling sponsorship, the league announced a season of ___ and dropped four teams.",
-    "Like a firm in trouble, we announced a household ___: the second car, the gym and the takeaways all had to go.",
-    "After growing too fast, the airline is in ___, dropping 30 routes and parking a third of its planes.",
-    "In the ___ that followed the bank crash, the arts were the first thing to lose their funding."
+  examples: [
+    "The jet was sold, nine offices closed and the free fruit stopped as the company began a painful retrenchment.",
+    "The council's retrenchment means shorter library hours and no Christmas lights.",
+    "Facing empty seats and falling sponsorship, the league announced a season of retrenchment and dropped four teams.",
+    "Like a firm in trouble, we announced a household retrenchment: the second car, the gym and the takeaways all had to go.",
+    "After growing too fast, the airline is in retrenchment, dropping 30 routes and parking a third of its planes.",
+    "In the retrenchment that followed the bank crash, the arts were the first thing to lose their funding."
   ],
   right: [
     "The recession forced a painful retrenchment on the car industry.",
@@ -4984,13 +4984,13 @@ const SENTENCES = {
 },
 
 "Protracted": {
-  gap: [
-    "After a ___ legal battle lasting nine years, the brothers finally split the farm.",
-    "The ___ negotiations dragged on past midnight, past breakfast and into a second week.",
-    "Her recovery was ___, and it was 18 months before she could run again.",
-    "A ___ strike at the port left supermarket shelves bare until spring.",
-    "It was a ___ goodbye: an hour at the table, half an hour in the hall and another at the car.",
-    "Rain delays made for a ___ final that began on Sunday and finished on Wednesday."
+  examples: [
+    "After a protracted legal battle lasting nine years, the brothers finally split the farm.",
+    "The protracted negotiations dragged on past midnight, past breakfast and into a second week.",
+    "Her recovery was protracted, and it was 18 months before she could run again.",
+    "A protracted strike at the port left supermarket shelves bare until spring.",
+    "It was a protracted goodbye: an hour at the table, half an hour in the hall and another at the car.",
+    "Rain delays made for a protracted final that began on Sunday and finished on Wednesday."
   ],
   right: [
     "The sale was so protracted that the buyers had twins before they got the keys.",
@@ -5005,13 +5005,13 @@ const SENTENCES = {
 },
 
 "Interminably": {
-  gap: [
-    "The sermon went on ___, and even the vicar glanced at his watch.",
-    "We queued ___ in the sun for a ride that lasted 40 seconds.",
-    "He talks ___ about his divorce, and no change of subject has ever stopped him.",
-    "The wet season stretched on ___, with one grey week dripping into the next.",
-    "The video referee deliberated ___ while 60,000 people stood shivering.",
-    "On hold with the tax office, I listened ___ to the same eight bars of Vivaldi."
+  examples: [
+    "The sermon went on interminably, and even the vicar glanced at his watch.",
+    "We queued interminably in the sun for a ride that lasted 40 seconds.",
+    "He talks interminably about his divorce, and no change of subject has ever stopped him.",
+    "The wet season stretched on interminably, with one grey week dripping into the next.",
+    "The video referee deliberated interminably while 60,000 people stood shivering.",
+    "On hold with the tax office, I listened interminably to the same eight bars of Vivaldi."
   ],
   right: [
     "The road ran interminably across the plain without a bend or a tree.",
@@ -5026,13 +5026,13 @@ const SENTENCES = {
 },
 
 "Jaunt": {
-  gap: [
-    "We went on a weekend ___ to the Barossa and came home with more wine than luggage.",
-    "The minister's \"fact-finding mission\" looked more like a taxpayer-funded ___ to the Maldives.",
-    "What started as a quick ___ to the shops ended up as lunch at the beach.",
-    "The team's pre-season ___ to Fiji was meant to be training, but the photos show mostly cocktails.",
-    "My boss calls it a conference, but three days in Queenstown sounds like a ___ to me.",
-    "Every spring she and her oldest friend take a ___ by steam train, with a picnic and no husbands."
+  examples: [
+    "We went on a weekend jaunt to the Barossa and came home with more wine than luggage.",
+    "The minister's \"fact-finding mission\" looked more like a taxpayer-funded jaunt to the Maldives.",
+    "What started as a quick jaunt to the shops ended up as lunch at the beach.",
+    "The team's pre-season jaunt to Fiji was meant to be training, but the photos show mostly cocktails.",
+    "My boss calls it a conference, but three days in Queenstown sounds like a jaunt to me.",
+    "Every spring she and her oldest friend take a jaunt by steam train, with a picnic and no husbands."
   ],
   right: [
     "We hired bikes for a jaunt around the lake.",
@@ -5047,13 +5047,13 @@ const SENTENCES = {
 },
 
 "Invariably": {
-  gap: [
-    "My father ___ arrives at the airport four hours early, even for a flight to Canberra.",
-    "If I wash the car, it ___ rains within the hour.",
-    "The mail is ___ late on Mondays, and has been since I moved here in 2009.",
-    "Ask for directions in this village and you'll ___ be invited in for tea first.",
-    "When the board says \"no plans to sell\", a sale ___ follows by Christmas.",
-    "He ___ takes the first penalty himself, and has done in every match for ten years."
+  examples: [
+    "My father invariably arrives at the airport four hours early, even for a flight to Canberra.",
+    "If I wash the car, it invariably rains within the hour.",
+    "The mail is invariably late on Mondays, and has been since I moved here in 2009.",
+    "Ask for directions in this village and you'll invariably be invited in for tea first.",
+    "When the board says \"no plans to sell\", a sale invariably follows by Christmas.",
+    "He invariably takes the first penalty himself, and has done in every match for ten years."
   ],
   right: [
     "The toast invariably lands butter side down.",
@@ -5068,13 +5068,13 @@ const SENTENCES = {
 },
 
 "Scrape": {
-  gap: [
-    "He's always getting into some ___ or other, and his sister's always bailing him out.",
-    "Her quick thinking got us out of a ___ when the border guard asked for papers we didn't have.",
-    "The comic book hero gets into a new ___ every week, and is saved by his dog.",
-    "The company has been in the odd ___ with the tax office, but it's always talked its way out.",
-    "As boys, my uncles got into one ___ after another, mostly involving fireworks and the neighbour's pond.",
-    "The captain's had a ___ or two with the league, and a clever lawyer has saved him every time."
+  examples: [
+    "He's always getting into some scrape or other, and his sister's always bailing him out.",
+    "Her quick thinking got us out of a scrape when the border guard asked for papers we didn't have.",
+    "The comic book hero gets into a new scrape every week, and is saved by his dog.",
+    "The company has been in the odd scrape with the tax office, but it's always talked its way out.",
+    "As boys, my uncles got into one scrape after another, mostly involving fireworks and the neighbour's pond.",
+    "The captain's had a scrape or two with the league, and a clever lawyer has saved him every time."
   ],
   right: [
     "It took a cool head and a fake accent to get out of that scrape.",
@@ -5089,13 +5089,13 @@ const SENTENCES = {
 },
 
 "Iterate": {
-  gap: [
-    "Good designers ___: they build a rough version, watch people break it and build a better one.",
-    "We'll launch a simple menu, see what sells and ___ from there.",
-    "The chef had to ___ 40 times before she was happy with the recipe for the lamington.",
-    "Scientists ___ on the vaccine, tweaking each new version after every round of tests.",
-    "The coach likes to ___ on set plays, trying a small change each week and keeping what works.",
-    "I planned the trip badly, learnt from it, and decided to ___ until I had the perfect weekend in Rome."
+  examples: [
+    "Good designers iterate: they build a rough version, watch people break it and build a better one.",
+    "We'll launch a simple menu, see what sells and iterate from there.",
+    "The chef had to iterate 40 times before she was happy with the recipe for the lamington.",
+    "Scientists iterate on the vaccine, tweaking each new version after every round of tests.",
+    "The coach likes to iterate on set plays, trying a small change each week and keeping what works.",
+    "I planned the trip badly, learnt from it, and decided to iterate until I had the perfect weekend in Rome."
   ],
   right: [
     "The software will iterate through the list until it finds a match.",
@@ -5110,13 +5110,13 @@ const SENTENCES = {
 },
 
 "Precipitate": {
-  gap: [
-    "One careless tweet could ___ a run on the bank.",
-    "Experts fear that a late frost would ___ a food shortage across the region.",
-    "Losing the next match might ___ the coach's departure a month earlier than planned.",
-    "His doctor warned that the stress could ___ another heart attack.",
-    "Don't mention the will at lunch, or you'll ___ the biggest family row since 2011.",
-    "Closing the mine would ___ a collapse in house prices overnight."
+  examples: [
+    "One careless tweet could precipitate a run on the bank.",
+    "Experts fear that a late frost would precipitate a food shortage across the region.",
+    "Losing the next match might precipitate the coach's departure a month earlier than planned.",
+    "His doctor warned that the stress could precipitate another heart attack.",
+    "Don't mention the will at lunch, or you'll precipitate the biggest family row since 2011.",
+    "Closing the mine would precipitate a collapse in house prices overnight."
   ],
   right: [
     "The killing of the archduke helped to precipitate the First World War.",
@@ -5131,13 +5131,13 @@ const SENTENCES = {
 },
 
 "Attenuate": {
-  gap: [
-    "Thick curtains will ___ the noise from the street, although they won't block it completely.",
-    "The vaccine works by using heat to ___ the virus, so that it's too weak to make you ill.",
-    "Distance did nothing to ___ his love for her, or hers for his brother.",
-    "The dam was built to ___ the force of the spring floods.",
-    "The umpire put in earplugs to ___ the crowd's booing, though he could still make out the odd word.",
-    "Time has done little to ___ public anger over the oil spill."
+  examples: [
+    "Thick curtains will attenuate the noise from the street, although they won't block it completely.",
+    "The vaccine works by using heat to attenuate the virus, so that it's too weak to make you ill.",
+    "Distance did nothing to attenuate his love for her, or hers for his brother.",
+    "The dam was built to attenuate the force of the spring floods.",
+    "The umpire put in earplugs to attenuate the crowd's booing, though he could still make out the odd word.",
+    "Time has done little to attenuate public anger over the oil spill."
   ],
   right: [
     "The trees attenuate the wind before it reaches the vegetable garden.",
@@ -5152,13 +5152,13 @@ const SENTENCES = {
 },
 
 "Jettison": {
-  gap: [
-    "The pilot had to ___ fuel over the sea before he could land safely.",
-    "It's time to ___ the fax machine, Brian, because nobody has sent one since 2008.",
-    "With two weeks to go, the party decided to ___ its least popular promise.",
-    "The balloon was sinking, so we had to ___ the sandbags, the picnic and finally the champagne.",
-    "The new coach's first act was to ___ the game plan that had lost them nine in a row.",
-    "When we moved into the tiny flat, I had to ___ half my books and all of his golf trophies."
+  examples: [
+    "The pilot had to jettison fuel over the sea before he could land safely.",
+    "It's time to jettison the fax machine, Brian, because nobody has sent one since 2008.",
+    "With two weeks to go, the party decided to jettison its least popular promise.",
+    "The balloon was sinking, so we had to jettison the sandbags, the picnic and finally the champagne.",
+    "The new coach's first act was to jettison the game plan that had lost them nine in a row.",
+    "When we moved into the tiny flat, I had to jettison half my books and all of his golf trophies."
   ],
   right: [
     "The crew chose to jettison the cargo to stop the ship going down.",
@@ -5173,13 +5173,13 @@ const SENTENCES = {
 },
 
 "Imbibed": {
-  gap: [
-    "He'd ___ several pints by the time the speeches began, and it showed.",
-    "She'd ___ a love of the sea from her grandfather, along with a few rude shanties.",
-    "The reporter noted that both MPs had ___ freely at the function before the vote.",
-    "Players ___ the club's values from the age of nine and could recite them in their sleep.",
-    "We sat in the square and ___ rather too much ouzo with a retired sea captain.",
-    "Growing up above the shop, I ___ the rules of business without ever being taught them."
+  examples: [
+    "He'd imbibed several pints by the time the speeches began, and it showed.",
+    "She'd imbibed a love of the sea from her grandfather, along with a few rude shanties.",
+    "The reporter noted that both MPs had imbibed freely at the function before the vote.",
+    "Players imbibed the club's values from the age of nine and could recite them in their sleep.",
+    "We sat in the square and imbibed rather too much ouzo with a retired sea captain.",
+    "Growing up above the shop, I imbibed the rules of business without ever being taught them."
   ],
   right: [
     "The guests imbibed champagne on the lawn while the band tuned up.",
@@ -5194,13 +5194,13 @@ const SENTENCES = {
 },
 
 "Millstone": {
-  gap: [
-    "The loan was a ___ around his neck, and it took 15 years to shake it off.",
-    "Their grand old house became a ___, eating every cent they earned in repairs.",
-    "The unpopular tax has become a ___ for the government, dragging it down in every poll.",
-    "The striker's huge contract is now a ___ for the club, which can neither play him nor sell him.",
-    "My enormous backpack was a ___ from day one, and I ended up posting half of it home.",
-    "Being known as \"the kid from that ad\" was a ___ that followed her through every audition."
+  examples: [
+    "The loan was a millstone around his neck, and it took 15 years to shake it off.",
+    "Their grand old house became a millstone, eating every cent they earned in repairs.",
+    "The unpopular tax has become a millstone for the government, dragging it down in every poll.",
+    "The striker's huge contract is now a millstone for the club, which can neither play him nor sell him.",
+    "My enormous backpack was a millstone from day one, and I ended up posting half of it home.",
+    "Being known as \"the kid from that ad\" was a millstone that followed her through every audition."
   ],
   right: [
     "The unfinished stadium is a millstone for taxpayers.",
@@ -5215,13 +5215,13 @@ const SENTENCES = {
 },
 
 "Aspersion": {
-  gap: [
-    "He cast an ___ on my cooking by asking where the nearest drive-through was.",
-    "\"My client has never stolen so much as a pen,\" said the lawyer, \"and you will not cast an ___ on him here.\"",
-    "Say what you like about my driving, but cast an ___ on my mother's honesty and we're no longer friends.",
-    "The coach denied casting any ___ on the referee, and then asked about the referee's new car.",
-    "Her blog post cast an ___ on the hotel's hygiene, and the owner threatened to sue.",
-    "Without naming anyone, the senator cast an ___ on \"certain colleagues who nap in the chamber\"."
+  examples: [
+    "He cast an aspersion on my cooking by asking where the nearest drive-through was.",
+    "\"My client has never stolen so much as a pen,\" said the lawyer, \"and you will not cast an aspersion on him here.\"",
+    "Say what you like about my driving, but cast an aspersion on my mother's honesty and we're no longer friends.",
+    "The coach denied casting any aspersion on the referee, and then asked about the referee's new car.",
+    "Her blog post cast an aspersion on the hotel's hygiene, and the owner threatened to sue.",
+    "Without naming anyone, the senator cast an aspersion on \"certain colleagues who nap in the chamber\"."
   ],
   right: [
     "It was a cruel aspersion on a man who had never told a lie.",
@@ -5236,13 +5236,13 @@ const SENTENCES = {
 },
 
 "Absconded": {
-  gap: [
-    "The treasurer ___ with the Christmas fund and was last seen on a cruise ship.",
-    "He was given bail, but ___ to Spain before the trial.",
-    "Two teenagers ___ from the detention centre by hiding in a laundry van.",
-    "Our tour operator had ___ with everyone's deposits, leaving an empty office and a fern.",
-    "The club's agent ___ with the transfer fee, and both teams are looking for him.",
-    "The dog ___ with the leg of lamb while we were all saying grace."
+  examples: [
+    "The treasurer absconded with the Christmas fund and was last seen on a cruise ship.",
+    "He was given bail, but absconded to Spain before the trial.",
+    "Two teenagers absconded from the detention centre by hiding in a laundry van.",
+    "Our tour operator had absconded with everyone's deposits, leaving an empty office and a fern.",
+    "The club's agent absconded with the transfer fee, and both teams are looking for him.",
+    "The dog absconded with the leg of lamb while we were all saying grace."
   ],
   right: [
     "Police believe the suspect has absconded across the border.",
@@ -5257,13 +5257,13 @@ const SENTENCES = {
 },
 
 "Lambast": {
-  gap: [
-    "Critics lined up to ___ the musical, and one called it \"three hours I'd like refunded\".",
-    "The coach didn't hold back, using the press conference to ___ his own players for laziness.",
-    "The opposition leader rose to ___ the government over its handling of the floods.",
-    "She took to Facebook to ___ the cafe for charging $9 for toast.",
-    "Travellers continue to ___ the airline for losing their bags and then billing them for it.",
-    "At the staff meeting the chef proceeded to ___ whoever had put the good knives in the dishwasher."
+  examples: [
+    "Critics lined up to lambast the musical, and one called it \"three hours I'd like refunded\".",
+    "The coach didn't hold back, using the press conference to lambast his own players for laziness.",
+    "The opposition leader rose to lambast the government over its handling of the floods.",
+    "She took to Facebook to lambast the cafe for charging $9 for toast.",
+    "Travellers continue to lambast the airline for losing their bags and then billing them for it.",
+    "At the staff meeting the chef proceeded to lambast whoever had put the good knives in the dishwasher."
   ],
   right: [
     "Unions are quick to lambast any plan that touches weekend pay.",
@@ -5278,13 +5278,13 @@ const SENTENCES = {
 },
 
 "Vituperative": {
-  gap: [
-    "His ___ email called the whole committee \"parasites\" and compared the chairwoman to mould.",
-    "The debate turned ___, with both candidates trading insults about each other's families.",
-    "After the red card he unleashed a ___ rant at the linesman that the microphones picked up in full.",
-    "She's known for ___ reviews, and once called a chef \"a criminal with a whisk\".",
-    "Their divorce was so ___ that even the lawyers winced.",
-    "A ___ passenger spent the whole flight abusing the crew because his screen was broken."
+  examples: [
+    "His vituperative email called the whole committee \"parasites\" and compared the chairwoman to mould.",
+    "The debate turned vituperative, with both candidates trading insults about each other's families.",
+    "After the red card he unleashed a vituperative rant at the linesman that the microphones picked up in full.",
+    "She's known for vituperative reviews, and once called a chef \"a criminal with a whisk\".",
+    "Their divorce was so vituperative that even the lawyers winced.",
+    "A vituperative passenger spent the whole flight abusing the crew because his screen was broken."
   ],
   right: [
     "The online comments were vituperative, and most were too foul to print.",
@@ -5299,13 +5299,13 @@ const SENTENCES = {
 },
 
 "Impinge": {
-  gap: [
-    "Working from home shouldn't ___ on your evenings, but the emails keep coming until ten.",
-    "Protesters argue that the new law would ___ on their right to free speech.",
-    "The neighbour's extension will ___ on our view of the sea, and on our lemon tree.",
-    "His drinking had begun to ___ on his game, and the selectors noticed.",
-    "We chose a campsite where no road noise or phone signal could ___ on the peace.",
-    "I try not to let my sister's dramas ___ on my weekends, but she knows where I live."
+  examples: [
+    "Working from home shouldn't impinge on your evenings, but the emails keep coming until ten.",
+    "Protesters argue that the new law would impinge on their right to free speech.",
+    "The neighbour's extension will impinge on our view of the sea, and on our lemon tree.",
+    "His drinking had begun to impinge on his game, and the selectors noticed.",
+    "We chose a campsite where no road noise or phone signal could impinge on the peace.",
+    "I try not to let my sister's dramas impinge on my weekends, but she knows where I live."
   ],
   right: [
     "The mine must not impinge on land that's sacred to the local people.",
@@ -5320,13 +5320,13 @@ const SENTENCES = {
 },
 
 "Fulminate": {
-  gap: [
-    "Grandpa loves to ___ against speed cameras, and goes purple every time he passes one.",
-    "Radio hosts ___ about the new bike lanes every morning, and the phone lines melt.",
-    "The bishop used his sermon to ___ against gambling, drink and the Beatles.",
-    "Losing coaches often ___ about the referee, and this one thumped the desk so hard that the microphone fell off.",
-    "She'd come to the front desk to ___ about the cold showers, and the whole lobby went quiet.",
-    "At every AGM the same shareholder stands up to ___ against the directors' pay."
+  examples: [
+    "Grandpa loves to fulminate against speed cameras, and goes purple every time he passes one.",
+    "Radio hosts fulminate about the new bike lanes every morning, and the phone lines melt.",
+    "The bishop used his sermon to fulminate against gambling, drink and the Beatles.",
+    "Losing coaches often fulminate about the referee, and this one thumped the desk so hard that the microphone fell off.",
+    "She'd come to the front desk to fulminate about the cold showers, and the whole lobby went quiet.",
+    "At every AGM the same shareholder stands up to fulminate against the directors' pay."
   ],
   right: [
     "The senator likes to fulminate against \"elites\" from the deck of his yacht.",
@@ -5341,13 +5341,13 @@ const SENTENCES = {
 },
 
 "Salacious": {
-  gap: [
-    "The tabloid printed every ___ detail of the actor's affair, down to the colour of the sheets.",
-    "Jurors blushed as the barrister read out the ___ text messages.",
-    "The hairdresser had some ___ gossip about the mayor and both of the Pilates instructors.",
-    "The biography skips his novels and goes straight to the ___ bits about his mistresses.",
-    "The coach's ___ messages to a cheerleader ended up on the front page.",
-    "Our guide kept the ___ carvings on the temple until last, and sent the children to buy ice creams."
+  examples: [
+    "The tabloid printed every salacious detail of the actor's affair, down to the colour of the sheets.",
+    "Jurors blushed as the barrister read out the salacious text messages.",
+    "The hairdresser had some salacious gossip about the mayor and both of the Pilates instructors.",
+    "The biography skips his novels and goes straight to the salacious bits about his mistresses.",
+    "The coach's salacious messages to a cheerleader ended up on the front page.",
+    "Our guide kept the salacious carvings on the temple until last, and sent the children to buy ice creams."
   ],
   right: [
     "HR has asked us to stop sharing salacious stories about the Christmas party.",
@@ -5362,13 +5362,13 @@ const SENTENCES = {
 },
 
 "Strident": {
-  gap: [
-    "Her ___ voice cut through the cafe, and three babies started crying.",
-    "The union has become more ___ in its demands, and now wants the chairman's head as well as a pay rise.",
-    "Among the calm voices at the climate talks, one ___ delegate kept thumping the table.",
-    "The ___ blast of the referee's whistle made the whole front row jump.",
-    "We were woken in our tent by the ___ shriek of a hundred cockatoos.",
-    "My aunt is a ___ critic of plastic wrap and will lecture you about it over the sandwiches."
+  examples: [
+    "Her strident voice cut through the cafe, and three babies started crying.",
+    "The union has become more strident in its demands, and now wants the chairman's head as well as a pay rise.",
+    "Among the calm voices at the climate talks, one strident delegate kept thumping the table.",
+    "The strident blast of the referee's whistle made the whole front row jump.",
+    "We were woken in our tent by the strident shriek of a hundred cockatoos.",
+    "My aunt is a strident critic of plastic wrap and will lecture you about it over the sandwiches."
   ],
   right: [
     "The newspaper has taken a strident line against the new airport.",
@@ -5383,13 +5383,13 @@ const SENTENCES = {
 },
 
 "Tempestuous": {
-  gap: [
-    "Their ___ marriage was famous for flying plates, slammed doors and passionate reunions.",
-    "The ship struggled through ___ seas, and most of us stayed below with a bucket.",
-    "It was a ___ meeting that saw two directors storm out and one come back for her coat.",
-    "The striker's ___ relationship with his coach ended with a boot thrown across the dressing room.",
-    "The country has emerged from a ___ decade of coups, riots and snap elections.",
-    "My daughter's ___ teenage years nearly finished off the bedroom door."
+  examples: [
+    "Their tempestuous marriage was famous for flying plates, slammed doors and passionate reunions.",
+    "The ship struggled through tempestuous seas, and most of us stayed below with a bucket.",
+    "It was a tempestuous meeting that saw two directors storm out and one come back for her coat.",
+    "The striker's tempestuous relationship with his coach ended with a boot thrown across the dressing room.",
+    "The country has emerged from a tempestuous decade of coups, riots and snap elections.",
+    "My daughter's tempestuous teenage years nearly finished off the bedroom door."
   ],
   right: [
     "The opera is about a tempestuous love affair between a soldier and a singer.",
@@ -5404,13 +5404,13 @@ const SENTENCES = {
 },
 
 "Disobliging": {
-  gap: [
-    "The ___ clerk said that he could help, but that it was nearly lunchtime and he'd rather not.",
-    "Our ___ landlord won't lend us a ladder, let alone fix the roof.",
-    "I asked my neighbour to move his ute an inch, and he was thoroughly ___ about it.",
-    "The hotel's ___ porter watched us drag four suitcases up the stairs and went on reading.",
-    "The club was ___ when the paper asked for an interview, and wouldn't even confirm the score.",
-    "The ministry has been ___, refusing to give reporters so much as a phone number."
+  examples: [
+    "The disobliging clerk said that he could help, but that it was nearly lunchtime and he'd rather not.",
+    "Our disobliging landlord won't lend us a ladder, let alone fix the roof.",
+    "I asked my neighbour to move his ute an inch, and he was thoroughly disobliging about it.",
+    "The hotel's disobliging porter watched us drag four suitcases up the stairs and went on reading.",
+    "The club was disobliging when the paper asked for an interview, and wouldn't even confirm the score.",
+    "The ministry has been disobliging, refusing to give reporters so much as a phone number."
   ],
   right: [
     "It was disobliging of him not to let her use the phone in an emergency.",
@@ -5425,13 +5425,13 @@ const SENTENCES = {
 },
 
 "Virulent": {
-  gap: [
-    "A ___ strain of flu has shut eleven schools in a week.",
-    "The senator has long been a ___ opponent of immigration, and his speeches drip with hate.",
-    "The player switched off his phone after hours of ___ racist abuse.",
-    "The jungle camp was hit by a ___ fever that put half the team in hospital within a day.",
-    "Her ___ hatred of the new manager began when he took her parking spot and only got worse.",
-    "The blight is so ___ that it can turn a field of potatoes black overnight."
+  examples: [
+    "A virulent strain of flu has shut eleven schools in a week.",
+    "The senator has long been a virulent opponent of immigration, and his speeches drip with hate.",
+    "The player switched off his phone after hours of virulent racist abuse.",
+    "The jungle camp was hit by a virulent fever that put half the team in hospital within a day.",
+    "Her virulent hatred of the new manager began when he took her parking spot and only got worse.",
+    "The blight is so virulent that it can turn a field of potatoes black overnight."
   ],
   right: [
     "Doctors were shocked by how virulent the infection was.",
@@ -5446,13 +5446,13 @@ const SENTENCES = {
 },
 
 "Exasperated": {
-  gap: [
-    "\"For the last time, it's in the fridge,\" said my ___ mother, without looking up.",
-    "The ___ teacher put down her chalk and waited, for the ninth time that morning, for silence.",
-    "___ by the delays, one commuter climbed out of the train and walked home along the track.",
-    "The coach threw up his hands, ___, as his side gave away yet another silly free kick.",
-    "After six calls about the same broken printer, the help desk sounded ___.",
-    "Residents, ___ by years of broken promises, have filled the potholes themselves."
+  examples: [
+    "\"For the last time, it's in the fridge,\" said my exasperated mother, without looking up.",
+    "The exasperated teacher put down her chalk and waited, for the ninth time that morning, for silence.",
+    "Exasperated by the delays, one commuter climbed out of the train and walked home along the track.",
+    "The coach threw up his hands, exasperated, as his side gave away yet another silly free kick.",
+    "After six calls about the same broken printer, the help desk sounded exasperated.",
+    "Residents, exasperated by years of broken promises, have filled the potholes themselves."
   ],
   right: [
     "She let out an exasperated sigh and took the map off him.",
@@ -5467,13 +5467,13 @@ const SENTENCES = {
 },
 
 "Expostulate": {
-  gap: [
-    "It's no use trying to ___ with a parking inspector once the ticket is under the wiper.",
-    "The captain ran over to ___ with the umpire, arms spread wide, and was told to go back to his mark.",
-    "When the hotel gave our room away, Dad marched to the desk to ___ at length with the manager.",
-    "Staff had gathered to ___ with the director about the cuts, but he'd slipped out through the loading dock.",
-    "Opposition MPs leapt up to ___, and the Speaker had to call for order six times.",
-    "My flatmate tried to ___ with the possum in the roof, calmly listing her objections through the manhole."
+  examples: [
+    "It's no use trying to expostulate with a parking inspector once the ticket is under the wiper.",
+    "The captain ran over to expostulate with the umpire, arms spread wide, and was told to go back to his mark.",
+    "When the hotel gave our room away, Dad marched to the desk to expostulate at length with the manager.",
+    "Staff had gathered to expostulate with the director about the cuts, but he'd slipped out through the loading dock.",
+    "Opposition MPs leapt up to expostulate, and the Speaker had to call for order six times.",
+    "My flatmate tried to expostulate with the possum in the roof, calmly listing her objections through the manhole."
   ],
   right: [
     "She began to expostulate with the driver, but the bus was already pulling away.",
@@ -5488,13 +5488,13 @@ const SENTENCES = {
 },
 
 "Pallid": {
-  gap: [
-    "He came out of hospital thin and ___, and sat in the sun like a lizard.",
-    "After four months at the Antarctic base, the crew looked ___ next to the tanned sailors who'd come to fetch them.",
-    "The remake is a ___ copy of the original, with none of its fire or danger.",
-    "Office life had left her ___, and a week in Fiji put some colour back in her cheeks.",
-    "It was a ___ performance from a side that used to play with such passion.",
-    "The party's ___ response to the scandal, two limp sentences on a website, pleased nobody."
+  examples: [
+    "He came out of hospital thin and pallid, and sat in the sun like a lizard.",
+    "After four months at the Antarctic base, the crew looked pallid next to the tanned sailors who'd come to fetch them.",
+    "The remake is a pallid copy of the original, with none of its fire or danger.",
+    "Office life had left her pallid, and a week in Fiji put some colour back in her cheeks.",
+    "It was a pallid performance from a side that used to play with such passion.",
+    "The party's pallid response to the scandal, two limp sentences on a website, pleased nobody."
   ],
   right: [
     "A pallid sun struggled through the clouds and warmed nothing.",
@@ -5509,13 +5509,13 @@ const SENTENCES = {
 },
 
 "Inimical": {
-  gap: [
-    "The desert is ___ to most life, yet a few tough little frogs manage to live there.",
-    "Secrecy is ___ to good government, and that's why the press fought for the records.",
-    "Constant interruptions are ___ to deep thought, as anyone in an open-plan office will tell you.",
-    "Late nights and greasy food are ___ to an athlete's chances of winning anything.",
-    "The general refused to camp in a valley surrounded by ___ tribes.",
-    "My mother believes that wet hair is ___ to good health, and chases us with towels."
+  examples: [
+    "The desert is inimical to most life, yet a few tough little frogs manage to live there.",
+    "Secrecy is inimical to good government, and that's why the press fought for the records.",
+    "Constant interruptions are inimical to deep thought, as anyone in an open-plan office will tell you.",
+    "Late nights and greasy food are inimical to an athlete's chances of winning anything.",
+    "The general refused to camp in a valley surrounded by inimical tribes.",
+    "My mother believes that wet hair is inimical to good health, and chases us with towels."
   ],
   right: [
     "High interest rates are inimical to small businesses.",
@@ -5530,13 +5530,13 @@ const SENTENCES = {
 },
 
 "Vitriolic": {
-  gap: [
-    "The review was so ___ that the chef framed it and hung it in the toilet.",
-    "The two candidates' final debate turned ___, with each calling the other a liar and a coward.",
-    "Fans sent ___ messages to the goalkeeper after his mistake, and some threatened his family.",
-    "She'd expected a few complaints, but the ___ phone calls about her new haircut shocked the newsreader.",
-    "His ___ resignation letter burnt every bridge in the industry, and a couple in Portugal.",
-    "The travel writer's ___ attack on the town, \"a wart with a car park\", led to death threats from the council."
+  examples: [
+    "The review was so vitriolic that the chef framed it and hung it in the toilet.",
+    "The two candidates' final debate turned vitriolic, with each calling the other a liar and a coward.",
+    "Fans sent vitriolic messages to the goalkeeper after his mistake, and some threatened his family.",
+    "She'd expected a few complaints, but the vitriolic phone calls about her new haircut shocked the newsreader.",
+    "His vitriolic resignation letter burnt every bridge in the industry, and a couple in Portugal.",
+    "The travel writer's vitriolic attack on the town, \"a wart with a car park\", led to death threats from the council."
   ],
   right: [
     "The couple's vitriolic divorce kept the tabloids busy all summer.",
@@ -5551,13 +5551,13 @@ const SENTENCES = {
 },
 
 "Recrimination": {
-  gap: [
-    "The marriage ended in bitter ___, each blaming the other for the debts, the drinking and the dog.",
-    "After the election loss came weeks of ___, as both wings of the party pointed the finger at each other.",
-    "When the product flopped, the meeting soon sank into ___: sales blamed design, and design blamed sales.",
-    "We missed the last ferry, and there followed an hour of ___ about who'd wanted one more swim.",
-    "The dressing room was full of ___ after the defeat, with batters blaming bowlers and bowlers blaming batters.",
-    "The brothers agreed to split the farm without ___, and never brought up who'd done what."
+  examples: [
+    "The marriage ended in bitter recrimination, each blaming the other for the debts, the drinking and the dog.",
+    "After the election loss came weeks of recrimination, as both wings of the party pointed the finger at each other.",
+    "When the product flopped, the meeting soon sank into recrimination: sales blamed design, and design blamed sales.",
+    "We missed the last ferry, and there followed an hour of recrimination about who'd wanted one more swim.",
+    "The dressing room was full of recrimination after the defeat, with batters blaming bowlers and bowlers blaming batters.",
+    "The brothers agreed to split the farm without recrimination, and never brought up who'd done what."
   ],
   right: [
     "The peace talks collapsed in a storm of recrimination.",
@@ -5572,13 +5572,13 @@ const SENTENCES = {
 },
 
 "Oppugn": {
-  gap: [
-    "Galileo dared to ___ the Church's teaching that the sun went around the earth.",
-    "The defence tried to ___ the witness's memory by asking what she'd had for breakfast on the day.",
-    "Rival historians were quick to ___ his claim that Vikings had reached Tasmania.",
-    "I don't wish to ___ your judgement, darling, but the satnav says we're in a lake.",
-    "The senator rose to ___ the minister's figures one by one, and was still going at midnight.",
-    "Two of the losing teams have hired lawyers to ___ the result of Saturday's race."
+  examples: [
+    "Galileo dared to oppugn the Church's teaching that the sun went around the earth.",
+    "The defence tried to oppugn the witness's memory by asking what she'd had for breakfast on the day.",
+    "Rival historians were quick to oppugn his claim that Vikings had reached Tasmania.",
+    "I don't wish to oppugn your judgement, darling, but the satnav says we're in a lake.",
+    "The senator rose to oppugn the minister's figures one by one, and was still going at midnight.",
+    "Two of the losing teams have hired lawyers to oppugn the result of Saturday's race."
   ],
   right: [
     "Later scholars would oppugn almost every date in the book.",
@@ -5593,13 +5593,13 @@ const SENTENCES = {
 },
 
 "Affectation": {
-  gap: [
-    "His English accent is pure ___, since he was born and raised in Dubbo.",
-    "The monocle was an ___, and there was nothing wrong with his eyesight.",
-    "She speaks simply and without ___, as if she were chatting to you over the fence.",
-    "Signing emails with a Latin motto seemed an ___ until we learnt that he taught it.",
-    "The star's habit of wearing sunglasses at night press conferences struck reporters as an ___.",
-    "Two weeks in Paris and he's come home kissing everyone on both cheeks, an ___ we're hoping will pass."
+  examples: [
+    "His English accent is pure affectation, since he was born and raised in Dubbo.",
+    "The monocle was an affectation, and there was nothing wrong with his eyesight.",
+    "She speaks simply and without affectation, as if she were chatting to you over the fence.",
+    "Signing emails with a Latin motto seemed an affectation until we learnt that he taught it.",
+    "The star's habit of wearing sunglasses at night press conferences struck reporters as an affectation.",
+    "Two weeks in Paris and he's come home kissing everyone on both cheeks, an affectation we're hoping will pass."
   ],
   right: [
     "Carrying a cane was an affectation he'd picked up from old films.",
@@ -5614,13 +5614,13 @@ const SENTENCES = {
 },
 
 "By the by": {
-  gap: [
-    "I ran into your ex at the market, and ___, he's gone completely bald.",
-    "The minutes are attached and, ___, someone has left a tuna sandwich in the boardroom.",
-    "\"Lovely match,\" said the captain, \"and ___, your fly's been open since half-time.\"",
-    "Take the coast road if you want the views, and ___, the pies at Kilcoy are worth a stop.",
-    "He told the whole story of the burglary and mentioned, quite ___, that he'd been the burglar.",
-    "The article is about gardening, although it does reveal, ___, that the prime minister grows marijuana."
+  examples: [
+    "I ran into your ex at the market, and by the by, he's gone completely bald.",
+    "The minutes are attached and, by the by, someone has left a tuna sandwich in the boardroom.",
+    "\"Lovely match,\" said the captain, \"and by the by, your fly's been open since half-time.\"",
+    "Take the coast road if you want the views, and by the by, the pies at Kilcoy are worth a stop.",
+    "He told the whole story of the burglary and mentioned, quite by the by, that he'd been the burglar.",
+    "The article is about gardening, although it does reveal, by the by, that the prime minister grows marijuana."
   ],
   right: [
     "By the by, did you ever find your passport?",
@@ -5635,13 +5635,13 @@ const SENTENCES = {
 },
 
 "Ipso facto": {
-  gap: [
-    "He seems to believe that anyone with a beard is, ___, a philosopher.",
-    "An enemy of my enemy is not, ___, my friend, as the peace talks soon proved.",
-    "Under the club's rules, a member who misses three payments is ___ expelled, with no vote needed.",
-    "A baby born on that island is ___ a citizen, whatever passport the parents hold.",
-    "Just because a hotel is expensive, it isn't ___ any good, and our cold breakfast proved it.",
-    "Stepping outside the ring means that the wrestler has, ___, lost the bout."
+  examples: [
+    "He seems to believe that anyone with a beard is, ipso facto, a philosopher.",
+    "An enemy of my enemy is not, ipso facto, my friend, as the peace talks soon proved.",
+    "Under the club's rules, a member who misses three payments is ipso facto expelled, with no vote needed.",
+    "A baby born on that island is ipso facto a citizen, whatever passport the parents hold.",
+    "Just because a hotel is expensive, it isn't ipso facto any good, and our cold breakfast proved it.",
+    "Stepping outside the ring means that the wrestler has, ipso facto, lost the bout."
   ],
   right: [
     "Accepting a bribe makes a judge ipso facto unfit to sit on the bench.",
@@ -5656,13 +5656,13 @@ const SENTENCES = {
 },
 
 "Vis-à-vis": {
-  gap: [
-    "The dollar has fallen ___ the yen, so Tokyo is going to cost us more this year.",
-    "The minister was asked about the government's position ___ the whaling ban, and talked about jobs instead.",
-    "Our pay looks good ___ the rest of the industry, until you count the unpaid overtime.",
-    "Her role ___ the other coaches has never been clear, and nobody knows who picks the team.",
-    "I need to talk to you ___ the smell in the spare room.",
-    "Small nations are in a weak position ___ a giant neighbour that buys everything they export."
+  examples: [
+    "The dollar has fallen vis-à-vis the yen, so Tokyo is going to cost us more this year.",
+    "The minister was asked about the government's position vis-à-vis the whaling ban, and talked about jobs instead.",
+    "Our pay looks good vis-à-vis the rest of the industry, until you count the unpaid overtime.",
+    "Her role vis-à-vis the other coaches has never been clear, and nobody knows who picks the team.",
+    "I need to talk to you vis-à-vis the smell in the spare room.",
+    "Small nations are in a weak position vis-à-vis a giant neighbour that buys everything they export."
   ],
   right: [
     "The report looks at the rights of tenants vis-à-vis their landlords.",
@@ -5677,13 +5677,13 @@ const SENTENCES = {
 },
 
 "Vociferous": {
-  gap: [
-    "The plan for a tip next to the school met with ___ opposition, and 400 people shouted down the mayor.",
-    "Our local cockatoos are ___ at dawn, and there's no arguing with them.",
-    "The team's most ___ supporter is a retired nun who can be heard from the car park.",
-    "She's the most ___ member of the staff committee, and no meeting ends without a speech.",
-    "Tourists made ___ complaints at the front desk when the pool was closed for a wedding.",
-    "My toddler was ___ in her demand for the blue cup, and the whole cafe heard about it."
+  examples: [
+    "The plan for a tip next to the school met with vociferous opposition, and 400 people shouted down the mayor.",
+    "Our local cockatoos are vociferous at dawn, and there's no arguing with them.",
+    "The team's most vociferous supporter is a retired nun who can be heard from the car park.",
+    "She's the most vociferous member of the staff committee, and no meeting ends without a speech.",
+    "Tourists made vociferous complaints at the front desk when the pool was closed for a wedding.",
+    "My toddler was vociferous in her demand for the blue cup, and the whole cafe heard about it."
   ],
   right: [
     "Farmers have been vociferous in their calls for drought relief.",
@@ -5698,13 +5698,13 @@ const SENTENCES = {
 },
 
 "Intemperate": {
-  gap: [
-    "The MP apologised for his ___ remarks, admitting that \"pack of parasites\" had gone too far.",
-    "Her ___ late-night tweet about the boss had cost her the job by morning.",
-    "After a few drinks my uncle grew ___, and told the priest what he thought of the sermon.",
-    "The coach was fined $20,000 for an ___ outburst in which he called the referee a \"blind donkey\".",
-    "The ambassador's ___ language at the dinner upset the hosts, and two of them walked out.",
-    "It was an ___ email, sent in a fury and mostly in capitals, and I wished at once that I could unsend it."
+  examples: [
+    "The MP apologised for his intemperate remarks, admitting that \"pack of parasites\" had gone too far.",
+    "Her intemperate late-night tweet about the boss had cost her the job by morning.",
+    "After a few drinks my uncle grew intemperate, and told the priest what he thought of the sermon.",
+    "The coach was fined $20,000 for an intemperate outburst in which he called the referee a \"blind donkey\".",
+    "The ambassador's intemperate language at the dinner upset the hosts, and two of them walked out.",
+    "It was an intemperate email, sent in a fury and mostly in capitals, and I wished at once that I could unsend it."
   ],
   right: [
     "The judge criticised the barrister's intemperate attack on a nervous witness.",
@@ -5719,13 +5719,13 @@ const SENTENCES = {
 },
 
 "Circumlocution": {
-  gap: [
-    "After ten minutes of ___ about \"changing needs\" and \"new chapters\", I realised I was being sacked.",
-    "The doctor didn't bother with ___ and told me straight out that the toe had to go.",
-    "Asked whether taxes would rise, the minister retreated into ___, and 400 words later nobody was any wiser.",
-    "Nan's favourite ___ for \"toilet\" is \"the little room at the end of the hall where one freshens up\".",
-    "Instead of saying that they'd lost, the coach resorted to ___: \"We came second in a two-horse contest.\"",
-    "I didn't know the Spanish for corkscrew, so I used a ___: \"the metal pig's tail that opens the wine\"."
+  examples: [
+    "After ten minutes of circumlocution about \"changing needs\" and \"new chapters\", I realised I was being sacked.",
+    "The doctor didn't bother with circumlocution and told me straight out that the toe had to go.",
+    "Asked whether taxes would rise, the minister retreated into circumlocution, and 400 words later nobody was any wiser.",
+    "Nan's favourite circumlocution for \"toilet\" is \"the little room at the end of the hall where one freshens up\".",
+    "Instead of saying that they'd lost, the coach resorted to circumlocution: \"We came second in a two-horse contest.\"",
+    "I didn't know the Spanish for corkscrew, so I used a circumlocution: \"the metal pig's tail that opens the wine\"."
   ],
   right: [
     "Lawyers are often accused of circumlocution, and they're often paid by the hour.",
@@ -5740,13 +5740,13 @@ const SENTENCES = {
 },
 
 "Pejorative": {
-  gap: [
-    "\"Bureaucrat\" has become a ___ term, although it once meant only somebody who worked in an office.",
-    "I call myself a nerd with pride, but at school the word was strictly ___.",
-    "The style guide warns reporters against ___ labels such as \"junkie\" and \"dole bludger\".",
-    "He said \"ambitious\" in such a ___ tone that you'd have thought she'd been caught stealing.",
-    "\"Flat-track bully\" is a ___ name for a batter who scores runs only against weak teams.",
-    "Backpackers use \"tourist\" as a ___ word for anyone with a suitcase on wheels."
+  examples: [
+    "\"Bureaucrat\" has become a pejorative term, although it once meant only somebody who worked in an office.",
+    "I call myself a nerd with pride, but at school the word was strictly pejorative.",
+    "The style guide warns reporters against pejorative labels such as \"junkie\" and \"dole bludger\".",
+    "He said \"ambitious\" in such a pejorative tone that you'd have thought she'd been caught stealing.",
+    "\"Flat-track bully\" is a pejorative name for a batter who scores runs only against weak teams.",
+    "Backpackers use \"tourist\" as a pejorative word for anyone with a suitcase on wheels."
   ],
   right: [
     "\"Cheap\" can be pejorative in a way that \"inexpensive\" never is.",
@@ -5761,13 +5761,13 @@ const SENTENCES = {
 },
 
 "Raison d'être": {
-  gap: [
-    "Protecting whales was the charity's ___, so when the hunting stopped, it wasn't sure what to do next.",
-    "Since he retired, the veggie patch has become Dad's ___, and he talks to the zucchinis.",
-    "Cheese is the village's ___: it's on the flag, in the church window and at the heart of every conversation.",
-    "Beating the club across the river is our ___, and the league title is just a bonus.",
-    "If the department can't explain its ___, the new minister plans to shut it down.",
-    "Once every school had the internet, the travelling computer bus lost its ___ and was sold as a food truck."
+  examples: [
+    "Protecting whales was the charity's raison d'être, so when the hunting stopped, it wasn't sure what to do next.",
+    "Since he retired, the veggie patch has become Dad's raison d'être, and he talks to the zucchinis.",
+    "Cheese is the village's raison d'être: it's on the flag, in the church window and at the heart of every conversation.",
+    "Beating the club across the river is our raison d'être, and the league title is just a bonus.",
+    "If the department can't explain its raison d'être, the new minister plans to shut it down.",
+    "Once every school had the internet, the travelling computer bus lost its raison d'être and was sold as a food truck."
   ],
   right: [
     "For many years her children were her raison d'être.",
@@ -5782,13 +5782,13 @@ const SENTENCES = {
 },
 
 "Garrulous": {
-  gap: [
-    "Our ___ taxi driver covered his divorce, his knees and the price of mangoes before we'd left the airport.",
-    "Sherry makes my grandmother ___, and by eight o'clock we'd heard about every dog she'd ever owned.",
-    "The ___ commentator chatted away about his holiday and missed two goals.",
-    "Avoid the desk next to Colin, who's so ___ that you'll get no work done until he goes on leave.",
-    "Police had no trouble getting the ___ suspect to talk, and a lot of trouble getting him to stop.",
-    "The ___ barber told me about his cat's diet for the full 40 minutes."
+  examples: [
+    "Our garrulous taxi driver covered his divorce, his knees and the price of mangoes before we'd left the airport.",
+    "Sherry makes my grandmother garrulous, and by eight o'clock we'd heard about every dog she'd ever owned.",
+    "The garrulous commentator chatted away about his holiday and missed two goals.",
+    "Avoid the desk next to Colin, who's so garrulous that you'll get no work done until he goes on leave.",
+    "Police had no trouble getting the garrulous suspect to talk, and a lot of trouble getting him to stop.",
+    "The garrulous barber told me about his cat's diet for the full 40 minutes."
   ],
   right: [
     "He's shy at work but garrulous after a pint.",
@@ -5803,13 +5803,13 @@ const SENTENCES = {
 },
 
 "Delectation": {
-  gap: [
-    "For the ___ of his guests, the count had ordered a swan made entirely of butter.",
-    "Uncle Ray put on his kilt and danced on the table for our ___.",
-    "The gallery has hung forty nudes for the ___ of the public, and one for the outrage of the mayor.",
-    "Cruise passengers are served a midnight buffet, with ice dolphins, for their ___.",
-    "The club has dug out footage of his worst misses for the ___ of rival fans.",
-    "And now, for your ___, the accounts team will sing the annual report."
+  examples: [
+    "For the delectation of his guests, the count had ordered a swan made entirely of butter.",
+    "Uncle Ray put on his kilt and danced on the table for our delectation.",
+    "The gallery has hung forty nudes for the delectation of the public, and one for the outrage of the mayor.",
+    "Cruise passengers are served a midnight buffet, with ice dolphins, for their delectation.",
+    "The club has dug out footage of his worst misses for the delectation of rival fans.",
+    "And now, for your delectation, the accounts team will sing the annual report."
   ],
   right: [
     "The chef sent out a plate of tiny lemon tarts for our delectation.",
@@ -5824,13 +5824,13 @@ const SENTENCES = {
 },
 
 "Inimitable": {
-  gap: [
-    "Many comics have tried to copy her voice, her walk and her timing, but she remains ___.",
-    "He told the story in his own ___ style, with six accents and a live chicken.",
-    "Nan's ___ sponge cake died with her, because nobody else could ever get it to rise like that.",
-    "In her ___ way, the boss managed to sack him and make him laugh in the same sentence.",
-    "The spinner's ___ bowling action has baffled coaches, who still can't work out how he does it.",
-    "The city has an ___ charm, and the full-size replica built in the desert doesn't come close."
+  examples: [
+    "Many comics have tried to copy her voice, her walk and her timing, but she remains inimitable.",
+    "He told the story in his own inimitable style, with six accents and a live chicken.",
+    "Nan's inimitable sponge cake died with her, because nobody else could ever get it to rise like that.",
+    "In her inimitable way, the boss managed to sack him and make him laugh in the same sentence.",
+    "The spinner's inimitable bowling action has baffled coaches, who still can't work out how he does it.",
+    "The city has an inimitable charm, and the full-size replica built in the desert doesn't come close."
   ],
   right: [
     "The inimitable Dame Edna needed only a pair of glasses and a handful of gladioli.",
@@ -5845,13 +5845,13 @@ const SENTENCES = {
 },
 
 "Incandescence": {
-  gap: [
-    "The ___ of the lava lit up the whole night sky, and we could read a map by it.",
-    "Critics praised the ___ of her Juliet, a performance that seemed to burn a hole in the stage.",
-    "The blacksmith judges the heat of the metal by its ___, from dull red to blinding white.",
-    "Every photo from that golden summer shows the young sprinter's ___, as if she'd been lit from inside.",
-    "The boss's temper had gone from a dull glow to full ___, and you could have toasted a crumpet on his forehead.",
-    "Edison's bulbs worked by ___: run enough current through a thin thread and it will glow white-hot."
+  examples: [
+    "The incandescence of the lava lit up the whole night sky, and we could read a map by it.",
+    "Critics praised the incandescence of her Juliet, a performance that seemed to burn a hole in the stage.",
+    "The blacksmith judges the heat of the metal by its incandescence, from dull red to blinding white.",
+    "Every photo from that golden summer shows the young sprinter's incandescence, as if she'd been lit from inside.",
+    "The boss's temper had gone from a dull glow to full incandescence, and you could have toasted a crumpet on his forehead.",
+    "Edison's bulbs worked by incandescence: run enough current through a thin thread and it will glow white-hot."
   ],
   right: [
     "The young preacher spoke with such incandescence that people walked for days to hear him.",
@@ -5866,13 +5866,13 @@ const SENTENCES = {
 },
 
 "Ductility": {
-  gap: [
-    "Copper's ___ means that it can be pulled into wire as fine as a hair without snapping.",
-    "Engineers chose the new steel for its ___, because in an earthquake it will stretch a long way before it snaps.",
-    "Gold has such ___ that one gram can be stretched into a thread two kilometres long.",
-    "Dictators count on the ___ of the young, whose minds are easily shaped.",
-    "The jeweller warned that too much nickel would ruin the silver's ___, and the wire would crack as he drew it out.",
-    "The new minister's ___ delighted the lobbyists, who found he could be drawn out into any shape they liked."
+  examples: [
+    "Copper's ductility means that it can be pulled into wire as fine as a hair without snapping.",
+    "Engineers chose the new steel for its ductility, because in an earthquake it will stretch a long way before it snaps.",
+    "Gold has such ductility that one gram can be stretched into a thread two kilometres long.",
+    "Dictators count on the ductility of the young, whose minds are easily shaped.",
+    "The jeweller warned that too much nickel would ruin the silver's ductility, and the wire would crack as he drew it out.",
+    "The new minister's ductility delighted the lobbyists, who found he could be drawn out into any shape they liked."
   ],
   right: [
     "In the cold, some metals lose their ductility and become brittle.",
@@ -5887,13 +5887,13 @@ const SENTENCES = {
 },
 
 "Apocryphal": {
-  gap: [
-    "The story that Newton was hit on the head by an apple is probably ___, but it's too good to drop.",
-    "Everybody in the office tells the tale of the intern who shredded the contract, though it's almost certainly ___.",
-    "Nobody has ever found proof that the captain swam ashore with a shark bite, and the tale may be ___.",
-    "Our guide told us an ___ story about a ghost nun, then admitted that he'd made half of it up.",
-    "There's an ___ quote going around online, which Einstein never said.",
-    "The family legend that we're related to Ned Kelly turned out to be ___ when my aunt did the DNA test."
+  examples: [
+    "The story that Newton was hit on the head by an apple is probably apocryphal, but it's too good to drop.",
+    "Everybody in the office tells the tale of the intern who shredded the contract, though it's almost certainly apocryphal.",
+    "Nobody has ever found proof that the captain swam ashore with a shark bite, and the tale may be apocryphal.",
+    "Our guide told us an apocryphal story about a ghost nun, then admitted that he'd made half of it up.",
+    "There's an apocryphal quote going around online, which Einstein never said.",
+    "The family legend that we're related to Ned Kelly turned out to be apocryphal when my aunt did the DNA test."
   ],
   right: [
     "\"Let them eat cake\" is almost certainly apocryphal.",
@@ -5908,13 +5908,13 @@ const SENTENCES = {
 },
 
 "Numinous": {
-  gap: [
-    "Standing alone among the ancient stones at dawn, she felt something ___, as if the place were listening.",
-    "Even as an atheist, I found the chanting in the candlelit cave ___.",
-    "The painter wanted to capture the ___ quality of the desert, the sense of a presence just out of sight.",
-    "For my grandfather the cricket ground was a ___ place, and he took off his hat when he walked in.",
-    "The composer said that the best moments in music are ___, like a door opening onto another world.",
-    "News crews fell quiet too, because the ___ hush around the shrine didn't seem to belong to this world."
+  examples: [
+    "Standing alone among the ancient stones at dawn, she felt something numinous, as if the place were listening.",
+    "Even as an atheist, I found the chanting in the candlelit cave numinous.",
+    "The painter wanted to capture the numinous quality of the desert, the sense of a presence just out of sight.",
+    "For my grandfather the cricket ground was a numinous place, and he took off his hat when he walked in.",
+    "The composer said that the best moments in music are numinous, like a door opening onto another world.",
+    "News crews fell quiet too, because the numinous hush around the shrine didn't seem to belong to this world."
   ],
   right: [
     "The forest had a numinous stillness that made us whisper.",
@@ -5929,13 +5929,13 @@ const SENTENCES = {
 },
 
 "Palimpsest": {
-  gap: [
-    "Berlin is a ___, with bullet holes, wall paint and new glass all visible on one street.",
-    "The monks scraped the page clean to reuse it, but the older text still shows through the ___.",
-    "Our kitchen wall is a ___ of six owners' taste, and every chip in the paint shows another colour.",
-    "The company handbook is a ___, with rules from the 1970s still peeping through the latest edits.",
-    "The stadium is a ___, rebuilt five times, and you can still make out the old cycling track under the stands.",
-    "The senator's speech was a ___, and reporters could still see last year's promises beneath the new ones."
+  examples: [
+    "Berlin is a palimpsest, with bullet holes, wall paint and new glass all visible on one street.",
+    "The monks scraped the page clean to reuse it, but the older text still shows through the palimpsest.",
+    "Our kitchen wall is a palimpsest of six owners' taste, and every chip in the paint shows another colour.",
+    "The company handbook is a palimpsest, with rules from the 1970s still peeping through the latest edits.",
+    "The stadium is a palimpsest, rebuilt five times, and you can still make out the old cycling track under the stands.",
+    "The senator's speech was a palimpsest, and reporters could still see last year's promises beneath the new ones."
   ],
   right: [
     "Scholars used X-rays to read the lost work hidden in the palimpsest.",
@@ -5950,13 +5950,13 @@ const SENTENCES = {
 },
 
 "Limpid": {
-  gap: [
-    "The pool was so ___ that I could read the date on a coin at the bottom.",
-    "She gazed at him with ___ blue eyes, and he forgot what he'd come in for.",
-    "His ___ prose never uses three words where one will do, and a child could follow it.",
-    "We snorkelled in ___ water over coral gardens, and could see for 30 metres.",
-    "The judge wrote a ___ summary of the case that even the reporters understood.",
-    "The pianist's ___ playing let you hear every single note, like drops falling in a still pond."
+  examples: [
+    "The pool was so limpid that I could read the date on a coin at the bottom.",
+    "She gazed at him with limpid blue eyes, and he forgot what he'd come in for.",
+    "His limpid prose never uses three words where one will do, and a child could follow it.",
+    "We snorkelled in limpid water over coral gardens, and could see for 30 metres.",
+    "The judge wrote a limpid summary of the case that even the reporters understood.",
+    "The pianist's limpid playing let you hear every single note, like drops falling in a still pond."
   ],
   right: [
     "A limpid stream ran over the pebbles behind the hut.",
@@ -5971,13 +5971,13 @@ const SENTENCES = {
 },
 
 "Modicum": {
-  gap: [
-    "Anyone with a ___ of common sense would have checked the oven before putting the cat's blanket in it.",
-    "I don't expect miracles from the new intern, just a ___ of effort before lunch.",
-    "After a year of hotel rooms and strangers, she was longing for a ___ of privacy.",
-    "The late goal gave the losing side a ___ of pride to take home.",
-    "The minister showed a ___ of regret, about a teaspoonful, and then blamed the weather.",
-    "Even a ___ of politeness goes a long way when you're asking a border guard for a favour."
+  examples: [
+    "Anyone with a modicum of common sense would have checked the oven before putting the cat's blanket in it.",
+    "I don't expect miracles from the new intern, just a modicum of effort before lunch.",
+    "After a year of hotel rooms and strangers, she was longing for a modicum of privacy.",
+    "The late goal gave the losing side a modicum of pride to take home.",
+    "The minister showed a modicum of regret, about a teaspoonful, and then blamed the weather.",
+    "Even a modicum of politeness goes a long way when you're asking a border guard for a favour."
   ],
   right: [
     "With a modicum of luck, we'll be home before the storm.",
@@ -5992,13 +5992,13 @@ const SENTENCES = {
 },
 
 "Dearth": {
-  gap: [
-    "There's such a ___ of teachers in the outback that one principal also drives the bus and cooks lunch.",
-    "The ___ of rain has turned the lake into a paddock, and the yacht club into a croquet club.",
-    "With a ___ of good strikers on the market, the club paid $40 million for a teenager.",
-    "There's no ___ of opinions in this office, only of people willing to do the work.",
-    "The island has a ___ of fresh water, so visitors are asked to shower in the sea.",
-    "Single women in town complain about the ___ of eligible men, and point to my brother as proof."
+  examples: [
+    "There's such a dearth of teachers in the outback that one principal also drives the bus and cooks lunch.",
+    "The dearth of rain has turned the lake into a paddock, and the yacht club into a croquet club.",
+    "With a dearth of good strikers on the market, the club paid $40 million for a teenager.",
+    "There's no dearth of opinions in this office, only of people willing to do the work.",
+    "The island has a dearth of fresh water, so visitors are asked to shower in the sea.",
+    "Single women in town complain about the dearth of eligible men, and point to my brother as proof."
   ],
   right: [
     "The dearth of affordable houses has pushed young families further out.",
