@@ -5464,6 +5464,552 @@ const SENTENCES = {
     {s: "He ran up the stairs and arrived exasperated, hardly able to speak.", why: "Exasperated means fed up, not out of breath.", fit: "breathless"},
     {s: "I was exasperated by the beauty of the bay at sunrise.", why: "Exasperated means intensely irritated, which is hardly how a lovely view makes you feel.", fit: "overwhelmed"}
   ]
+},
+
+"Expostulate": {
+  gap: [
+    "It's no use trying to ___ with a parking inspector once the ticket is under the wiper.",
+    "The captain ran over to ___ with the umpire, arms spread wide, and was told to go back to his mark.",
+    "When the hotel gave our room away, Dad marched to the desk to ___ at length with the manager.",
+    "Staff had gathered to ___ with the director about the cuts, but he'd slipped out through the loading dock.",
+    "Opposition MPs leapt up to ___, and the Speaker had to call for order six times.",
+    "My flatmate tried to ___ with the possum in the roof, calmly listing her objections through the manhole."
+  ],
+  right: [
+    "She began to expostulate with the driver, but the bus was already pulling away.",
+    "He would expostulate for hours about the price of parking, then pay it.",
+    "There was no time to expostulate, so I handed over my water bottle and went through security."
+  ],
+  wrong: [
+    {s: "The scientists expostulate that the lake was once an ocean.", why: "To expostulate is to protest to someone, not to suggest a theory.", fit: "postulate"},
+    {s: "She'll expostulate the plan in detail so that everyone understands it.", why: "To expostulate is to argue against something, not to make it clear.", fit: "explain"},
+    {s: "They expostulate happily in every meeting and have never once disagreed.", why: "To expostulate is to object strongly, which is the opposite of getting along.", fit: "cooperate"}
+  ]
+},
+
+"Pallid": {
+  gap: [
+    "He came out of hospital thin and ___, and sat in the sun like a lizard.",
+    "After four months at the Antarctic base, the crew looked ___ next to the tanned sailors who'd come to fetch them.",
+    "The remake is a ___ copy of the original, with none of its fire or danger.",
+    "Office life had left her ___, and a week in Fiji put some colour back in her cheeks.",
+    "It was a ___ performance from a side that used to play with such passion.",
+    "The party's ___ response to the scandal, two limp sentences on a website, pleased nobody."
+  ],
+  right: [
+    "A pallid sun struggled through the clouds and warmed nothing.",
+    "The patient was pallid and sweating, so the nurse called for help.",
+    "His pallid apology had clearly been written by a lawyer."
+  ],
+  wrong: [
+    {s: "She came back from the beach pallid, with a peeling nose and sandal marks.", why: "Pallid means unusually pale. This is how skin looks after too much sun.", fit: "sunburnt"},
+    {s: "The soup was hot and pallid, full of chilli and lime.", why: "Pallid means pale or lacking force, which doesn't suit a dish with such kick.", fit: "punchy"},
+    {s: "The two families have been pallid since the wedding and go on holiday together.", why: "Pallid means pale and weak. It has nothing to do with being friends.", fit: "pally"}
+  ]
+},
+
+"Inimical": {
+  gap: [
+    "The desert is ___ to most life, yet a few tough little frogs manage to live there.",
+    "Secrecy is ___ to good government, and that's why the press fought for the records.",
+    "Constant interruptions are ___ to deep thought, as anyone in an open-plan office will tell you.",
+    "Late nights and greasy food are ___ to an athlete's chances of winning anything.",
+    "The general refused to camp in a valley surrounded by ___ tribes.",
+    "My mother believes that wet hair is ___ to good health, and chases us with towels."
+  ],
+  right: [
+    "High interest rates are inimical to small businesses.",
+    "Critics say the law is inimical to the freedom of artists.",
+    "He fixed the newcomer with an inimical stare across the bar."
+  ],
+  wrong: [
+    {s: "Her style is inimical, and nobody else could ever paint like her.", why: "Inimical means harmful or hostile, not impossible to copy.", fit: "inimitable"},
+    {s: "Sunlight and water are inimical to the growth of tomatoes, so give them plenty.", why: "Inimical means harmful to something, and tomatoes need both of these.", fit: "essential"},
+    {s: "The twins are so inimical that even their father mixes them up.", why: "Inimical means hostile, not looking just the same.", fit: "alike"}
+  ]
+},
+
+"Vitriolic": {
+  gap: [
+    "The review was so ___ that the chef framed it and hung it in the toilet.",
+    "The two candidates' final debate turned ___, with each calling the other a liar and a coward.",
+    "Fans sent ___ messages to the goalkeeper after his mistake, and some threatened his family.",
+    "She'd expected a few complaints, but the ___ phone calls about her new haircut shocked the newsreader.",
+    "His ___ resignation letter burnt every bridge in the industry, and a couple in Portugal.",
+    "The travel writer's ___ attack on the town, \"a wart with a car park\", led to death threats from the council."
+  ],
+  right: [
+    "The couple's vitriolic divorce kept the tabloids busy all summer.",
+    "He's charming in person but vitriolic online.",
+    "The editor received a vitriolic letter about a misplaced comma."
+  ],
+  wrong: [
+    {s: "The vitriolic tiles in the bathroom are easy to keep clean.", why: "Vitriolic means bitterly abusive, not glassy.", fit: "vitreous"},
+    {s: "She gave a vitriolic sigh and agreed to do the dishes.", why: "Vitriolic means savagely harsh. It's far too strong for a sigh about housework.", fit: "weary"},
+    {s: "Our coach is vitriolic and has a kind word for every player.", why: "Vitriolic means full of hate, which doesn't fit someone who's kind.", fit: "big-hearted"}
+  ]
+},
+
+"Recrimination": {
+  gap: [
+    "The marriage ended in bitter ___, each blaming the other for the debts, the drinking and the dog.",
+    "After the election loss came weeks of ___, as both wings of the party pointed the finger at each other.",
+    "When the product flopped, the meeting soon sank into ___: sales blamed design, and design blamed sales.",
+    "We missed the last ferry, and there followed an hour of ___ about who'd wanted one more swim.",
+    "The dressing room was full of ___ after the defeat, with batters blaming bowlers and bowlers blaming batters.",
+    "The brothers agreed to split the farm without ___, and never brought up who'd done what."
+  ],
+  right: [
+    "The peace talks collapsed in a storm of recrimination.",
+    "There's no point in recrimination now, so let's just fix the leak.",
+    "Years of mutual recrimination had left the neighbours unable to share a driveway."
+  ],
+  wrong: [
+    {s: "The factory hopes its recrimination of plastic will help the environment.", why: "Recrimination is trading blame, not turning waste into something new.", fit: "recycling"},
+    {s: "His letter was full of recrimination, saying sorry on every page and thanking her for her patience.", why: "Recrimination is throwing blame back and forth, not feeling sorry.", fit: "remorse"},
+    {s: "The judge's recrimination sent her to jail for a third time.", why: "Recrimination is blaming one another in a quarrel, not finding someone guilty.", fit: "conviction"}
+  ]
+},
+
+"Oppugn": {
+  gap: [
+    "Galileo dared to ___ the Church's teaching that the sun went around the earth.",
+    "The defence tried to ___ the witness's memory by asking what she'd had for breakfast on the day.",
+    "Rival historians were quick to ___ his claim that Vikings had reached Tasmania.",
+    "I don't wish to ___ your judgement, darling, but the satnav says we're in a lake.",
+    "The senator rose to ___ the minister's figures one by one, and was still going at midnight.",
+    "Two of the losing teams have hired lawyers to ___ the result of Saturday's race."
+  ],
+  right: [
+    "Later scholars would oppugn almost every date in the book.",
+    "It's one thing to question his methods and quite another to oppugn his motives.",
+    "The report doesn't oppugn the doctor's skill, only his bedside manner."
+  ],
+  wrong: [
+    {s: "Three witnesses will oppugn her story by swearing that they saw it too.", why: "To oppugn is to cast doubt on something, not to support it.", fit: "confirm"},
+    {s: "The smell of the bin began to oppugn the guests.", why: "To oppugn is to dispute a claim, not to disgust someone.", fit: "repel"},
+    {s: "I'd like to oppugn you on a lovely speech, which had the whole room in tears.", why: "To oppugn is to dispute something, not to praise someone.", fit: "compliment"}
+  ]
+},
+
+"Affectation": {
+  gap: [
+    "His English accent is pure ___, since he was born and raised in Dubbo.",
+    "The monocle was an ___, and there was nothing wrong with his eyesight.",
+    "She speaks simply and without ___, as if she were chatting to you over the fence.",
+    "Signing emails with a Latin motto seemed an ___ until we learnt that he taught it.",
+    "The star's habit of wearing sunglasses at night press conferences struck reporters as an ___.",
+    "Two weeks in Paris and he's come home kissing everyone on both cheeks, an ___ we're hoping will pass."
+  ],
+  right: [
+    "Carrying a cane was an affectation he'd picked up from old films.",
+    "Her laugh has an air of affectation, as though she'd practised it in the mirror.",
+    "The memoir is honest and free of affectation."
+  ],
+  wrong: [
+    {s: "She has a deep affectation for her old horse and visits him every day.", why: "Affectation is fake or showy behaviour, not fondness.", fit: "affection"},
+    {s: "His limp is an affectation from the war, and it still hurts in winter.", why: "An affectation is put on for show. This limp is real.", fit: "injury"},
+    {s: "The lung affectation kept him in bed for a fortnight.", why: "Affectation is pretentious behaviour, not an illness.", fit: "infection"}
+  ]
+},
+
+"By the by": {
+  gap: [
+    "I ran into your ex at the market, and ___, he's gone completely bald.",
+    "The minutes are attached and, ___, someone has left a tuna sandwich in the boardroom.",
+    "\"Lovely match,\" said the captain, \"and ___, your fly's been open since half-time.\"",
+    "Take the coast road if you want the views, and ___, the pies at Kilcoy are worth a stop.",
+    "He told the whole story of the burglary and mentioned, quite ___, that he'd been the burglar.",
+    "The article is about gardening, although it does reveal, ___, that the prime minister grows marijuana."
+  ],
+  right: [
+    "By the by, did you ever find your passport?",
+    "My sister, who by the by can't swim, has bought a boat.",
+    "The cost is by the by, because what matters is whether the roof stays on."
+  ],
+  wrong: [
+    {s: "He waited by the by until the rain stopped.", why: "By the by means incidentally. It isn't a place to stand.", fit: "nearby"},
+    {s: "You'll feel better by the by, once the tablets have had time to work.", why: "By the by introduces a side point. It doesn't mean before long.", fit: "by and by"},
+    {s: "Put your main argument by the by, right at the start of the essay.", why: "By the by is for passing remarks, not the main point.", fit: "up front"}
+  ]
+},
+
+"Ipso facto": {
+  gap: [
+    "He seems to believe that anyone with a beard is, ___, a philosopher.",
+    "An enemy of my enemy is not, ___, my friend, as the peace talks soon proved.",
+    "Under the club's rules, a member who misses three payments is ___ expelled, with no vote needed.",
+    "A baby born on that island is ___ a citizen, whatever passport the parents hold.",
+    "Just because a hotel is expensive, it isn't ___ any good, and our cold breakfast proved it.",
+    "Stepping outside the ring means that the wrestler has, ___, lost the bout."
+  ],
+  right: [
+    "Accepting a bribe makes a judge ipso facto unfit to sit on the bench.",
+    "Being old doesn't make a book a classic ipso facto.",
+    "By marrying a commoner, the prince ipso facto gave up his claim to the throne."
+  ],
+  wrong: [
+    {s: "I missed the bus and, ipso facto, it rained.", why: "Ipso facto means that one thing makes the other true by itself. Missing a bus doesn't cause rain.", fit: "to make things worse"},
+    {s: "He signed the contract ipso facto, two weeks after the work was finished.", why: "Ipso facto means by that very fact, not after the event.", fit: "retrospectively"},
+    {s: "After the flood, the mayor threw together an ipso facto committee.", why: "Ipso facto means by that very fact, not set up quickly for one purpose.", fit: "ad hoc"}
+  ]
+},
+
+"Vis-à-vis": {
+  gap: [
+    "The dollar has fallen ___ the yen, so Tokyo is going to cost us more this year.",
+    "The minister was asked about the government's position ___ the whaling ban, and talked about jobs instead.",
+    "Our pay looks good ___ the rest of the industry, until you count the unpaid overtime.",
+    "Her role ___ the other coaches has never been clear, and nobody knows who picks the team.",
+    "I need to talk to you ___ the smell in the spare room.",
+    "Small nations are in a weak position ___ a giant neighbour that buys everything they export."
+  ],
+  right: [
+    "The report looks at the rights of tenants vis-à-vis their landlords.",
+    "We sat vis-à-vis at a tiny table, our knees almost touching.",
+    "What's the plan vis-à-vis Christmas lunch?"
+  ],
+  wrong: [
+    {s: "You'll need a vis-à-vis in your passport to enter the country.", why: "Vis-à-vis means in relation to, not a travel permit.", fit: "visa"},
+    {s: "She'll wash and he'll cook, and vis-à-vis the next night.", why: "Vis-à-vis means in relation to, not the other way round.", fit: "vice versa"},
+    {s: "We stood vis-à-vis in the queue, each staring at the back of the next person's head.", why: "Vis-à-vis means face to face, and these people are all facing the same way.", fit: "single file"}
+  ]
+},
+
+"Vociferous": {
+  gap: [
+    "The plan for a tip next to the school met with ___ opposition, and 400 people shouted down the mayor.",
+    "Our local cockatoos are ___ at dawn, and there's no arguing with them.",
+    "The team's most ___ supporter is a retired nun who can be heard from the car park.",
+    "She's the most ___ member of the staff committee, and no meeting ends without a speech.",
+    "Tourists made ___ complaints at the front desk when the pool was closed for a wedding.",
+    "My toddler was ___ in her demand for the blue cup, and the whole cafe heard about it."
+  ],
+  right: [
+    "Farmers have been vociferous in their calls for drought relief.",
+    "He was a vociferous critic of the war long before it was popular to be one.",
+    "The vociferous crowd had sung itself hoarse by half-time."
+  ],
+  wrong: [
+    {s: "The dog was so vociferous that he ate the whole roast in seconds.", why: "Vociferous means loud and insistent, not extremely hungry.", fit: "voracious"},
+    {s: "She was a vociferous listener who never said a word.", why: "Vociferous means noisily outspoken. Someone silent is the opposite.", fit: "patient"},
+    {s: "The sniffer dog's nose is vociferous and can pick up a crumb from 50 metres.", why: "Vociferous is about shouting, not a sharp sense of smell.", fit: "powerful"}
+  ]
+},
+
+"Intemperate": {
+  gap: [
+    "The MP apologised for his ___ remarks, admitting that \"pack of parasites\" had gone too far.",
+    "Her ___ late-night tweet about the boss had cost her the job by morning.",
+    "After a few drinks my uncle grew ___, and told the priest what he thought of the sermon.",
+    "The coach was fined $20,000 for an ___ outburst in which he called the referee a \"blind donkey\".",
+    "The ambassador's ___ language at the dinner upset the hosts, and two of them walked out.",
+    "It was an ___ email, sent in a fury and mostly in capitals, and I wished at once that I could unsend it."
+  ],
+  right: [
+    "The judge criticised the barrister's intemperate attack on a nervous witness.",
+    "The king's intemperate drinking worried his doctors.",
+    "He's known for intemperate speeches that his staff spend days explaining away."
+  ],
+  wrong: [
+    {s: "My tea had gone intemperate by the time I got off the phone.", why: "Intemperate means lacking self-control, not lukewarm.", fit: "tepid"},
+    {s: "Her answers were intemperate, and she weighed every word before she spoke.", why: "Intemperate means lacking restraint. She's showing plenty.", fit: "measured"},
+    {s: "The visitors were intemperate and couldn't wait for the doors to open.", why: "Intemperate means going too far, not finding it hard to wait.", fit: "impatient"}
+  ]
+},
+
+"Circumlocution": {
+  gap: [
+    "After ten minutes of ___ about \"changing needs\" and \"new chapters\", I realised I was being sacked.",
+    "The doctor didn't bother with ___ and told me straight out that the toe had to go.",
+    "Asked whether taxes would rise, the minister retreated into ___, and 400 words later nobody was any wiser.",
+    "Nan's favourite ___ for \"toilet\" is \"the little room at the end of the hall where one freshens up\".",
+    "Instead of saying that they'd lost, the coach resorted to ___: \"We came second in a two-horse contest.\"",
+    "I didn't know the Spanish for corkscrew, so I used a ___: \"the metal pig's tail that opens the wine\"."
+  ],
+  right: [
+    "Lawyers are often accused of circumlocution, and they're often paid by the hour.",
+    "\"He's no longer with us in an employed sense\" is a clumsy circumlocution.",
+    "Years in the diplomatic service had made him a master of circumlocution."
+  ],
+  wrong: [
+    {s: "Magellan's crew completed the first circumlocution of the globe.", why: "Circumlocution is talking in a roundabout way, not sailing around the world.", fit: "circumnavigation"},
+    {s: "Her circumlocution was so short and clear that we all knew what to do.", why: "Circumlocution uses far more words than it needs to, so it can't be brief.", fit: "explanation"},
+    {s: "A brisk walk improves the circumlocution of blood to your feet.", why: "Circumlocution is talking in a roundabout way, not blood moving around the body.", fit: "circulation"}
+  ]
+},
+
+"Pejorative": {
+  gap: [
+    "\"Bureaucrat\" has become a ___ term, although it once meant only somebody who worked in an office.",
+    "I call myself a nerd with pride, but at school the word was strictly ___.",
+    "The style guide warns reporters against ___ labels such as \"junkie\" and \"dole bludger\".",
+    "He said \"ambitious\" in such a ___ tone that you'd have thought she'd been caught stealing.",
+    "\"Flat-track bully\" is a ___ name for a batter who scores runs only against weak teams.",
+    "Backpackers use \"tourist\" as a ___ word for anyone with a suitcase on wheels."
+  ],
+  right: [
+    "\"Cheap\" can be pejorative in a way that \"inexpensive\" never is.",
+    "She objected to the pejorative nickname, and the paper dropped it.",
+    "The painters took the critics' pejorative word, \"Impressionist\", and made it their own."
+  ],
+  wrong: [
+    {s: "\"Genius\" is a pejorative word that everyone likes to be called.", why: "Pejorative words are insulting, and this one is high praise.", fit: "flattering"},
+    {s: "It's the manager's pejorative to pick her own team.", why: "Pejorative means insulting. A right that comes with a position is a lookalike word.", fit: "prerogative"},
+    {s: "The cut turned pejorative and had to be cleaned twice a day.", why: "Pejorative describes insulting words, not a wound that gets worse.", fit: "nasty"}
+  ]
+},
+
+"Raison d'être": {
+  gap: [
+    "Protecting whales was the charity's ___, so when the hunting stopped, it wasn't sure what to do next.",
+    "Since he retired, the veggie patch has become Dad's ___, and he talks to the zucchinis.",
+    "Cheese is the village's ___: it's on the flag, in the church window and at the heart of every conversation.",
+    "Beating the club across the river is our ___, and the league title is just a bonus.",
+    "If the department can't explain its ___, the new minister plans to shut it down.",
+    "Once every school had the internet, the travelling computer bus lost its ___ and was sold as a food truck."
+  ],
+  right: [
+    "For many years her children were her raison d'être.",
+    "The magazine's raison d'être was to annoy the powerful, and it did so weekly.",
+    "Making money isn't the museum's raison d'être, but the roof does leak."
+  ],
+  wrong: [
+    {s: "The raison d'être for the delay is a cow on the line.", why: "A raison d'être is the whole purpose of something's existence, not the cause of a hold-up.", fit: "reason"},
+    {s: "My raison d'être for lunch today is the fish.", why: "A raison d'être is a deep purpose in life, not what you pick from a menu.", fit: "choice"},
+    {s: "He gave a raison d'être to the crowd and raised his glass to the bride.", why: "A raison d'être is a reason for existing, not some words at a wedding.", fit: "toast"}
+  ]
+},
+
+"Garrulous": {
+  gap: [
+    "Our ___ taxi driver covered his divorce, his knees and the price of mangoes before we'd left the airport.",
+    "Sherry makes my grandmother ___, and by eight o'clock we'd heard about every dog she'd ever owned.",
+    "The ___ commentator chatted away about his holiday and missed two goals.",
+    "Avoid the desk next to Colin, who's so ___ that you'll get no work done until he goes on leave.",
+    "Police had no trouble getting the ___ suspect to talk, and a lot of trouble getting him to stop.",
+    "The ___ barber told me about his cat's diet for the full 40 minutes."
+  ],
+  right: [
+    "He's shy at work but garrulous after a pint.",
+    "A garrulous neighbour kept me at the fence until the ice cream had melted.",
+    "The book is narrated by a garrulous old sailor who never gets to the point."
+  ],
+  wrong: [
+    {s: "He was garrulous all evening and sat in the corner without a word.", why: "Garrulous means chatting non-stop. Someone silent is the opposite.", fit: "taciturn"},
+    {s: "The garrulous old wall is covered in ivy and moss.", why: "Garrulous means talkative. It doesn't describe the look of a wall.", fit: "crumbling"},
+    {s: "The judge's garrulous ruling was nine words long.", why: "Garrulous means going on and on about little things. Nine words is the opposite.", fit: "terse"}
+  ]
+},
+
+"Delectation": {
+  gap: [
+    "For the ___ of his guests, the count had ordered a swan made entirely of butter.",
+    "Uncle Ray put on his kilt and danced on the table for our ___.",
+    "The gallery has hung forty nudes for the ___ of the public, and one for the outrage of the mayor.",
+    "Cruise passengers are served a midnight buffet, with ice dolphins, for their ___.",
+    "The club has dug out footage of his worst misses for the ___ of rival fans.",
+    "And now, for your ___, the accounts team will sing the annual report."
+  ],
+  right: [
+    "The chef sent out a plate of tiny lemon tarts for our delectation.",
+    "Every scandal was printed in full for the delectation of readers.",
+    "Dancers and acrobats were brought in for the king's delectation."
+  ],
+  wrong: [
+    {s: "The metal delectation at the airport found a fork in my shoe.", why: "Delectation is delight, not the act of finding something.", fit: "detector"},
+    {s: "I've made my delectation, and I'll have the red one.", why: "Delectation is enjoyment, not a choice.", fit: "selection"},
+    {s: "To the delectation of her family, the ring was never found.", why: "Delectation is great pleasure, and losing a ring wouldn't bring any.", fit: "dismay"}
+  ]
+},
+
+"Inimitable": {
+  gap: [
+    "Many comics have tried to copy her voice, her walk and her timing, but she remains ___.",
+    "He told the story in his own ___ style, with six accents and a live chicken.",
+    "Nan's ___ sponge cake died with her, because nobody else could ever get it to rise like that.",
+    "In her ___ way, the boss managed to sack him and make him laugh in the same sentence.",
+    "The spinner's ___ bowling action has baffled coaches, who still can't work out how he does it.",
+    "The city has an ___ charm, and the full-size replica built in the desert doesn't come close."
+  ],
+  right: [
+    "The inimitable Dame Edna needed only a pair of glasses and a handful of gladioli.",
+    "He signed off with his inimitable \"Toodle-pip, possums\".",
+    "The film is worth seeing for her inimitable laugh alone."
+  ],
+  wrong: [
+    {s: "The handbag is inimitable, and you can buy a fake at any market.", why: "Inimitable means impossible to copy, and this bag is copied everywhere.", fit: "overpriced"},
+    {s: "The smoke is inimitable to your health.", why: "Inimitable means one of a kind, not harmful.", fit: "inimical"},
+    {s: "We have an inimitable supply of paper, so use as much as you like.", why: "Inimitable means impossible to copy, not never running out.", fit: "unlimited"}
+  ]
+},
+
+"Incandescence": {
+  gap: [
+    "The ___ of the lava lit up the whole night sky, and we could read a map by it.",
+    "Critics praised the ___ of her Juliet, a performance that seemed to burn a hole in the stage.",
+    "The blacksmith judges the heat of the metal by its ___, from dull red to blinding white.",
+    "Every photo from that golden summer shows the young sprinter's ___, as if she'd been lit from inside.",
+    "The boss's temper had gone from a dull glow to full ___, and you could have toasted a crumpet on his forehead.",
+    "Edison's bulbs worked by ___: run enough current through a thin thread and it will glow white-hot."
+  ],
+  right: [
+    "The young preacher spoke with such incandescence that people walked for days to hear him.",
+    "The incandescence of the furnace made us shield our eyes.",
+    "At its best, her poetry has a kind of incandescence."
+  ],
+  wrong: [
+    {s: "He lit some incandescence in the temple, and the air smelt of sandalwood.", why: "Incandescence is a brilliant glow, not something you burn for its smell.", fit: "incense"},
+    {s: "The cave was dark, with the faint incandescence of a dying torch.", why: "Incandescence is a dazzling, white-hot light, not a weak one.", fit: "glimmer"},
+    {s: "I can't bear the incandescence of his excuses, which never make any sense.", why: "Incandescence is brightness or passion, not nonsense.", fit: "incoherence"}
+  ]
+},
+
+"Ductility": {
+  gap: [
+    "Copper's ___ means that it can be pulled into wire as fine as a hair without snapping.",
+    "Engineers chose the new steel for its ___, because in an earthquake it will stretch a long way before it snaps.",
+    "Gold has such ___ that one gram can be stretched into a thread two kilometres long.",
+    "Dictators count on the ___ of the young, whose minds are easily shaped.",
+    "The jeweller warned that too much nickel would ruin the silver's ___, and the wire would crack as he drew it out.",
+    "The new minister's ___ delighted the lobbyists, who found he could be drawn out into any shape they liked."
+  ],
+  right: [
+    "In the cold, some metals lose their ductility and become brittle.",
+    "Students will test the ductility of four metals by stretching them until they break.",
+    "Potters prize this clay for its ductility."
+  ],
+  wrong: [
+    {s: "Glass is known for its ductility and shatters if you drop it.", why: "Ductility is being able to stretch without breaking. Glass does the opposite.", fit: "brittleness"},
+    {s: "The ductility of the air con means that every room stays cool.", why: "Ductility is how easily something can be shaped. It has nothing to do with ducts.", fit: "efficiency"},
+    {s: "We admired the ductility of his refusal, and nothing would make him budge.", why: "Ductility means being easily bent or swayed, and he wouldn't move.", fit: "firmness"}
+  ]
+},
+
+"Apocryphal": {
+  gap: [
+    "The story that Newton was hit on the head by an apple is probably ___, but it's too good to drop.",
+    "Everybody in the office tells the tale of the intern who shredded the contract, though it's almost certainly ___.",
+    "Nobody has ever found proof that the captain swam ashore with a shark bite, and the tale may be ___.",
+    "Our guide told us an ___ story about a ghost nun, then admitted that he'd made half of it up.",
+    "There's an ___ quote going around online, which Einstein never said.",
+    "The family legend that we're related to Ned Kelly turned out to be ___ when my aunt did the DNA test."
+  ],
+  right: [
+    "\"Let them eat cake\" is almost certainly apocryphal.",
+    "It may be apocryphal, but they say he once sold the same horse to three people.",
+    "The book is full of apocryphal tales about the gold rush."
+  ],
+  wrong: [
+    {s: "The film shows an apocryphal future in which fire has destroyed every city.", why: "Apocryphal means probably untrue, not about the end of the world.", fit: "apocalyptic"},
+    {s: "The moon landing footage is apocryphal, and every detail has been checked.", why: "Apocryphal means of doubtful truth. This has been proved.", fit: "genuine"},
+    {s: "He was apocryphal about the date and asked me to confirm it.", why: "Apocryphal describes doubtful stories, not people who aren't sure.", fit: "uncertain"}
+  ]
+},
+
+"Numinous": {
+  gap: [
+    "Standing alone among the ancient stones at dawn, she felt something ___, as if the place were listening.",
+    "Even as an atheist, I found the chanting in the candlelit cave ___.",
+    "The painter wanted to capture the ___ quality of the desert, the sense of a presence just out of sight.",
+    "For my grandfather the cricket ground was a ___ place, and he took off his hat when he walked in.",
+    "The composer said that the best moments in music are ___, like a door opening onto another world.",
+    "News crews fell quiet too, because the ___ hush around the shrine didn't seem to belong to this world."
+  ],
+  right: [
+    "The forest had a numinous stillness that made us whisper.",
+    "Many visitors describe Uluru at sunset as a numinous experience.",
+    "Her poems find the numinous in ordinary things such as kettles and clotheslines."
+  ],
+  wrong: [
+    {s: "The problems with the flat are too numinous to list.", why: "Numinous means spiritual or mysterious, not large in number.", fit: "numerous"},
+    {s: "He gave a numinous explanation of how the gearbox works, with diagrams.", why: "Numinous means filled with mystery, which isn't how you'd explain a gearbox.", fit: "straightforward"},
+    {s: "The watch has numinous hands, so you can read it in the dark.", why: "Numinous means having a spiritual quality, not glowing.", fit: "luminous"}
+  ]
+},
+
+"Palimpsest": {
+  gap: [
+    "Berlin is a ___, with bullet holes, wall paint and new glass all visible on one street.",
+    "The monks scraped the page clean to reuse it, but the older text still shows through the ___.",
+    "Our kitchen wall is a ___ of six owners' taste, and every chip in the paint shows another colour.",
+    "The company handbook is a ___, with rules from the 1970s still peeping through the latest edits.",
+    "The stadium is a ___, rebuilt five times, and you can still make out the old cycling track under the stands.",
+    "The senator's speech was a ___, and reporters could still see last year's promises beneath the new ones."
+  ],
+  right: [
+    "Scholars used X-rays to read the lost work hidden in the palimpsest.",
+    "The city is a palimpsest of Roman, Moorish and modern streets.",
+    "Memory is a palimpsest, always being written over and never quite wiped."
+  ],
+  wrong: [
+    {s: "He climbed onto the palimpsest to give his speech.", why: "A palimpsest is something rewritten that still shows its past, not a stage.", fit: "platform"},
+    {s: "The new tower is a palimpsest, with nothing left of what stood there before.", why: "A palimpsest keeps traces of the past. Here there aren't any.", fit: "clean slate"},
+    {s: "The doctor gave him a palimpsest to calm his nerves, though it was only sugar.", why: "A palimpsest is a reused page or layered place, not a fake pill.", fit: "placebo"}
+  ]
+},
+
+"Limpid": {
+  gap: [
+    "The pool was so ___ that I could read the date on a coin at the bottom.",
+    "She gazed at him with ___ blue eyes, and he forgot what he'd come in for.",
+    "His ___ prose never uses three words where one will do, and a child could follow it.",
+    "We snorkelled in ___ water over coral gardens, and could see for 30 metres.",
+    "The judge wrote a ___ summary of the case that even the reporters understood.",
+    "The pianist's ___ playing let you hear every single note, like drops falling in a still pond."
+  ],
+  right: [
+    "A limpid stream ran over the pebbles behind the hut.",
+    "The translation is limpid and elegant, as if it had been written in English.",
+    "On winter mornings the air is limpid, and you can see the islands."
+  ],
+  wrong: [
+    {s: "His handshake was limpid and damp, like a dead fish.", why: "Limpid means clear, not weak and floppy.", fit: "limp"},
+    {s: "The coffee was strong and limpid, and you couldn't see the spoon.", why: "Limpid means transparent, and nobody could see through this.", fit: "murky"},
+    {s: "He was left with a limpid leg after the accident and uses a stick.", why: "Limpid means clear or lucid. It has nothing to do with trouble walking.", fit: "gammy"}
+  ]
+},
+
+"Modicum": {
+  gap: [
+    "Anyone with a ___ of common sense would have checked the oven before putting the cat's blanket in it.",
+    "I don't expect miracles from the new intern, just a ___ of effort before lunch.",
+    "After a year of hotel rooms and strangers, she was longing for a ___ of privacy.",
+    "The late goal gave the losing side a ___ of pride to take home.",
+    "The minister showed a ___ of regret, about a teaspoonful, and then blamed the weather.",
+    "Even a ___ of politeness goes a long way when you're asking a border guard for a favour."
+  ],
+  right: [
+    "With a modicum of luck, we'll be home before the storm.",
+    "The garden needs only a modicum of care once the plants have settled in.",
+    "He's had a modicum of success as an actor, mostly as corpses."
+  ],
+  wrong: [
+    {s: "A huge modicum of fans turned up, and thousands had to be sent away.", why: "A modicum is a small amount, so it can't be huge.", fit: "crowd"},
+    {s: "The modicum of the chair is so strange that nobody can sit on it.", why: "A modicum is a small quantity, not the way something is made.", fit: "design"},
+    {s: "Her face was the modicum of calm, without a flicker of worry.", why: "A modicum is a small amount, not a perfect example.", fit: "picture"}
+  ]
+},
+
+"Dearth": {
+  gap: [
+    "There's such a ___ of teachers in the outback that one principal also drives the bus and cooks lunch.",
+    "The ___ of rain has turned the lake into a paddock, and the yacht club into a croquet club.",
+    "With a ___ of good strikers on the market, the club paid $40 million for a teenager.",
+    "There's no ___ of opinions in this office, only of people willing to do the work.",
+    "The island has a ___ of fresh water, so visitors are asked to shower in the sea.",
+    "Single women in town complain about the ___ of eligible men, and point to my brother as proof."
+  ],
+  right: [
+    "The dearth of affordable houses has pushed young families further out.",
+    "A dearth of evidence meant that the case never got to court.",
+    "The magazine closed because of a dearth of readers."
+  ],
+  wrong: [
+    {s: "There's a dearth of food at the wedding, so take some home with you.", why: "A dearth is a shortage, and here there's too much.", fit: "surplus"},
+    {s: "The dearth of the canyon is almost two kilometres.", why: "A dearth is a lack of something, not how far down it goes.", fit: "depth"},
+    {s: "He sat by the dearth and warmed his toes.", why: "A dearth is a shortage, not a fireplace.", fit: "hearth"}
+  ]
 }
 
 };
