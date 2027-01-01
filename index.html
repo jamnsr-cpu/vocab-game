@@ -31,9 +31,12 @@ svg{display:block;max-width:100%}
 #home h1{font-size:clamp(36px,11cqi,52px)}
 #stat{margin:8px 0 18px}
 fieldset{border:0;padding:0;margin:0 0 16px}legend,.lab{font-weight:700;padding:0;margin-bottom:8px}
+#modes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+#modes button{padding:8px 4px;line-height:1.2}
+#note{margin:8px 0 0;font-size:15px}
 #counts{display:grid;grid-template-columns:repeat(4,1fr) 1.3fr;gap:8px}
 #counts button{padding:8px 2px}
-#counts button[aria-pressed=true],#cats button[aria-pressed=true]{background:var(--btn);color:var(--btnink);border-color:var(--btn)}
+#modes button[aria-pressed=true],#counts button[aria-pressed=true],#cats button[aria-pressed=true]{background:var(--btn);color:var(--btnink);border-color:var(--btn)}
 #num{width:100%;height:48px;border:2px solid var(--line);border-radius:12px;background:var(--tile);text-align:center;font-size:17px;font-weight:600}
 .row{display:flex;gap:12px;align-items:center;min-height:48px;cursor:pointer}
 .row input{width:26px;height:26px;flex:none;accent-color:var(--ok)}
@@ -41,10 +44,14 @@ summary{min-height:48px;display:flex;align-items:center;justify-content:space-be
 summary::-webkit-details-marker{display:none}summary span{font-weight:400}
 #cats{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 12px}#cats button{min-height:44px;font-size:15px;padding:6px 12px}
 #start{margin-top:14px}
+@media(max-height:760px){#art{max-height:110px;margin-bottom:4px}#stat{margin-bottom:12px}#home fieldset{margin-bottom:10px}#start{margin-top:6px}} /* keeps Start on screen on phones */
 </style>
 <svg id="art" viewBox="0 0 400 220" role="img" aria-label="A green bookworm climbing over a stack of books"></svg>
 <h1>Vocab game</h1>
 <p id="stat"></p>
+<fieldset><legend>Game mode</legend><div id="modes">
+<button type="button" data-m="mc">Multiple choice</button><button type="button" data-m="gap">Fill the gap</button><button type="button" data-m="use">Right or wrong?</button></div>
+<p id="note" hidden></p></fieldset>
 <fieldset><legend>How many words?</legend><div id="counts">
 <button type="button" data-n="10">10</button><button type="button" data-n="20">20</button><button type="button" data-n="50">50</button><button type="button" data-n="all">All</button>
 <input id="num" type="number" inputmode="numeric" min="1" aria-label="Number of words"></div></fieldset>
@@ -68,15 +75,38 @@ summary::-webkit-details-marker{display:none}summary span{font-weight:400}
 #say{min-height:28px;margin:12px 0 8px;font-weight:700}
 #forms{margin:0 0 14px}#forms:empty{display:none}
 #next{position:sticky;bottom:12px}#next[hidden]{display:none}
+/* Fill the gap, and Right or wrong? */
+#sent{font-size:21px;line-height:1.4;margin:0 0 14px}#sent:empty{display:none}
+#sent b,#info i b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.blank{display:inline-block;width:5em;border-bottom:3px solid currentColor}
+.ask{display:flex;gap:8px;align-items:center;margin-bottom:8px}.ask button{flex:none}
+#ans{flex:1;height:52px;border:2px solid var(--line);border-radius:12px;background:var(--tile);padding:0 14px;font-size:20px;font-weight:600}
+#check{background:var(--btn);color:var(--btnink);border-color:var(--btn);min-height:52px}
+#hint:disabled{opacity:.5;cursor:default}
+#nudge{margin:0;font-size:16px;line-height:1.3}
+#info:empty{display:none}#info p{margin:0 0 10px}#info i{font-style:normal}
+#play.gap #word,#play.gap #cat{display:none}
+#play.gap #sent{margin-top:12px}@media(max-width:380px){#sent{font-size:19px}}
+#play.gap:not(.done) #pworm,#play.use.done #opts,#play.use.done #cat{display:none} /* keeps the sentence and answer box above the phone keyboard */
+#play.gap #next,#play.use #next{box-shadow:0 14px 0 var(--bg)} /* hides text scrolling under the button */
+#play.use #word{font-size:clamp(28px,calc(100cqi / (var(--n)*.6)),44px)}#play.use #cat{margin-bottom:12px}#play.use.done #word{margin-bottom:10px}
+#play.gap.done #say,#play.use.done #say{align-self:flex-start;margin-top:0;color:#fff;background:var(--no);border-radius:10px;padding:6px 14px}
+#play.gap.good #say,#play.use.good #say{background:var(--ok)}
 </style>
 <div class="top"><button id="quit" type="button">Quit</button><span id="prog"></span><span id="score"></span></div>
 <div class="bar"><div id="fill"></div></div>
 <svg id="pworm" viewBox="0 0 400 74" aria-hidden="true"></svg>
 <h2 id="word" tabindex="-1"></h2>
 <p id="cat"></p>
+<p id="sent" tabindex="-1"></p>
+<form id="gap" hidden>
+<div class="ask"><input id="ans" type="text" aria-label="Missing word" placeholder="Missing word" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go"><button id="check">Check</button></div>
+<div class="ask"><button id="hint" type="button">Hint</button><p id="nudge" role="status"></p></div>
+</form>
 <div id="opts"></div>
 <p id="say" role="status"></p>
 <p id="forms"></p>
+<div id="info"></div>
 <button class="go" id="next" type="button" hidden>Next</button>
 </main>
 
@@ -98,6 +128,7 @@ dt{font:20px/1.2 "Young Serif",Georgia,serif}dd{margin:3px 0 0}.fm{font-size:15p
 <section id="ms"><h3>Words to work on</h3><dl id="miss"></dl></section>
 </main>
 
+<script src="sentences.js"></script>
 <script>
 {
 // Each entry: [word, definition, category number, part of speech (n, v or a), words too similar to offer as wrong answers, other forms of the word (empty if none)]
@@ -392,19 +423,59 @@ const WORDS=[
 ];
 const $=i=>document.getElementById(i),BY=new Map(WORDS.map(w=>[w[0],w]));
 const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
-// stats: word -> {s: times seen, r: times right, k: current streak}
-const stats=load('vocab-stats',{});
-let set=Object.assign({n:10,all:false,weak:false,off:[]},load('vocab-set',{})),g=null,view='home';
+// stats: word -> {s: times seen, r: times right, k: current streak}, kept separately for each mode
+const KEYS={mc:'vocab-stats',gap:'vocab-stats-gap',use:'vocab-stats-use'},TIPS={mc:'Tap the right definition.',gap:'Type the missing word.',use:'Is the word used correctly?'};
+const STATS={mc:load(KEYS.mc,{}),gap:load(KEYS.gap,{}),use:load(KEYS.use,{})};
+let set=Object.assign({n:10,all:false,weak:false,off:[],mode:'mc'},load('vocab-set',{})),g=null,view='home';
+if(!KEYS[set.mode])set.mode='mc';
 
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const pool=()=>WORDS.filter(w=>!set.off.includes(w[2]));
-const weight=w=>{const t=stats[w[0]];return !t?4:t.k===0?6:1/t.k};
+const SENT=typeof SENTENCES==='undefined'?{}:SENTENCES;
+const usable=()=>set.mode==='mc'?WORDS:WORDS.filter(w=>SENT[w[0]]); // the sentence modes only use words that have sentences
+const pool=()=>usable().filter(w=>!set.off.includes(w[2]));
+const weight=w=>{const t=STATS[set.mode][w[0]];return !t?4:t.k===0?6:1/t.k};
 const pick=(p,n)=>set.weak?p.map(w=>[Math.random()**(1/weight(w)),w]).sort((a,b)=>b[0]-a[0]).slice(0,n).map(x=>x[1]):shuffle(p).slice(0,n);
 // Wrong answers: same category and part of speech first, then same part of speech, never a near-synonym.
 function choices(w){
   const fair=x=>x!==w&&x[1]!==w[1]&&!w[4].includes(x[0])&&!x[4].includes(w[0]);
   const near=shuffle(WORDS.filter(x=>fair(x)&&x[3]===w[3]&&x[2]===w[2])),far=shuffle(WORDS.filter(x=>fair(x)&&x[3]===w[3]&&x[2]!==w[2]));
   return shuffle([w,...[...near,...far].slice(0,3)]).map(x=>x[0]);
+}
+
+// Sentences. An id is "word|list|position", e.g. "Languid|gap|2". seen: id -> a counter that goes up each time a sentence is shown.
+const seen=load('vocab-seen',{});
+let tick=Math.max(0,...Object.values(seen));
+// Takes the least recently seen sentence that hasn't come up this game, trying each list in turn. Repeats only if they've all been used.
+function take(word,...lists){
+  const ids=(l,all)=>SENT[word][l].map((_,i)=>`${word}|${l}|${i}`).filter(id=>all||!g.used.includes(id));
+  const list=lists.find(l=>ids(l).length),from=list?ids(list):ids(lists[0],true);
+  const id=shuffle(from).sort((a,b)=>(seen[a]||0)-(seen[b]||0))[0];
+  seen[id]=++tick;save('vocab-seen',seen);g.used.push(id);return id;
+}
+const lookup=id=>{const[w,l,i]=id.split('|');return{w,l,x:SENT[w][l][i]}};
+// The sentence as HTML: the word is underlined, or left as a blank if hide is true.
+function sentence(id,hide){
+  const{w,l,x}=lookup(id),words=w.split('/'); // "Impudent/Impertinent" is either word
+  if(l==='gap')return x.replace('___',(_,at)=>hide?'<span class="blank" role="img" aria-label="blank"></span>':`<b>${at?words[0].toLowerCase():words[0]}</b>`);
+  return (x.s??x).replace(new RegExp(words.join('|'),'i'),'<b>$&</b>');
+}
+
+// Marking a typed answer. Capitals, accents, spaces and punctuation are ignored.
+const norm=s=>s.normalize('NFD').replace(/[^a-z]/gi,'').toLowerCase();
+const spell=w=>[w,...w.split('/')].map(norm),formsOf=w=>w[5]?w[5].split(', ').map(f=>norm(f.replace(/ \(.*/,''))):[];
+const KNOWN=new Set(WORDS.flatMap(w=>[...spell(w[0]),...formsOf(w)]));
+function typo(a,b){ // one letter added, missing, wrong, or two neighbours swapped
+  let i=0;while(i<a.length&&a[i]===b[i])i++;a=a.slice(i);b=b.slice(i);
+  while(a&&b&&a.at(-1)===b.at(-1)){a=a.slice(0,-1);b=b.slice(0,-1)}
+  return a.length<2&&b.length<2||a.length===2&&b.length===2&&a[0]===b[1]&&a[1]===b[0];
+}
+function judge(text,w){
+  const t=norm(text),near=x=>spell(x).some(s=>s===t),nearly=x=>!KNOWN.has(t)&&spell(x).some(s=>typo(t,s)); // a real word from the list is never treated as a typo
+  if(near(w[0]))return{r:'right'};
+  if(formsOf(w).includes(t))return{r:'form'};
+  const like=w[4].find(near);if(like)return{r:'close',like};
+  if(nearly(w[0]))return{r:'typo'};
+  const like2=w[4].find(nearly);return like2?{r:'close',like:like2}:{r:'wrong'};
 }
 
 function worm(len,mood,x0=34,y0=48){ // body grows with the score
@@ -429,51 +500,99 @@ function home(){
   document.querySelectorAll('#counts button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n==='all'?set.all:!set.all&&+b.dataset.n===set.n));
   if(document.activeElement!==$('num'))$('num').value=n;
   $('num').max=max;$('weak').checked=set.weak;
+  document.querySelectorAll('#modes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===set.mode));
+  const total=usable().length;$('note').hidden=total===WORDS.length;$('note').textContent=`Only ${total} of the ${WORDS.length} words have sentences for this mode so far.`;
   $('catn').textContent=set.off.length?`${CATS.length-set.off.length} of ${CATS.length}`:'All';
   $('cats').innerHTML=CATS.map((c,i)=>`<button type="button" data-c="${i}" aria-pressed="${!set.off.includes(i)}">${c}</button>`).join('');
-  const seen=Object.keys(stats).filter(w=>BY.has(w)),weak=seen.filter(w=>stats[w].k===0).length;
-  $('stat').textContent=seen.length?`${seen.length} of ${WORDS.length} words seen, ${weak} to work on.`:`${WORDS.length} words. Tap the right definition.`;
-  $('start').textContent=max?`Start with ${n} word${n===1?'':'s'}`:'Pick at least one category';$('start').disabled=!max;
+  const stats=STATS[set.mode],met=usable().filter(w=>stats[w[0]]).length,weak=usable().filter(w=>stats[w[0]]?.k===0).length;
+  $('stat').textContent=met?`${met} of ${total} words seen, ${weak} to work on.`:`${total} words. ${TIPS[set.mode]}`;
+  $('start').textContent=max?`Start with ${n} word${n===1?'':'s'}`:set.off.length<CATS.length?'No sentences in these categories yet':'Pick at least one category';$('start').disabled=!max;
   save('vocab-set',set);
 }
-function begin(words){
+function begin(words,used=[]){ // used: sentences already shown, so a retry doesn't repeat them
   if(!words.length)return;
-  g={q:words.map(w=>w[0]),i:0,right:0,miss:[],opts:choices(words[0]),got:null};show('play');draw();
+  const odd=Math.random()<.5;
+  g={mode:set.mode,q:words.map(w=>w[0]),i:0,right:0,hints:0,miss:[],used,plan:shuffle(words.map((_,i)=>i%2===+odd))};
+  show('play');ask();
+}
+function ask(){ // sets up question g.i. plan: whether to show a correct sentence, about half and half
+  const w=g.q[g.i];Object.assign(g,{got:null,ok:null,hint:0,hinted:false,near:''});
+  if(g.mode==='mc')g.opts=choices(BY.get(w));
+  else g.sent=g.mode==='gap'?take(w,'gap'):g.plan[g.i]?take(w,'right','wrong'):take(w,'wrong','right');
+  $('ans').value='';draw();scrollTo(0,0);
+  if(g.mode==='gap')$('ans').focus({preventScroll:true});else if(g.i)$('word').focus({preventScroll:true});
 }
 const fresh=()=>{const p=pool();begin(pick(p,set.all?p.length:Math.min(set.n,p.length)))};
+const formsLine=w=>w[5]?`<b>Other forms:</b> ${w[5]}`:'No other common forms.';
 function draw(){
-  const w=BY.get(g.q[g.i]),done=g.got!==null,ok=g.got===w[0];
+  const w=BY.get(g.q[g.i]),done=g.got!==null,mc=g.mode==='mc',ok=mc?g.got===w[0]:g.ok;
+  $('play').className=g.mode+(done?' done':'')+(ok?' good':'');
   $('prog').textContent=`${g.i+1} of ${g.q.length}`;$('score').textContent=`${g.right} right`;
   $('fill').style.width=(g.i+done)/g.q.length*100+'%';
   $('word').style.setProperty('--n',Math.max(...w[0].split('/').map(s=>s.length)));
   $('word').innerHTML=w[0].replace('/','/<wbr>');$('cat').textContent=CATS[w[2]];
   $('pworm').innerHTML=worm(g.right,done?(ok?'ok':'sad'):'');
+  $('gap').hidden=g.mode!=='gap'||done;
+  if(!mc)drawSentence(w,done,ok);else{
+  $('sent').innerHTML=$('info').innerHTML='';
   $('opts').innerHTML=g.opts.map((o,i)=>`<button type="button" data-o="${i}" ${done?'disabled':''} class="${done?(o===w[0]?'ok':o===g.got?'no':''):''}"><span>${i+1}</span><span>${BY.get(o)[1]}</span></button>`).join('');
   $('say').textContent=done?(ok?'Right!':`Not quite. What you picked is “${g.got}”.`):'';
-  $('forms').innerHTML=done?(w[5]?`<b>Other forms:</b> ${w[5]}`:'No other common forms.'):'';
+  $('forms').innerHTML=done?formsLine(w):'';
+  }
   $('next').hidden=!done;$('next').textContent=g.i+1<g.q.length?'Next':'See your score';
   if(done)$('next').focus({preventScroll:true});
 }
+function drawSentence(w,done,ok){
+  const gap=g.mode==='gap',{l,x}=lookup(g.sent);
+  $('sent').innerHTML=sentence(g.sent,gap&&!done);$('forms').innerHTML='';
+  $('opts').innerHTML=gap||done?'':['Used correctly','Used wrongly'].map((o,i)=>`<button type="button" data-o="${i}"><span>${i+1}</span><span>${o}</span></button>`).join('');
+  const first=`It starts with ${w[0][0]}.`;
+  $('hint').disabled=g.hint>1;
+  $('nudge').textContent=[g.near,g.hint>0&&first,g.hint>1&&`It means: ${w[1]}.`].filter(Boolean).join(' ');
+  $('say').textContent=!done?'':gap?(!ok?`Not quite. The word is “${w[0]}”.`:g.typo?`Right! Just check the spelling: “${w[0]}”.`:'Right!'):`${ok?'Right!':'Not quite.'} It’s used ${l==='wrong'?'wrongly':'correctly'} here.`;
+  $('info').innerHTML=!done?'':(l==='wrong'?`<p><b>Why it’s wrong:</b> ${x.why} <b>Better here:</b> ${x.fit}.</p>`:'')
+    +`<p><b>${w[0]}:</b> ${w[1]}</p><p>${formsLine(w)}</p><p><b>Example:</b> <i>${sentence(g.ex)}</i></p>`;
+}
+function record(ok){ // a right answer that needed a hint scores, but still counts as one to practise
+  const w=g.q[g.i],t=STATS[g.mode][w]??={s:0,r:0,k:0};
+  t.s++;if(ok){t.r++;g.right++}
+  if(ok&&!g.hinted)t.k++;else{t.k=0;g.miss.push(w);if(ok)g.hints++}
+  save(KEYS[g.mode],STATS[g.mode]);
+}
+function settle(got,ok){g.got=got;g.ok=ok;g.ex=take(g.q[g.i],'right','gap');record(ok);draw();scrollTo(0,0)}
+function check(){
+  if(view!=='play'||g?.mode!=='gap'||g.got!==null)return;
+  const text=$('ans').value,w=BY.get(g.q[g.i]);
+  if(norm(text)){
+    const{r,like}=judge(text,w);
+    if(r!=='close'&&r!=='form'){g.typo=r==='typo';return settle(text,r!=='wrong')}
+    g.near=r==='form'?'Close! Right word, but this sentence needs a different form.':`Close! “${like}” is similar, but another word fits better.`;
+    g.hint=Math.max(g.hint,1);draw();$('ans').select();
+  }
+  $('ans').focus({preventScroll:true});
+}
+function hint(){g.hinted=true;g.near='';g.hint++;draw();$('ans').focus({preventScroll:true})}
 function answer(i){
-  if(view!=='play'||!g||g.got!==null||!g.opts[i])return;
-  const w=g.q[g.i],ok=g.opts[i]===w,t=stats[w]??={s:0,r:0,k:0};
-  g.got=g.opts[i];t.s++;if(ok){t.r++;t.k++;g.right++}else{t.k=0;g.miss.push(w)}
-  save('vocab-stats',stats);draw();
+  if(view!=='play'||!g||g.got!==null||g.mode==='gap')return;
+  if(g.mode==='use'){if(i<2)settle(i,(i===0)===(lookup(g.sent).l==='right'));return}
+  if(!g.opts[i])return;
+  g.got=g.opts[i];record(g.got===g.q[g.i]);draw();
   if($('next').getBoundingClientRect().bottom>innerHeight)$('next').scrollIntoView({block:'end'});
 }
 function next(){
   if(g.got===null)return;
   if(++g.i>=g.q.length)return finish();
-  g.got=null;g.opts=choices(BY.get(g.q[g.i]));draw();scrollTo(0,0);$('word').focus({preventScroll:true});
+  ask();
 }
 function finish(){
   const n=g.q.length,p=Math.round(g.right/n*100);show('end');
   $('eworm').innerHTML=worm(Math.round(p/100*13),p>=50?'ok':'sad');
-  $('pct').textContent=p+'%';$('sum').textContent=g.miss.length?`${g.right} right out of ${n}.`:`All ${n} right. Nothing to work on.`;
+  $('pct').textContent=p+'%';$('sum').textContent=g.miss.length?`${g.right} right out of ${n}${g.hints?`, ${g.hints} with a hint`:''}.`:`All ${n} right. Nothing to work on.`;
   $('retry').hidden=$('ms').hidden=!g.miss.length;
   $('miss').innerHTML=g.miss.map(w=>`<div><dt>${w}</dt><dd>${BY.get(w)[1]}</dd>${BY.get(w)[5]?`<dd class="fm"><b>Other forms:</b> ${BY.get(w)[5]}</dd>`:''}</div>`).join('');
 }
 
+$('modes').onclick=e=>{const m=e.target.dataset?.m;if(m){set.mode=m;home()}};
 $('counts').onclick=e=>{const n=e.target.dataset?.n;if(!n)return;set.all=n==='all';if(!set.all)set.n=+n;home()};
 $('num').oninput=e=>{const v=Math.floor(+e.target.value);if(v>=1){set.all=false;set.n=v;home()}};
 $('num').onblur=()=>setTimeout(home);
@@ -481,12 +600,16 @@ $('weak').onchange=e=>{set.weak=e.target.checked;home()};
 $('cats').onclick=e=>{const b=e.target.closest('button');if(!b)return;const c=+b.dataset.c;set.off=set.off.includes(c)?set.off.filter(x=>x!==c):[...set.off,c];home()};
 $('start').onclick=fresh;$('again').onclick=fresh;
 $('quit').onclick=$('change').onclick=()=>{g=null;show('home');home()};
-$('retry').onclick=()=>begin(shuffle(g.miss.map(w=>BY.get(w))));
+$('retry').onclick=()=>begin(shuffle(g.miss.map(w=>BY.get(w))),g.used);
 $('opts').onclick=e=>{const b=e.target.closest('button');if(b)answer(+b.dataset.o)};
 $('next').onclick=next;
+$('gap').onsubmit=e=>{e.preventDefault();check()};$('hint').onclick=hint;
+$('check').onmousedown=$('hint').onmousedown=e=>e.preventDefault(); // stops the phone keyboard closing when these are tapped
+// When the phone keyboard opens, undo any scrolling that would push the sentence off the top, as long as the answer box still fits.
+window.visualViewport?.addEventListener('resize',()=>{const a=$('ans');if(document.activeElement===a&&a.getBoundingClientRect().bottom+scrollY<visualViewport.height)scrollTo(0,0)});
 addEventListener('keydown',e=>{if(view==='play'&&/^[1-4]$/.test(e.key)&&!e.metaKey&&!e.ctrlKey)answer(+e.key-1)});
 
-const boot=d=>{art();home();if(d?.g&&d.g.q.every(w=>BY.has(w))){g=d.g;if(d.view==='end')finish();else{show('play');draw()}}};
+const boot=d=>{art();home();if(d?.g&&d.g.q.every(w=>BY.has(w)&&(!d.g.sent||SENT[w]))){g={mode:'mc',used:[],hints:0,...d.g};set.mode=g.mode;if(d.view==='end')finish();else{show('play');draw()}}};
 window.claude?.hot?.snapshot?.(()=>({g,view}));
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
 }
