@@ -37,7 +37,9 @@ fieldset{border:0;padding:0;margin:0 0 16px}legend,.lab{font-weight:700;padding:
 #note{margin:8px 0 0;font-size:15px}
 #counts{display:grid;grid-template-columns:repeat(4,1fr) 1.3fr;gap:8px}
 #counts button{padding:8px 2px}
-#csize div{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}#cnew{margin-top:10px}#home [hidden]{display:none}
+#csize div{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}#cnew{margin-top:10px}
+#foot{margin-top:auto;padding-top:44px;text-align:center}#rmsg{margin:0 0 6px;font-size:15px}#rmsg:empty{display:none}#reset{min-height:44px;padding:4px 18px;font-size:14px;border-color:transparent;background:none;text-decoration:underline;text-underline-offset:3px}
+#rbox{width:min(400px,calc(100% - 32px));max-height:calc(100% - 32px);overflow:auto;border:2px solid var(--line);border-radius:16px;background:var(--bg);color:var(--ink);padding:20px}#rbox::backdrop{background:#000a}#rbox h2{font-size:28px;margin-bottom:14px}#rbox p{margin:0 0 16px}#rbox button{width:100%;margin-top:10px}#rbox button span{display:block;font-weight:400;font-size:15px;line-height:1.35}#r1 button{text-align:left;padding:12px 16px}#sure{background:var(--no);border-color:var(--no);color:#fff}#home [hidden]{display:none}
 #modes button[aria-pressed=true],#counts button[aria-pressed=true],#csize button[aria-pressed=true],#cats button[aria-pressed=true]{background:var(--btn);color:var(--btnink);border-color:var(--btn)}
 #num{width:100%;height:48px;border:2px solid var(--line);border-radius:12px;background:var(--tile);text-align:center;font-size:17px;font-weight:600}
 .row{display:flex;gap:12px;align-items:center;min-height:48px;cursor:pointer}
@@ -65,6 +67,15 @@ summary::-webkit-details-marker{display:none}summary span{font-weight:400}
 <details id="cd"><summary>Categories <span id="catn"></span></summary><div id="cats"></div></details>
 <button class="go" id="start" type="button">Start</button>
 <button id="cnew" type="button" hidden>Start a new one instead</button>
+<div id="foot"><p id="rmsg" role="status"></p><button id="reset" type="button">Reset</button></div>
+<dialog id="rbox" aria-labelledby="rh">
+<h2 id="rh">Reset</h2>
+<div id="r1"><button type="button" id="forget"><b>Forget recent words</b><span>Any word or sentence can come up again. Keeps your scores, weak words and “Due today” dates.</span></button>
+<button type="button" id="wipe"><b>Reset everything</b><span>Clears all your progress in every mode.</span></button></div>
+<div id="r2" hidden><p>This clears your scores, weak words, “Due today” dates, saved crossword and settings in every mode, as if you’d never played. It can’t be undone.</p>
+<button type="button" id="sure">Yes, reset everything</button></div>
+<button type="button" id="rno">Cancel</button>
+</dialog>
 </main>
 
 <main id="play" hidden>
@@ -474,7 +485,8 @@ const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{retur
 // Say it yourself also keeps {met: day first seen, last: day last marked, gap: days until it's due again, due: day it's due}. Days are whole numbers, see today().
 const KEYS={mc:'vocab-stats',use:'vocab-stats-use',say:'vocab-stats-say',cross:'vocab-stats-cross'},TIPS={mc:'Tap the right definition.',use:'Is the word used correctly?',say:'Say it, then mark yourself.',cross:'A new random puzzle each time.'};
 const STATS={mc:load(KEYS.mc,{}),use:load(KEYS.use,{}),say:load(KEYS.say,{}),cross:load(KEYS.cross,{})};
-let set=Object.assign({n:10,all:false,weak:false,off:[],mode:'mc',size:8},load('vocab-set',{})),g=null,view='home';
+const FIRST={n:10,all:false,weak:false,off:[],mode:'mc',size:8}; // the settings for someone who's never played
+let set={...FIRST,...load('vocab-set',{})},g=null,view='home';
 if(!KEYS[set.mode])set.mode='mc';
 
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -511,7 +523,7 @@ function choices(w){
 }
 
 // Sentences. An id is "word|list|position", e.g. "Languid|right|2". seen: id -> a counter that goes up each time a sentence is shown.
-const seen=Object.fromEntries(Object.entries(load('vocab-seen',{})).map(([id,n])=>[id.replace('|gap|','|examples|'),n])); // the examples list used to be called gap
+let seen=Object.fromEntries(Object.entries(load('vocab-seen',{})).map(([id,n])=>[id.replace('|gap|','|examples|'),n])); // the examples list used to be called gap
 let tick=Math.max(0,...Object.values(seen));
 // Takes the least recently seen sentence that hasn't come up this game, trying each list in turn. Repeats only if they've all been used.
 function take(word,...lists){
@@ -549,7 +561,7 @@ function art(){
    +`<path d="M${hx-10} ${hy-26}q-6-18-16-20M${hx+8} ${hy-28}q2-18 12-22" stroke="#2f9e55" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="${hx-27}" cy="${hy-47}" r="6" fill="#d8324a"/><circle cx="${hx+21}" cy="${hy-51}" r="6" fill="#d8324a"/><circle cx="${hx}" cy="${hy}" r="34" fill="#45b96c"/><g fill="#fff" stroke="#1d1828" stroke-width="4"><circle cx="${hx-10}" cy="${hy-6}" r="13"/><circle cx="${hx+18}" cy="${hy-6}" r="13"/></g><circle cx="${hx-7}" cy="${hy-4}" r="5" fill="#1d1828"/><circle cx="${hx+21}" cy="${hy-4}" r="5" fill="#1d1828"/><path d="M${hx-6} ${hy+14}q11 12 22 0z" fill="#1d1828"/>`;
 }
 
-function show(v){view=v;for(const i of['home','play','cross','end'])$(i).hidden=i!==v;scrollTo(0,0)}
+function show(v){view=v;$('rmsg').textContent='';for(const i of['home','play','cross','end'])$(i).hidden=i!==v;scrollTo(0,0)}
 function home(){
   const max=pool().length,n=set.all?max:Math.min(set.n,max);
   document.querySelectorAll('#counts button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n==='all'?set.all:!set.all&&+b.dataset.n===set.n));
@@ -821,6 +833,18 @@ function fitCross(){
   if(kb&&$('grid').querySelector('.on')){const on=[...$('grid').querySelectorAll('.on')].map(e=>e.getBoundingClientRect()),b=wrap.getBoundingClientRect(),top=Math.min(...on.map(r=>r.top)),end=Math.max(...on.map(r=>r.bottom));wrap.scrollTop+=(top+end-b.top-b.bottom)/2}
 }
 
+// ---- Reset ----
+function forget(){ // which sentences and crossword words have come up lately. Scores and dates stay
+  seen={};tick=0;save('vocab-seen',{});save('vocab-cross-recent',[]);
+}
+function wipe(){
+  for(const k of Object.keys(localStorage))if(k.startsWith('vocab-'))localStorage.removeItem(k); // includes scores left from the old Fill the gap mode
+  for(const m in STATS)STATS[m]={};
+  seen={};tick=0;c=g=null;set={...FIRST,off:[]};
+}
+function resetStep(sure){$('r1').hidden=sure;$('r2').hidden=!sure;$('rh').textContent=sure?'Reset everything?':'Reset';$('rno').focus()}
+function resetDone(msg){$('rbox').close();home();$('rmsg').textContent=msg}
+
 $('modes').onclick=e=>{const m=e.target.dataset?.m;if(m){set.mode=m;home()}};
 $('counts').onclick=e=>{const n=e.target.dataset?.n;if(!n)return;set.all=n==='all';if(!set.all)set.n=+n;home()};
 $('num').oninput=e=>{const v=Math.floor(+e.target.value);if(v>=1){set.all=false;set.n=v;home()}};
@@ -837,6 +861,10 @@ $('marks').onclick=e=>{const k=e.target.dataset.k;if(k)grade(+k)};
 $('due').onclick=()=>{set.mode='say';home();const{back,unseen,fresh:n}=due();begin([...pick(back,back.length),...pick(unseen,n)])};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&view==='home')home()}); // the day may have changed since it was last open
 $('cform').onsubmit=e=>{e.preventDefault();enter()};$('ccheck').onclick=checkOne;$('cletter').onclick=revealLetter;$('cword').onclick=revealWord;$('call').onclick=checkAll;$('cdone').onclick=finishCross;
+$('reset').onclick=()=>{$('rmsg').textContent='';$('rbox').showModal();resetStep(false)};
+$('rno').onclick=()=>$('rbox').close();$('wipe').onclick=()=>resetStep(true);
+$('forget').onclick=()=>{forget();resetDone('Done. Any word or sentence can come up again.')};
+$('sure').onclick=()=>{wipe();resetDone('Done. All your progress has been cleared.')};
 $('clist').onclick=e=>{const b=e.target.closest('button');if(b)pickWord(b.dataset.w)};
 $('grid').onclick=e=>{const k=e.target.dataset.k;if(!k)return;const l=board().get(k).in.map(o=>o.x.w);pickWord(l[(l.indexOf(c.cur)+1)%l.length])}; // tapping a crossing again switches direction
 $('cview').onmousedown=e=>{if(e.target!==$('cans'))e.preventDefault()}; // stops the phone keyboard closing when the grid or a button is tapped
