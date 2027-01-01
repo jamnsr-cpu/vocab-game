@@ -4939,6 +4939,531 @@ const SENTENCES = {
     {s: "The swimmer almost suffused when the strap caught around her neck.", why: "Suffused means filled with light, colour or feeling, not unable to breathe.", fit: "suffocated"},
     {s: "The bucket was suffused with sand, right to the top.", why: "Suffused is for light, smells and feelings that spread through a place. Sand just sits in a bucket.", fit: "filled"}
   ]
+},
+
+"Mired": {
+  gap: [
+    "The stadium project is ___ in lawsuits, and not a brick has been laid in three years.",
+    "Heavy rain left the festival car park ___, and tractors spent all Sunday towing out hatchbacks.",
+    "The talks are ___ in arguments about who sits where.",
+    "I've been ___ in paperwork since Nan died, and the bank still wants one more form.",
+    "The side is ___ near the bottom of the table, with one win since August.",
+    "Our friendship got ___ in an old row about money that neither of us could climb out of."
+  ],
+  right: [
+    "The country has been mired in recession for most of the decade.",
+    "He found himself mired in debt at 22 thanks to four credit cards.",
+    "The inquiry is mired in red tape and won't report this year."
+  ],
+  wrong: [
+    {s: "She mired the award for her work on malaria.", why: "Mired means stuck in something unpleasant, not earned.", fit: "merited"},
+    {s: "He's happily mired in his new hobby and bakes every day.", why: "Mired means stuck in something bad, not enjoying yourself.", fit: "immersed"},
+    {s: "We stood and mired the view from the top of the tower.", why: "Mired means bogged down. It has nothing to do with enjoying a view.", fit: "admired"}
+  ]
+},
+
+"Retrenchment": {
+  gap: [
+    "The jet was sold, nine offices closed and the free fruit stopped as the company began a painful ___.",
+    "The council's ___ means shorter library hours and no Christmas lights.",
+    "Facing empty seats and falling sponsorship, the league announced a season of ___ and dropped four teams.",
+    "Like a firm in trouble, we announced a household ___: the second car, the gym and the takeaways all had to go.",
+    "After growing too fast, the airline is in ___, dropping 30 routes and parking a third of its planes.",
+    "In the ___ that followed the bank crash, the arts were the first thing to lose their funding."
+  ],
+  right: [
+    "The recession forced a painful retrenchment on the car industry.",
+    "Retrenchment at the university has meant fewer tutors and bigger classes.",
+    "Ministers prefer the word \"reform\", but the unions call it retrenchment."
+  ],
+  wrong: [
+    {s: "The bakery's retrenchment was so rapid that it opened six new shops in a year.", why: "Retrenchment means cutting back, and this bakery is growing.", fit: "expansion"},
+    {s: "At 68 she chose a happy retrenchment by the sea, with a boat and two dogs.", why: "Retrenchment is cutting costs or jobs, not choosing to stop work.", fit: "retirement"},
+    {s: "His retrenchment of the rumour made people believe it even more.", why: "Retrenchment is cutting costs, not saying something isn't true.", fit: "denial"}
+  ]
+},
+
+"Protracted": {
+  gap: [
+    "After a ___ legal battle lasting nine years, the brothers finally split the farm.",
+    "The ___ negotiations dragged on past midnight, past breakfast and into a second week.",
+    "Her recovery was ___, and it was 18 months before she could run again.",
+    "A ___ strike at the port left supermarket shelves bare until spring.",
+    "It was a ___ goodbye: an hour at the table, half an hour in the hall and another at the car.",
+    "Rain delays made for a ___ final that began on Sunday and finished on Wednesday."
+  ],
+  right: [
+    "The sale was so protracted that the buyers had twins before they got the keys.",
+    "Nobody wants a protracted war in the mountains with winter coming.",
+    "After a protracted search, they found the cat in the neighbour's piano."
+  ],
+  wrong: [
+    {s: "The dentist protracted two of my wisdom teeth in under a minute.", why: "Protracted means drawn out over time, not pulled out.", fit: "extracted"},
+    {s: "The mouse and keyboard are protracted by a plastic cover.", why: "Protracted means going on too long, not kept safe.", fit: "protected"},
+    {s: "We had a protracted chat in the lift between the first and second floors.", why: "Protracted means dragging on. A one-floor lift ride takes seconds.", fit: "brief"}
+  ]
+},
+
+"Interminably": {
+  gap: [
+    "The sermon went on ___, and even the vicar glanced at his watch.",
+    "We queued ___ in the sun for a ride that lasted 40 seconds.",
+    "He talks ___ about his divorce, and no change of subject has ever stopped him.",
+    "The wet season stretched on ___, with one grey week dripping into the next.",
+    "The video referee deliberated ___ while 60,000 people stood shivering.",
+    "On hold with the tax office, I listened ___ to the same eight bars of Vivaldi."
+  ],
+  right: [
+    "The road ran interminably across the plain without a bend or a tree.",
+    "The meeting dragged on interminably because nobody wanted to be the first to leave.",
+    "My brother practised the recorder interminably that summer."
+  ],
+  wrong: [
+    {s: "The bus stops here interminably, maybe once or twice a day.", why: "Interminably means without seeming to end, not every now and then.", fit: "intermittently"},
+    {s: "She interminably ended the call when he started shouting.", why: "Interminably means endlessly, so nothing can end that way.", fit: "abruptly"},
+    {s: "We laughed interminably at his joke and then got back to work a second later.", why: "Interminably means on and on. This laugh was over at once.", fit: "briefly"}
+  ]
+},
+
+"Jaunt": {
+  gap: [
+    "We went on a weekend ___ to the Barossa and came home with more wine than luggage.",
+    "The minister's \"fact-finding mission\" looked more like a taxpayer-funded ___ to the Maldives.",
+    "What started as a quick ___ to the shops ended up as lunch at the beach.",
+    "The team's pre-season ___ to Fiji was meant to be training, but the photos show mostly cocktails.",
+    "My boss calls it a conference, but three days in Queenstown sounds like a ___ to me.",
+    "Every spring she and her oldest friend take a ___ by steam train, with a picnic and no husbands."
+  ],
+  right: [
+    "We hired bikes for a jaunt around the lake.",
+    "A little jaunt up the coast will do you the world of good.",
+    "His Sunday jaunt in the old convertible takes him no further than the next pub."
+  ],
+  wrong: [
+    {s: "The refugees' jaunt across the desert took five weeks and cost many lives.", why: "A jaunt is a short trip for fun. It's a terrible word for a journey like this.", fit: "trek"},
+    {s: "He made a cruel jaunt about her weight, and nobody laughed.", why: "A jaunt is a pleasure trip, not a mocking remark.", fit: "taunt"},
+    {s: "She looked pale and jaunt after weeks in hospital.", why: "A jaunt is a little outing. It doesn't describe someone thin and worn.", fit: "gaunt"}
+  ]
+},
+
+"Invariably": {
+  gap: [
+    "My father ___ arrives at the airport four hours early, even for a flight to Canberra.",
+    "If I wash the car, it ___ rains within the hour.",
+    "The mail is ___ late on Mondays, and has been since I moved here in 2009.",
+    "Ask for directions in this village and you'll ___ be invited in for tea first.",
+    "When the board says \"no plans to sell\", a sale ___ follows by Christmas.",
+    "He ___ takes the first penalty himself, and has done in every match for ten years."
+  ],
+  right: [
+    "The toast invariably lands butter side down.",
+    "She's invariably polite, even to people who phone at dinnertime to sell her solar panels.",
+    "Visitors invariably ask where the toilets are before they ask about the art."
+  ],
+  wrong: [
+    {s: "Invariably, it snowed in Brisbane last July, for the first time anyone can remember.", why: "Invariably means every single time. This had never happened before.", fit: "Incredibly"},
+    {s: "She's invariably late, perhaps once or twice a year.", why: "Invariably means every time. Once or twice a year is the opposite.", fit: "occasionally"},
+    {s: "He'll invariably come to the party if he can find a babysitter.", why: "Invariably means without exception. Here there's a condition.", fit: "probably"}
+  ]
+},
+
+"Scrape": {
+  gap: [
+    "He's always getting into some ___ or other, and his sister's always bailing him out.",
+    "Her quick thinking got us out of a ___ when the border guard asked for papers we didn't have.",
+    "The comic book hero gets into a new ___ every week, and is saved by his dog.",
+    "The company has been in the odd ___ with the tax office, but it's always talked its way out.",
+    "As boys, my uncles got into one ___ after another, mostly involving fireworks and the neighbour's pond.",
+    "The captain's had a ___ or two with the league, and a clever lawyer has saved him every time."
+  ],
+  right: [
+    "It took a cool head and a fake accent to get out of that scrape.",
+    "The memoir is a cheerful tour of every scrape she got into as a young reporter.",
+    "I've been in a scrape with the police before, over a borrowed shopping trolley."
+  ],
+  wrong: [
+    {s: "The hostages' scrape lasted six months before they were freed.", why: "A scrape is an awkward spot, often a bit funny. It's far too light for a kidnapping.", fit: "ordeal"},
+    {s: "We made a narrow scrape when the tree fell just behind the car.", why: "A scrape is the trouble itself, not getting away from it.", fit: "escape"},
+    {s: "It took a real scrape of luck to win from there.", why: "A scrape is an awkward situation, not a piece of good fortune.", fit: "stroke"}
+  ]
+},
+
+"Iterate": {
+  gap: [
+    "Good designers ___: they build a rough version, watch people break it and build a better one.",
+    "We'll launch a simple menu, see what sells and ___ from there.",
+    "The chef had to ___ 40 times before she was happy with the recipe for the lamington.",
+    "Scientists ___ on the vaccine, tweaking each new version after every round of tests.",
+    "The coach likes to ___ on set plays, trying a small change each week and keeping what works.",
+    "I planned the trip badly, learnt from it, and decided to ___ until I had the perfect weekend in Rome."
+  ],
+  right: [
+    "The software will iterate through the list until it finds a match.",
+    "Don't aim for perfect on day one, just put something out there and iterate.",
+    "The team meets every Friday to test the app and iterate on the design."
+  ],
+  wrong: [
+    {s: "I'd like to iterate what Sue said earlier, because it bears saying again.", why: "To iterate is to repeat a process to improve it. Saying something again is a near twin.", fit: "reiterate"},
+    {s: "Cheap wool can iterate the skin, so wear something underneath.", why: "To iterate is to repeat and refine, not to make sore.", fit: "irritate"},
+    {s: "We only get one chance at the launch, so we have to iterate it.", why: "To iterate you need more than one go.", fit: "nail"}
+  ]
+},
+
+"Precipitate": {
+  gap: [
+    "One careless tweet could ___ a run on the bank.",
+    "Experts fear that a late frost would ___ a food shortage across the region.",
+    "Losing the next match might ___ the coach's departure a month earlier than planned.",
+    "His doctor warned that the stress could ___ another heart attack.",
+    "Don't mention the will at lunch, or you'll ___ the biggest family row since 2011.",
+    "Closing the mine would ___ a collapse in house prices overnight."
+  ],
+  right: [
+    "The killing of the archduke helped to precipitate the First World War.",
+    "It was a precipitate decision, made in anger and regretted by lunchtime.",
+    "Cutting the subsidy may precipitate the closure of dozens of small theatres."
+  ],
+  wrong: [
+    {s: "Everyone is welcome to precipitate in the quiz, whatever their age.", why: "To precipitate something is to make it happen suddenly, not to join in.", fit: "participate"},
+    {s: "We precipitate a quiet day tomorrow, with not many customers.", why: "Precipitate means to cause suddenly, not to expect.", fit: "anticipate"},
+    {s: "After ten years of careful thought, she made the precipitate choice to retire.", why: "As a description, precipitate means rushed. Ten years isn't rushed.", fit: "deliberate"}
+  ]
+},
+
+"Attenuate": {
+  gap: [
+    "Thick curtains will ___ the noise from the street, although they won't block it completely.",
+    "The vaccine works by using heat to ___ the virus, so that it's too weak to make you ill.",
+    "Distance did nothing to ___ his love for her, or hers for his brother.",
+    "The dam was built to ___ the force of the spring floods.",
+    "The umpire put in earplugs to ___ the crowd's booing, though he could still make out the odd word.",
+    "Time has done little to ___ public anger over the oil spill."
+  ],
+  right: [
+    "The trees attenuate the wind before it reaches the vegetable garden.",
+    "Exercise can attenuate the effects of ageing on the brain.",
+    "The signal will attenuate as it travels along a longer cable."
+  ],
+  wrong: [
+    {s: "Please attenuate the meeting on Friday if you can.", why: "To attenuate is to weaken or reduce, not to go along to something.", fit: "attend"},
+    {s: "The spotlight helps to attenuate her cheekbones.", why: "To attenuate is to lessen. This light makes them stand out more.", fit: "accentuate"},
+    {s: "Throw petrol on it to attenuate the fire.", why: "To attenuate is to make weaker, and petrol does the reverse.", fit: "intensify"}
+  ]
+},
+
+"Jettison": {
+  gap: [
+    "The pilot had to ___ fuel over the sea before he could land safely.",
+    "It's time to ___ the fax machine, Brian, because nobody has sent one since 2008.",
+    "With two weeks to go, the party decided to ___ its least popular promise.",
+    "The balloon was sinking, so we had to ___ the sandbags, the picnic and finally the champagne.",
+    "The new coach's first act was to ___ the game plan that had lost them nine in a row.",
+    "When we moved into the tiny flat, I had to ___ half my books and all of his golf trophies."
+  ],
+  right: [
+    "The crew chose to jettison the cargo to stop the ship going down.",
+    "Some new parents jettison every rule they'd made before the baby came.",
+    "The studio plans to jettison the original ending after test audiences hated it."
+  ],
+  wrong: [
+    {s: "Let's jettison the meeting until Thursday, when Ana's back.", why: "To jettison is to get rid of something for good, not to move it to later.", fit: "postpone"},
+    {s: "We walked to the end of the jettison to watch the fishing boats.", why: "To jettison is to throw away. The structure that sticks out into the sea is a lookalike word.", fit: "jetty"},
+    {s: "Would you jettison your coat on the hook by the door?", why: "To jettison is to throw something off because you no longer want it.", fit: "hang"}
+  ]
+},
+
+"Imbibed": {
+  gap: [
+    "He'd ___ several pints by the time the speeches began, and it showed.",
+    "She'd ___ a love of the sea from her grandfather, along with a few rude shanties.",
+    "The reporter noted that both MPs had ___ freely at the function before the vote.",
+    "Players ___ the club's values from the age of nine and could recite them in their sleep.",
+    "We sat in the square and ___ rather too much ouzo with a retired sea captain.",
+    "Growing up above the shop, I ___ the rules of business without ever being taught them."
+  ],
+  right: [
+    "The guests imbibed champagne on the lawn while the band tuned up.",
+    "She had imbibed her mother's politics over the breakfast table.",
+    "He claimed he hadn't imbibed, but he was talking to a statue."
+  ],
+  wrong: [
+    {s: "The leaders spoke warmly, and the evening was imbibed with hope.", why: "You imbibe drinks or ideas. Something filled with a feeling needs a lookalike word.", fit: "imbued"},
+    {s: "The children imbibed a whole plate of fish fingers.", why: "You imbibe something liquid, or an idea. You don't imbibe solid food.", fit: "devoured"},
+    {s: "The chip is imbibed in the card, so you can't see it.", why: "Imbibed means drunk or absorbed, not fixed inside something.", fit: "embedded"}
+  ]
+},
+
+"Millstone": {
+  gap: [
+    "The loan was a ___ around his neck, and it took 15 years to shake it off.",
+    "Their grand old house became a ___, eating every cent they earned in repairs.",
+    "The unpopular tax has become a ___ for the government, dragging it down in every poll.",
+    "The striker's huge contract is now a ___ for the club, which can neither play him nor sell him.",
+    "My enormous backpack was a ___ from day one, and I ended up posting half of it home.",
+    "Being known as \"the kid from that ad\" was a ___ that followed her through every audition."
+  ],
+  right: [
+    "The unfinished stadium is a millstone for taxpayers.",
+    "He saw the family business as a millstone, not a gift.",
+    "An old conviction can be a millstone when you're looking for work."
+  ],
+  wrong: [
+    {s: "Our 25th anniversary was a real millstone, so we threw a party.", why: "A millstone is a heavy burden, not an important event worth celebrating.", fit: "milestone"},
+    {s: "The parking fine was a bit of a millstone, but I paid it that night.", why: "A millstone is a burden that's hard to escape, not a small nuisance.", fit: "nuisance"},
+    {s: "Her faith was the millstone that held her up through the hard years.", why: "A millstone weighs you down. This did the opposite.", fit: "rock"}
+  ]
+},
+
+"Aspersion": {
+  gap: [
+    "He cast an ___ on my cooking by asking where the nearest drive-through was.",
+    "\"My client has never stolen so much as a pen,\" said the lawyer, \"and you will not cast an ___ on him here.\"",
+    "Say what you like about my driving, but cast an ___ on my mother's honesty and we're no longer friends.",
+    "The coach denied casting any ___ on the referee, and then asked about the referee's new car.",
+    "Her blog post cast an ___ on the hotel's hygiene, and the owner threatened to sue.",
+    "Without naming anyone, the senator cast an ___ on \"certain colleagues who nap in the chamber\"."
+  ],
+  right: [
+    "It was a cruel aspersion on a man who had never told a lie.",
+    "Casting an aspersion on someone's honesty is easy, but proving it is harder.",
+    "He took the joke about his hat as an aspersion on his whole family."
+  ],
+  wrong: [
+    {s: "My aspersion is to become a pilot one day.", why: "An aspersion is a slur on someone's character, not a goal.", fit: "aspiration"},
+    {s: "She paid me the lovely aspersion of asking for my recipe.", why: "An aspersion is an attack on someone's good name, not praise.", fit: "compliment"},
+    {s: "Take one aspersion with water if the headache comes back.", why: "An aspersion is a damaging remark, not a tablet.", fit: "aspirin"}
+  ]
+},
+
+"Absconded": {
+  gap: [
+    "The treasurer ___ with the Christmas fund and was last seen on a cruise ship.",
+    "He was given bail, but ___ to Spain before the trial.",
+    "Two teenagers ___ from the detention centre by hiding in a laundry van.",
+    "Our tour operator had ___ with everyone's deposits, leaving an empty office and a fern.",
+    "The club's agent ___ with the transfer fee, and both teams are looking for him.",
+    "The dog ___ with the leg of lamb while we were all saying grace."
+  ],
+  right: [
+    "Police believe the suspect has absconded across the border.",
+    "She absconded with the family silver and a man called Trent.",
+    "The patient absconded from the secure ward in a borrowed uniform."
+  ],
+  wrong: [
+    {s: "He absconded from the party at ten after thanking the hosts and kissing everyone goodnight.", why: "Absconded means left secretly to escape something. This was a polite exit.", fit: "departed"},
+    {s: "The moon was absconded by thick cloud for most of the night.", why: "Absconded means ran away in secret, not covered from view.", fit: "obscured"},
+    {s: "I absconded my keys under the pot plant so you can let yourself in.", why: "Absconded means fled. People abscond, and things don't get absconded.", fit: "hid"}
+  ]
+},
+
+"Lambast": {
+  gap: [
+    "Critics lined up to ___ the musical, and one called it \"three hours I'd like refunded\".",
+    "The coach didn't hold back, using the press conference to ___ his own players for laziness.",
+    "The opposition leader rose to ___ the government over its handling of the floods.",
+    "She took to Facebook to ___ the cafe for charging $9 for toast.",
+    "Travellers continue to ___ the airline for losing their bags and then billing them for it.",
+    "At the staff meeting the chef proceeded to ___ whoever had put the good knives in the dishwasher."
+  ],
+  right: [
+    "Unions are quick to lambast any plan that touches weekend pay.",
+    "The report will lambast the bank for its treatment of elderly customers.",
+    "He likes to lambast modern art without ever having set foot in a gallery."
+  ],
+  wrong: [
+    {s: "Lambast the meat with its own juices every half hour.", why: "To lambast is to criticise harshly, not to spoon liquid over a roast.", fit: "baste"},
+    {s: "My teacher used to gently lambast me with a raised eyebrow.", why: "To lambast is to attack fiercely in words. A raised eyebrow is much softer.", fit: "chide"},
+    {s: "The reviews lambast her performance as the finest of the year.", why: "To lambast is to tear into someone, not to praise them.", fit: "hail"}
+  ]
+},
+
+"Vituperative": {
+  gap: [
+    "His ___ email called the whole committee \"parasites\" and compared the chairwoman to mould.",
+    "The debate turned ___, with both candidates trading insults about each other's families.",
+    "After the red card he unleashed a ___ rant at the linesman that the microphones picked up in full.",
+    "She's known for ___ reviews, and once called a chef \"a criminal with a whisk\".",
+    "Their divorce was so ___ that even the lawyers winced.",
+    "A ___ passenger spent the whole flight abusing the crew because his screen was broken."
+  ],
+  right: [
+    "The online comments were vituperative, and most were too foul to print.",
+    "He resigned with a vituperative letter that named and shamed everyone on the floor.",
+    "The columnist's vituperative attacks on migrants finally cost her the job."
+  ],
+  wrong: [
+    {s: "Her vituperative memory lets her recite whole plays.", why: "Vituperative means full of bitter abuse, not unusually good.", fit: "prodigious"},
+    {s: "Mum left a vituperative note asking if I could please buy bread.", why: "Vituperative means violently insulting. A polite request isn't that.", fit: "courteous"},
+    {s: "He's got vituperative bronchitis and can't stop coughing.", why: "Vituperative is about abusive language, not illness.", fit: "chronic"}
+  ]
+},
+
+"Impinge": {
+  gap: [
+    "Working from home shouldn't ___ on your evenings, but the emails keep coming until ten.",
+    "Protesters argue that the new law would ___ on their right to free speech.",
+    "The neighbour's extension will ___ on our view of the sea, and on our lemon tree.",
+    "His drinking had begun to ___ on his game, and the selectors noticed.",
+    "We chose a campsite where no road noise or phone signal could ___ on the peace.",
+    "I try not to let my sister's dramas ___ on my weekends, but she knows where I live."
+  ],
+  right: [
+    "The mine must not impinge on land that's sacred to the local people.",
+    "Her studies were starting to impinge on her sleep.",
+    "These rules impinge on everybody's privacy."
+  ],
+  wrong: [
+    {s: "Our plans impinge on the weather, so let's check the forecast.", why: "To impinge on something is to intrude on it, not to rely on it.", fit: "hinge"},
+    {s: "The charity hopes to impinge on people's kindness this Christmas.", why: "To impinge is to encroach on something, not to ask for help from it.", fit: "call"},
+    {s: "Did he impinge that I was lying?", why: "To impinge is to intrude, not to suggest something indirectly.", fit: "imply"}
+  ]
+},
+
+"Fulminate": {
+  gap: [
+    "Grandpa loves to ___ against speed cameras, and goes purple every time he passes one.",
+    "Radio hosts ___ about the new bike lanes every morning, and the phone lines melt.",
+    "The bishop used his sermon to ___ against gambling, drink and the Beatles.",
+    "Losing coaches often ___ about the referee, and this one thumped the desk so hard that the microphone fell off.",
+    "She'd come to the front desk to ___ about the cold showers, and the whole lobby went quiet.",
+    "At every AGM the same shareholder stands up to ___ against the directors' pay."
+  ],
+  right: [
+    "The senator likes to fulminate against \"elites\" from the deck of his yacht.",
+    "Parents queued up at the meeting to fulminate about the school closure.",
+    "He can fulminate for an hour on the subject of leaf blowers."
+  ],
+  wrong: [
+    {s: "Spray the kitchen to fulminate the cockroaches.", why: "To fulminate is to rage in words, not to kill pests with gas.", fit: "fumigate"},
+    {s: "The festival will fulminate in a fireworks display on Sunday night.", why: "To fulminate is to protest angrily, not to reach a climax.", fit: "culminate"},
+    {s: "Mum will quietly fulminate over your question and give you an answer tomorrow.", why: "To fulminate is to explode in anger, so it can't be done quietly.", fit: "ruminate"}
+  ]
+},
+
+"Salacious": {
+  gap: [
+    "The tabloid printed every ___ detail of the actor's affair, down to the colour of the sheets.",
+    "Jurors blushed as the barrister read out the ___ text messages.",
+    "The hairdresser had some ___ gossip about the mayor and both of the Pilates instructors.",
+    "The biography skips his novels and goes straight to the ___ bits about his mistresses.",
+    "The coach's ___ messages to a cheerleader ended up on the front page.",
+    "Our guide kept the ___ carvings on the temple until last, and sent the children to buy ice creams."
+  ],
+  right: [
+    "HR has asked us to stop sharing salacious stories about the Christmas party.",
+    "The film is more salacious than sexy, and nobody comes out of it well.",
+    "He sold his salacious memoir for a six-figure sum."
+  ],
+  wrong: [
+    {s: "The seafood was so salacious that I asked for more bread to soak it up.", why: "Salacious means sexually scandalous, not tasty.", fit: "delicious"},
+    {s: "He's a salacious reader who gets through a novel a day.", why: "Salacious means sexually scandalous, not having a huge appetite.", fit: "voracious"},
+    {s: "The chips were too salacious, so I drank a litre of water.", why: "Salacious means sexually suggestive. It has nothing to do with seasoning.", fit: "salty"}
+  ]
+},
+
+"Strident": {
+  gap: [
+    "Her ___ voice cut through the cafe, and three babies started crying.",
+    "The union has become more ___ in its demands, and now wants the chairman's head as well as a pay rise.",
+    "Among the calm voices at the climate talks, one ___ delegate kept thumping the table.",
+    "The ___ blast of the referee's whistle made the whole front row jump.",
+    "We were woken in our tent by the ___ shriek of a hundred cockatoos.",
+    "My aunt is a ___ critic of plastic wrap and will lecture you about it over the sandwiches."
+  ],
+  right: [
+    "The newspaper has taken a strident line against the new airport.",
+    "His tone was so strident that people who agreed with him stopped listening.",
+    "The strident ringing of the alarm could be heard from the street."
+  ],
+  wrong: [
+    {s: "She walked with long, strident steps, and we struggled to keep up.", why: "Strident describes harsh sounds or opinions, not the way you walk.", fit: "purposeful"},
+    {s: "The lullaby was soft and strident, and the baby was soon asleep.", why: "Strident means harsh and grating, so it can't describe a lullaby.", fit: "soothing"},
+    {s: "The rules are strident, and you'll be sent home for wearing the wrong socks.", why: "Strident means loud and forceful, not demanding that rules are followed exactly.", fit: "stringent"}
+  ]
+},
+
+"Tempestuous": {
+  gap: [
+    "Their ___ marriage was famous for flying plates, slammed doors and passionate reunions.",
+    "The ship struggled through ___ seas, and most of us stayed below with a bucket.",
+    "It was a ___ meeting that saw two directors storm out and one come back for her coat.",
+    "The striker's ___ relationship with his coach ended with a boot thrown across the dressing room.",
+    "The country has emerged from a ___ decade of coups, riots and snap elections.",
+    "My daughter's ___ teenage years nearly finished off the bedroom door."
+  ],
+  right: [
+    "The opera is about a tempestuous love affair between a soldier and a singer.",
+    "He had a tempestuous career, sacked by seven clubs and loved by all of them.",
+    "The film captures the band's tempestuous last tour, when they travelled in four separate buses."
+  ],
+  wrong: [
+    {s: "The cake looked so tempestuous that I had two slices.", why: "Tempestuous means stormy, not hard to resist.", fit: "tempting"},
+    {s: "Their friendship is calm and tempestuous, without a cross word in 30 years.", why: "Tempestuous means full of storms and conflict. This is the opposite.", fit: "harmonious"},
+    {s: "The job is only tempestuous, until the permanent manager comes back.", why: "Tempestuous means stormy, not for a short time.", fit: "temporary"}
+  ]
+},
+
+"Disobliging": {
+  gap: [
+    "The ___ clerk said that he could help, but that it was nearly lunchtime and he'd rather not.",
+    "Our ___ landlord won't lend us a ladder, let alone fix the roof.",
+    "I asked my neighbour to move his ute an inch, and he was thoroughly ___ about it.",
+    "The hotel's ___ porter watched us drag four suitcases up the stairs and went on reading.",
+    "The club was ___ when the paper asked for an interview, and wouldn't even confirm the score.",
+    "The ministry has been ___, refusing to give reporters so much as a phone number."
+  ],
+  right: [
+    "It was disobliging of him not to let her use the phone in an emergency.",
+    "She's never rude, just disobliging, and every favour takes three requests.",
+    "The disobliging waiter told us that the kitchen couldn't possibly leave out the onions."
+  ],
+  wrong: [
+    {s: "The new law is disobliging, so you can ignore it if you like.", why: "Disobliging means unhelpful, not something you don't have to follow.", fit: "optional"},
+    {s: "It was disobliging of the guards to beat the prisoners.", why: "Disobliging means unhelpful. It's shockingly mild for violence.", fit: "brutal"},
+    {s: "I found the smell of the cheese rather disobliging.", why: "Disobliging describes people who won't help, not things that put you off.", fit: "unpleasant"}
+  ]
+},
+
+"Virulent": {
+  gap: [
+    "A ___ strain of flu has shut eleven schools in a week.",
+    "The senator has long been a ___ opponent of immigration, and his speeches drip with hate.",
+    "The player switched off his phone after hours of ___ racist abuse.",
+    "The jungle camp was hit by a ___ fever that put half the team in hospital within a day.",
+    "Her ___ hatred of the new manager began when he took her parking spot and only got worse.",
+    "The blight is so ___ that it can turn a field of potatoes black overnight."
+  ],
+  right: [
+    "Doctors were shocked by how virulent the infection was.",
+    "The paper ran a virulent campaign against the judge, calling her an enemy of the people.",
+    "A virulent rumour spread through the village and ruined two families."
+  ],
+  wrong: [
+    {s: "He's 80 but still virulent, and has just become a father again.", why: "Virulent means poisonous or full of hate, not strong and manly.", fit: "virile"},
+    {s: "I've got a virulent dislike of coriander, but I'll eat it to be polite.", why: "Virulent means venomous. It's far too strong for something you can put up with.", fit: "mild"},
+    {s: "The cure was so virulent that she was home in two days.", why: "Virulent describes harmful diseases or hatred, not medicine that works well.", fit: "effective"}
+  ]
+},
+
+"Exasperated": {
+  gap: [
+    "\"For the last time, it's in the fridge,\" said my ___ mother, without looking up.",
+    "The ___ teacher put down her chalk and waited, for the ninth time that morning, for silence.",
+    "___ by the delays, one commuter climbed out of the train and walked home along the track.",
+    "The coach threw up his hands, ___, as his side gave away yet another silly free kick.",
+    "After six calls about the same broken printer, the help desk sounded ___.",
+    "Residents, ___ by years of broken promises, have filled the potholes themselves."
+  ],
+  right: [
+    "She let out an exasperated sigh and took the map off him.",
+    "Exasperated by the instructions, I built the bookcase upside down.",
+    "The judge was clearly exasperated with both lawyers by lunchtime."
+  ],
+  wrong: [
+    {s: "Scratching only exasperated the rash, and by night it had spread up his arm.", why: "Exasperated means annoyed beyond patience. Making a problem worse is a lookalike word.", fit: "exacerbated"},
+    {s: "He ran up the stairs and arrived exasperated, hardly able to speak.", why: "Exasperated means fed up, not out of breath.", fit: "breathless"},
+    {s: "I was exasperated by the beauty of the bay at sunrise.", why: "Exasperated means intensely irritated, which is hardly how a lovely view makes you feel.", fit: "overwhelmed"}
+  ]
 }
 
 };
