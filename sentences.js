@@ -3889,6 +3889,531 @@ const SENTENCES = {
     {s: "She was elected by a landslide and is a much-loved despot.", why: "A despot rules with absolute, oppressive power. An elected, popular leader isn't one.", fit: "president"},
     {s: "He's in total despot since she left and can't get out of bed.", why: "A despot is a tyrant, not a feeling.", fit: "despair"}
   ]
+},
+
+"Cabal": {
+  gap: [
+    "A ___ of senior ministers met in secret at a beach house to plot the prime minister's downfall.",
+    "It turned out that the whole committee was run by a ___ of four retirees who met in the sauna.",
+    "The conspiracy theorist believes a shadowy ___ controls the weather, the banks and his toaster.",
+    "Three of the directors formed a ___, swapped votes in private and forced the founder out.",
+    "Rumour has it that a ___ of former players decides who gets picked, over whisky in a locked room.",
+    "The palace tour ends in the cellar where a ___ of nobles planned to poison the king."
+  ],
+  right: [
+    "The book claims that a cabal of generals ran the country from behind the scenes.",
+    "Mum suspects the other bridge players are a cabal, because they always stop talking when she walks in.",
+    "The cabal was exposed when one plotter sent his email to the entire party."
+  ],
+  wrong: [
+    {s: "A friendly cabal of neighbours meets in the park every Sunday, and everyone's welcome.", why: "A cabal is a secret group with a hidden plan. An open invitation is the opposite.", fit: "group"},
+    {s: "There's a cabal of kids playing cricket in our street most evenings.", why: "A cabal plots in secret. Kids with a bat and a wheelie bin don't.", fit: "bunch"},
+    {s: "The surgeon leads a cabal of nurses on the children's ward.", why: "A cabal is a group of plotters. This is an ordinary, open workplace.", fit: "team"}
+  ]
+},
+
+"Dogwhistle": {
+  gap: [
+    "To most people \"family values\" sounded harmless, but it was a ___ that his hardline supporters understood at once.",
+    "Reporters asked whether the phrase \"real Australians\" was a ___ to voters who dislike migrants.",
+    "His tweet looked innocent enough, but the number in it was a ___ to extremists.",
+    "In our office, \"cultural fit\" had become a ___ for \"nobody over fifty\".",
+    "The club's talk of \"protecting our traditions\" was heard as a ___ to fans who didn't want women on the board.",
+    "The resort's promise of \"a certain kind of guest\" was a ___, and the people it meant to keep out got the message."
+  ],
+  right: [
+    "The senator denied that \"inner-city elites\" was a dogwhistle aimed at anti-Semites.",
+    "Once you know it's a dogwhistle, you hear the second meaning every time he says it.",
+    "The ad worked as a dogwhistle, sounding bland to most viewers and loud and clear to a few."
+  ],
+  wrong: [
+    {s: "The candidate shouted his racist slogan at every rally, a dogwhistle nobody could miss.", why: "A dogwhistle is a hidden message that most people don't notice. This was out in the open.", fit: "rallying cry"},
+    {s: "The leaked memo was the dogwhistle that brought the company down.", why: "A dogwhistle is a coded message. Exposing wrongdoing is a different whistle.", fit: "bombshell"},
+    {s: "He gave a dogwhistle as the model walked past and got a slap for it.", why: "In politics a dogwhistle is a coded signal, not a rude noise at someone attractive.", fit: "wolf whistle"}
+  ]
+},
+
+"Rapprochement": {
+  gap: [
+    "After 20 years without an embassy, the two countries are edging towards a ___.",
+    "My aunts hadn't spoken since the funeral, so their ___ over the pavlova was the highlight of Christmas.",
+    "The concert by the two orchestras, one from each side of the border, was a sign of ___.",
+    "Golf's rival tours announced a surprise ___, ending two years of lawsuits and insults.",
+    "It took a broken-down ferry and a shared blanket to bring about a ___ between the two feuding travellers.",
+    "Years of strikes ended in a slow ___ between the union and the airline, helped along by a joint cricket day."
+  ],
+  right: [
+    "Nixon's visit in 1972 began a rapprochement between America and China.",
+    "A tentative rapprochement with his father began with a postcard.",
+    "Hopes of rapprochement faded when the ambassador was sent home again."
+  ],
+  wrong: [
+    {s: "Her first rapprochement with the new neighbours was a wave over the fence.", why: "Rapprochement is making peace after a falling-out. These people have only just met.", fit: "encounter"},
+    {s: "The teacher's stern rapprochement made the boys hang their heads.", why: "Rapprochement is friendship restored, not a telling-off.", fit: "reproach"},
+    {s: "She wrote a cheque as rapprochement for the broken window.", why: "Rapprochement is a return to good relations, not paying for damage.", fit: "repayment"}
+  ]
+},
+
+"Dispensation": {
+  gap: [
+    "The bishop granted them a special ___ to marry during Lent.",
+    "She was given ___ to bring her dog to work, because he can sniff out a seizure.",
+    "Players need a ___ from the league to take hay fever tablets that are on the banned list.",
+    "During the heatwave the exam board gave the school a ___ to let students sit in singlets and thongs.",
+    "The embassy gave us a ___ to travel without the usual permit, since the office had flooded.",
+    "Farmers were given a temporary ___ to drive their tractors on the freeway during the fires."
+  ],
+  right: [
+    "Under a royal dispensation, the swans can't be moved.",
+    "He had a dispensation from his boss to leave early on Fridays for choir.",
+    "No dispensation will be given for late entries, so get your form in by noon."
+  ],
+  wrong: [
+    {s: "The long dispensation between the brothers ended up in court.", why: "A dispensation is special permission, not an argument.", fit: "disagreement"},
+    {s: "He was in a cheerful dispensation after his holiday.", why: "A dispensation is an official exemption, not someone's mood or nature.", fit: "disposition"},
+    {s: "Every driver over 17 has a dispensation to use the road.", why: "A dispensation excuses you from a rule that others must follow. This is the same for everybody.", fit: "right"}
+  ]
+},
+
+"Parochial": {
+  gap: [
+    "Local papers can be ___: a war starts overseas, and the front page is a lost goat.",
+    "My uncle is so ___ that he regards the next town as a foreign country.",
+    "The state's ___ football fans boo anyone who was born across the border.",
+    "For a company that sells worldwide, its thinking is oddly ___, and every decision is about the home office.",
+    "After a year in Mumbai, my old worries about parking on our street seemed ___.",
+    "The senator's ___ speech was all about one bridge in his own electorate, and never mentioned the country."
+  ],
+  right: [
+    "She found village life friendly but a little parochial.",
+    "It's a parochial view of history that leaves out everything beyond our own shores.",
+    "The arts festival wants to shake off its parochial image by inviting acts from 30 countries."
+  ],
+  wrong: [
+    {s: "He's out of prison and on parochial until next April.", why: "Parochial means narrow in outlook. It has nothing to do with early release.", fit: "parole"},
+    {s: "The peacekeepers stayed parochial and refused to favour either side.", why: "Parochial means caring only about your own patch, not being even-handed.", fit: "impartial"},
+    {s: "She's too parochial to leave her daughter with a babysitter.", why: "Parochial means limited in outlook, not overly worried about safety.", fit: "protective"}
+  ]
+},
+
+"Bastion": {
+  gap: [
+    "The old members' club was the last ___ of male privilege in the city until the vote on Tuesday.",
+    "In an age of streaming, the village's record shop is a ___ of vinyl.",
+    "The university sees itself as a ___ of free speech, though it has just banned a poet.",
+    "Their home ground is the last ___ of five-day cricket, and they won't hear of floodlights.",
+    "We climbed up to the stone ___ jutting out from the castle wall, where archers had once held off a siege.",
+    "Her kitchen is a ___ of good manners: no phones, no hats and no reaching."
+  ],
+  right: [
+    "The island is the last bastion of a language spoken by only 90 people.",
+    "The newspaper was long regarded as a bastion of serious reporting.",
+    "Once a bastion of the steel trade, the town now makes cheese."
+  ],
+  wrong: [
+    {s: "Wind and rain came in through the bastion in the tent.", why: "A bastion is a stronghold, which is no place for a gap.", fit: "hole"},
+    {s: "The dictator's regime was a bastion for dissidents, who were jailed by the thousand.", why: "A bastion defends something. This regime attacked it.", fit: "nightmare"},
+    {s: "He's the bastion of the joke, and everybody laughs at him.", why: "A bastion is a stronghold that protects something, not someone who gets laughed at.", fit: "butt"}
+  ]
+},
+
+"Panacea": {
+  gap: [
+    "Technology isn't a ___ for failing schools, whatever the tablet salesman tells you.",
+    "My grandmother believed that Vicks was a ___, good for colds, cuts, warts and sadness.",
+    "Exercise helps with a lot of things, but it's no ___, and you still need to see the doctor.",
+    "The minister warned that the new dam would not be a ___ for the region's water problems.",
+    "Our boss treats team-building days as a ___ for everything from low sales to broken chairs.",
+    "A new coach is no ___, and the club still has a leaky defence, no sponsor and a bad pitch."
+  ],
+  right: [
+    "Tourism was sold to the islanders as a panacea, but it brought problems of its own.",
+    "There's no panacea for homelessness, only a lot of slow, expensive work.",
+    "Cheap loans were seen as a panacea until people had to pay them back."
+  ],
+  wrong: [
+    {s: "The view from the top is a complete panacea, taking in the whole coast.", why: "A panacea is a cure for everything, not a wide view.", fit: "panorama"},
+    {s: "Antivenom is the panacea for a brown snake bite.", why: "A panacea is meant to fix everything. This treats one particular problem.", fit: "remedy"},
+    {s: "Stress is the panacea of most of my headaches.", why: "A panacea is a cure-all. Here it's what brings the trouble on.", fit: "cause"}
+  ]
+},
+
+"Importunity": {
+  gap: [
+    "Worn down by the ___ of the charity collectors, who rang twice a day, he finally gave them $50.",
+    "The beach sellers' ___ got so bad that we pretended to be asleep.",
+    "It was my daughter's sheer ___, forty requests before breakfast, that got us a rabbit.",
+    "The minister gave in to the ___ of the gun lobby, which had filled his office every day for a month.",
+    "The actor moved house to escape the ___ of fans who rang his bell at all hours.",
+    "Agents hounded the young swimmer with such ___ that her parents changed their phone number."
+  ],
+  right: [
+    "Journalists' importunity drove the grieving family to lock their gates.",
+    "He won her over by charm, not importunity, and only asked her out once.",
+    "The bank's importunity over the unpaid loan included calls to his mother."
+  ],
+  wrong: [
+    {s: "I'm grateful for the importunity to speak here today.", why: "Importunity is pestering someone with demands, not a chance to do something.", fit: "opportunity"},
+    {s: "The importunity of clean water can't be overstated.", why: "Importunity is persistent begging, not how much something matters.", fit: "importance"},
+    {s: "She apologised for her importunity in asking the time.", why: "Importunity is nagging again and again. One polite question isn't that.", fit: "boldness"}
+  ]
+},
+
+"Prepossessing": {
+  gap: [
+    "The cafe isn't much to look at, and the ___ owner, all smiles and dimples, is the main reason people go in.",
+    "With its peeling paint and smell of cabbage, the guesthouse wasn't exactly ___, but the beds were lovely.",
+    "He was a ___ young man with an easy smile, and my mother was planning the wedding by dessert.",
+    "From the outside the restaurant is far from ___, wedged between a tyre shop and a public toilet.",
+    "The new candidate is ___ and polished, but voters are still waiting to hear a policy.",
+    "The goalkeeper wasn't a ___ sight, with two missing teeth and a broken nose, but he was the best in the league."
+  ],
+  right: [
+    "She has a prepossessing manner that puts strangers at ease at once.",
+    "The puppy wasn't prepossessing, with one ear and a limp, but we took him home.",
+    "A clean shirt and a prepossessing smile will get you a long way at an interview."
+  ],
+  wrong: [
+    {s: "I had a prepossessing feeling that something awful was about to happen.", why: "Prepossessing means attractive on first meeting, not a sense of what's coming.", fit: "premonitory"},
+    {s: "He's so prepossessing that he won't let her see her own friends.", why: "Prepossessing means making a good impression, not being controlling.", fit: "possessive"},
+    {s: "The mountain of paperwork looked prepossessing, so I had a nap first.", why: "Prepossessing means appealing at first sight, not discouraging.", fit: "daunting"}
+  ]
+},
+
+"Proximate": {
+  gap: [
+    "Speed was the ___ cause of the crash, but the deeper problem was a road that should never have been built.",
+    "The ___ cause of his resignation was a rude email, though he'd been unhappy for years.",
+    "Investigators said the ___ reason for the blackout was a fallen branch, and the real one was 20 years of neglect.",
+    "My cousin is my most ___ relative, since she lives two doors down.",
+    "The ___ trigger for their break-up was a burnt lasagne, but nobody thinks it was about the lasagne.",
+    "An own goal was the ___ cause of the defeat, but the team had been falling apart since March."
+  ],
+  right: [
+    "The coroner named heart failure as the proximate cause of death.",
+    "We looked for the proximate source of the smell, and found it behind the fridge.",
+    "Her hotel was more proximate to the beach, but ours had a pool."
+  ],
+  wrong: [
+    {s: "The proximate cost is $500, give or take.", why: "Proximate means nearest, not roughly right.", fit: "approximate"},
+    {s: "We have to be proximate with our water until it rains.", why: "Proximate means closest, not careful about how much you use.", fit: "sparing"},
+    {s: "They've been proximate friends since kindy and tell each other everything.", why: "Proximate is a formal word for nearest in place or cause, not for friendship.", fit: "close"}
+  ]
+},
+
+"Sclerotic": {
+  gap: [
+    "The ministry is so ___ that changing a light bulb takes three forms and a committee.",
+    "Once full of ideas, the company had grown ___, run by men who still dictated letters.",
+    "The country's ___ courts take nine years to settle a dispute about a hedge.",
+    "The national airline is ___, stuck with rules and planes from the 1980s.",
+    "Critics say the governing body is ___ and hasn't changed a rule since leather helmets.",
+    "Our book club has gone a bit ___: same wine, same cheese, same six authors."
+  ],
+  right: [
+    "The party's sclerotic leadership had no answer to a 29-year-old with a phone.",
+    "Economists blame the slump on a sclerotic job market where nobody hires or leaves.",
+    "She was brought in to shake up a sclerotic bank."
+  ],
+  wrong: [
+    {s: "The start-up is so sclerotic that it reinvents itself every month.", why: "Sclerotic means hardened and unable to change, which is the opposite of this firm.", fit: "dynamic"},
+    {s: "He's sclerotic about the earnings report and doesn't believe a word.", why: "Sclerotic means rigid and slow to change, not full of doubt.", fit: "sceptical"},
+    {s: "The patient was sclerotic after the anaesthetic and spoke nonsense for an hour.", why: "Sclerotic means hardened. It doesn't describe someone who's dazed.", fit: "confused"}
+  ]
+},
+
+"Frenetic": {
+  gap: [
+    "The kitchen was ___ at eight o'clock, with six chefs shouting and a pan on fire.",
+    "After the ___ pace of Hong Kong, the silence of the island made my ears ring.",
+    "The last five minutes were ___, with three goals, two red cards and a dog on the pitch.",
+    "Trading was ___ after the announcement, as brokers yelled into two phones at once.",
+    "Mornings in our house are ___: lost shoes, burnt toast and somebody crying, usually me.",
+    "The DJ's set built to a ___ finish that had the whole tent jumping."
+  ],
+  right: [
+    "It was a frenetic week of packing, cleaning and saying goodbye.",
+    "The film's frenetic editing gave me a headache.",
+    "He led a frenetic life, with two jobs, three kids and a band."
+  ],
+  wrong: [
+    {s: "The library has a frenetic calm that helps me study.", why: "Frenetic means fast and wild, so it can't go with calm.", fit: "peaceful"},
+    {s: "Her frenetic research over 40 years led to a cure.", why: "Frenetic is a short, wild rush, not decades of patient work.", fit: "painstaking"},
+    {s: "The lake looked frenetic in the moonlight, without a ripple.", why: "Frenetic means rushed and wild. A still lake is the opposite.", fit: "serene"}
+  ]
+},
+
+"Emanate": {
+  gap: [
+    "Delicious smells ___ from the bakery at 5 am, which is torture when you live upstairs.",
+    "Strange groans seemed to ___ from the office printer, followed by a puff of smoke.",
+    "The rumours about the coach appear to ___ from someone inside the dressing room.",
+    "Most of the ideas in this family ___ from my sister and are then claimed by my father.",
+    "Soft chanting would ___ from the temple at dawn and drift across the rice fields.",
+    "Police believe the threats ___ from a single computer in Brisbane."
+  ],
+  right: [
+    "Warmth and calm seem to emanate from her as soon as she walks into the ward.",
+    "The orders emanate from head office, so there's no use shouting at us.",
+    "Waves of heat would emanate from the road by ten in the morning."
+  ],
+  wrong: [
+    {s: "The chapel hopes to emanate its roof with a grant from the council.", why: "To emanate is to come out from a source, not to repair.", fit: "renovate"},
+    {s: "I'll emanate the invoice to you this afternoon.", why: "Something emanates from a source by itself. You can't emanate a thing to someone.", fit: "send"},
+    {s: "The artist tried to emanate Monet by painting the same pond at dawn and dusk.", why: "To emanate is to spread out from a source, not to copy someone you admire.", fit: "emulate"}
+  ]
+},
+
+"Enfeebled": {
+  gap: [
+    "___ by months of illness, he needed both hands to lift a cup of tea.",
+    "The once-mighty union is now so ___ that it can't fill a room, let alone call a strike.",
+    "The rescued miners were ___ by hunger, and had to be carried to the ambulance.",
+    "An ___ government limped on for six months, losing vote after vote.",
+    "The side was ___ by injuries and had to field two teenagers and the kit man.",
+    "Our old dog was too ___ to manage the stairs, so we took turns carrying him."
+  ],
+  right: [
+    "The army, enfeebled by disease, surrendered without a fight.",
+    "Years of budget cuts have left the watchdog enfeebled.",
+    "She looked enfeebled after the fever, but her jokes were as sharp as ever."
+  ],
+  wrong: [
+    {s: "The bridge was enfeebled last year so that it could carry heavier trucks.", why: "Enfeebled means made weaker, and the bridge was made stronger.", fit: "reinforced"},
+    {s: "He's enfeebled by his sister's success and can't stop talking about it.", why: "Enfeebled means weakened, not annoyed by someone else's luck.", fit: "rankled"},
+    {s: "My phone is enfeebled, so I need to charge it.", why: "Enfeebled describes weakened people or organisations, not a battery that has run down.", fit: "flat"}
+  ]
+},
+
+"Hegemony": {
+  gap: [
+    "For a century the British navy's ___ over the seas went almost unchallenged.",
+    "The two giant supermarkets' ___ has left small grocers with nowhere to go.",
+    "The club's ten-year ___ ended last night, when a team of part-timers knocked it off the top.",
+    "Backpackers complain about the ___ of English, which lets them travel the world without learning a word.",
+    "In our house Nan's ___ over the TV remote is absolute.",
+    "Smaller nations formed an alliance to resist the ___ of their powerful neighbour."
+  ],
+  right: [
+    "The essay is about the cultural hegemony of Hollywood.",
+    "Rome's hegemony lasted for centuries and left roads from Scotland to Syria.",
+    "New tech firms are finally threatening the hegemony of the big banks."
+  ],
+  wrong: [
+    {s: "The two tribes live in perfect hegemony and share everything equally.", why: "Hegemony means one side dominating the others. This is peaceful balance.", fit: "harmony"},
+    {s: "He has complete hegemony over his temper these days.", why: "Hegemony is the dominance of one group or nation over others, not self-control.", fit: "mastery"},
+    {s: "She takes personal hegemony seriously and showers twice a day.", why: "Hegemony is dominance. It has nothing to do with keeping clean.", fit: "hygiene"}
+  ]
+},
+
+"Seditious": {
+  gap: [
+    "The printer was jailed for ___ pamphlets urging soldiers to turn on the king.",
+    "Under the colonial government, even singing the old anthem was treated as ___.",
+    "Three officers were charged with making ___ speeches calling for the overthrow of the president.",
+    "My manager treats any mention of the word \"union\" as ___, as if we were planning to storm the lift.",
+    "The travel ban was aimed at writers whose ___ books had stirred up trouble in the provinces.",
+    "In that household, suggesting that Dad's barbecue rules might be wrong was practically ___."
+  ],
+  right: [
+    "The play was banned as seditious because the villain looked a lot like the emperor.",
+    "He was found guilty of seditious libel for a cartoon of the king as a pear.",
+    "Police raided the cafe, looking for seditious posters."
+  ],
+  wrong: [
+    {s: "She has a seditious job at a desk and gets no exercise.", why: "Seditious means stirring up rebellion, not sitting still all day.", fit: "sedentary"},
+    {s: "He gave her a seditious smile across the bar and asked for her number.", why: "Seditious means encouraging revolt against authority, not charming someone romantically.", fit: "seductive"},
+    {s: "The nurse gave him something seditious to help him sleep.", why: "Seditious means inciting rebellion. It doesn't describe a calming drug.", fit: "sedative"}
+  ]
+},
+
+"Oligarchy": {
+  gap: [
+    "The country calls itself a democracy, but it's really an ___ run by six families.",
+    "When five men own all the newspapers and most of the senators, you've got an ___.",
+    "Ancient Sparta was an ___, with power held by a handful of elders.",
+    "The sport's governing body is an ___: eight old friends who've voted for each other since 1994.",
+    "The street committee has become an ___, and nothing happens unless the three founders agree.",
+    "Travelling through the capital, you can't miss the signs of ___: nine palaces, nine private jets and no buses."
+  ],
+  right: [
+    "After the revolution, one oligarchy simply replaced another.",
+    "Critics warned that letting billionaires fund elections was the road to oligarchy.",
+    "The law firm is an oligarchy of four partners who decide everything over lunch."
+  ],
+  wrong: [
+    {s: "Everyone in the co-op has one vote, so it's a true oligarchy.", why: "An oligarchy puts power in a few hands. Here it's shared by all.", fit: "democracy"},
+    {s: "The king ruled alone for 50 years in an absolute oligarchy.", why: "An oligarchy is rule by a small group, not by one person.", fit: "monarchy"},
+    {s: "The forum is an oligarchy where nobody's in charge and anything goes.", why: "An oligarchy has a few people firmly in charge, not no one.", fit: "anarchy"}
+  ]
+},
+
+"Internecine": {
+  gap: [
+    "The party tore itself apart in an ___ feud, and both factions lost their seats.",
+    "The family business collapsed after years of ___ warfare between the three brothers.",
+    "While the two marketing teams fought their ___ battle over the budget, a rival stole the client.",
+    "The club's ___ squabbles, with board against coach and coach against captain, sent it down a division.",
+    "Our tour group was so split by ___ bickering about the itinerary that two couples flew home early.",
+    "The band broke up after an ___ row that left neither the singer nor the drummer with the name."
+  ],
+  right: [
+    "Centuries of internecine conflict left the clans too weak to resist the invaders.",
+    "Internecine rivalry between departments costs the university millions.",
+    "The book describes the internecine struggles inside the royal family."
+  ],
+  wrong: [
+    {s: "The countries signed an internecine treaty to share the river.", why: "Internecine means destructive fighting within a group, not something between nations.", fit: "international"},
+    {s: "He has an internecine problem and can't eat gluten.", why: "Internecine is about conflict within a group, not your gut.", fit: "intestinal"},
+    {s: "The war against the foreign invader was internecine, and the army held the border for two years.", why: "An internecine war is fought within a group. This enemy came from outside.", fit: "defensive"}
+  ]
+},
+
+"Admonition": {
+  gap: [
+    "\"Don't swim after eating\" was my mother's constant ___, along with \"Wear a singlet\".",
+    "The referee let him off with a stern ___, but the next foul will mean a red card.",
+    "Despite the doctor's ___ to rest, he was back on the roof by Thursday.",
+    "The sign at the edge of the canyon carried a simple ___: \"Falling takes four seconds.\"",
+    "The judge's sharp ___ to the press followed a week of leaks from the jury room.",
+    "I got a gentle ___ from HR about the tone of my emails."
+  ],
+  right: [
+    "She ignored every admonition about the sun and came home the colour of a tomato.",
+    "Her last words were an admonition to look after each other.",
+    "The bank's email ended with an admonition never to share your password."
+  ],
+  wrong: [
+    {s: "The admonition to the zoo is $30, or $12 for children.", why: "An admonition is a warning or telling-off, not an entry fee.", fit: "admission"},
+    {s: "I gaze at my grandfather's photo with love and admonition.", why: "An admonition is a reprimand, not respect.", fit: "admiration"},
+    {s: "The criminal's admonition was 20 years in jail.", why: "An admonition is only a warning. This is a full punishment.", fit: "sentence"}
+  ]
+},
+
+"Sonorous": {
+  gap: [
+    "The priest's ___ voice rolled around the cathedral like distant thunder.",
+    "He has the ___ tones of a newsreader, and can make a shopping list sound like history.",
+    "A ___ bell rang out from the monastery, and we felt it in our ribs.",
+    "The coach's ___ \"Well played\" could be heard from the far side of the oval.",
+    "The chairman opened the meeting in his ___ baritone, and everybody sat up a little straighter.",
+    "Grandad's ___ snoring shook the caravan and scared off a possum."
+  ],
+  right: [
+    "The cello is at its most sonorous on the lowest strings.",
+    "The actor is best known for his sonorous narration of wildlife films.",
+    "\"Welcome aboard,\" came a sonorous voice from the cockpit."
+  ],
+  wrong: [
+    {s: "The mosquito's sonorous whine kept me awake all night.", why: "Sonorous means deep and rich. A mosquito is neither.", fit: "high-pitched"},
+    {s: "The medication makes me sonorous, so I can't drive.", why: "Sonorous describes a deep, full sound, not feeling sleepy.", fit: "drowsy"},
+    {s: "The lecturer's sonorous squeak was hard to hear past the front row.", why: "Sonorous means deep and resonant, not thin and faint.", fit: "feeble"}
+  ]
+},
+
+"Resplendent": {
+  gap: [
+    "The bride was ___ in her grandmother's silk gown and a crown of wattle.",
+    "The peacock strutted across the lawn, ___ in blue and gold.",
+    "Our captain led us out, ___ in a new white blazer with gold buttons.",
+    "The ballroom was ___, with a thousand candles and gold leaf on every wall.",
+    "The chief executive arrived at the Christmas party ___ in a red velvet suit and bells.",
+    "At sunset the Taj Mahal was ___, glowing pink, and a whole busload of tourists fell silent."
+  ],
+  right: [
+    "The king sat on his throne, resplendent in ermine and jewels.",
+    "The gardens are at their most resplendent in October, when the jacarandas are out.",
+    "She swept into court resplendent in scarlet robes."
+  ],
+  wrong: [
+    {s: "He was resplendent in old trackpants and a stained T-shirt.", why: "Resplendent means dazzling and splendid, not shabby.", fit: "scruffy"},
+    {s: "She was resplendent that the flight would leave on time.", why: "Resplendent means impressively beautiful, not hopeful.", fit: "confident"},
+    {s: "The soup was resplendent, and I went back for seconds.", why: "Resplendent is for things that dazzle the eye, not the taste buds.", fit: "delicious"}
+  ]
+},
+
+"Plethoric": {
+  gap: [
+    "The ___ report, all 900 pages of it, could have been an email.",
+    "My mother-in-law's ___ Christmas dinner had four roasts, nine salads and seven puddings for six people.",
+    "The novel groans under its ___ prose, with five adjectives to every noun.",
+    "Critics mocked the ___ opening ceremony, with its 3,000 drummers, 40 elephants and nine singers.",
+    "The agency's ___ staff included two people whose only job was to water the same plant.",
+    "With 14 cushions on the bed, the hotel room felt ___ rather than luxurious."
+  ],
+  right: [
+    "The museum's plethoric collection fills six floors, and most of it is never seen.",
+    "His plethoric praise made me wonder what he wanted.",
+    "The bill was sunk by plethoric amendments, more than 2,000 of them."
+  ],
+  wrong: [
+    {s: "Rice is plethoric in the region because of the drought, and people are going hungry.", why: "Plethoric means far too much. Here there isn't enough.", fit: "scarce"},
+    {s: "He gets plethoric when he talks about his late wife, so have tissues ready.", why: "Plethoric means overabundant. It isn't about being moved to tears.", fit: "emotional"},
+    {s: "One plethoric chip was left in the bowl.", why: "Plethoric describes a great excess. One chip is hardly that.", fit: "solitary"}
+  ]
+},
+
+"Florid": {
+  gap: [
+    "His ___ love letter compared her to the moon, two goddesses and a well-kept lawn.",
+    "The estate agent's ___ description turned a garden shed into \"a rustic retreat kissed by morning light\".",
+    "The palace ceiling is a riot of ___ plasterwork: cherubs, grapes, ribbons and more cherubs.",
+    "The sports writer's ___ style needs three paragraphs of Greek myth before he gives you the score.",
+    "I got a ___ thank-you email that used the word \"humbled\" four times and never said what for.",
+    "The senator's ___ speech soared through eagles, oceans and destiny, and forgot to mention the budget."
+  ],
+  right: [
+    "Her signature is a florid swirl that takes up half the page.",
+    "He writes in florid prose that was old-fashioned a century ago.",
+    "The invitation was printed in such florid script that nobody could read the address."
+  ],
+  wrong: [
+    {s: "We chose a florid wedding, with roses, lilies and daisies on each table.", why: "Florid means overly fancy in style. It isn't a word for lots of flowers.", fit: "floral"},
+    {s: "The room was florid, with white walls and a single chair.", why: "Florid means over-decorated, and this room is bare.", fit: "spartan"},
+    {s: "Keep your message florid, because she's only got ten seconds to read it.", why: "Florid writing is long and flowery. This calls for the opposite.", fit: "brief"}
+  ]
+},
+
+"Baroque": {
+  gap: [
+    "The church is gloriously ___, with gold angels tumbling out of every corner.",
+    "The tax rules are so ___ that the guide to them has its own guide.",
+    "Our IT department's ___ system for booking a room involves two passwords, a token and a prayer.",
+    "The thriller's ___ plot has triple agents, secret twins and a code hidden in a cake.",
+    "Nan's ___ dressing table, all curls and gilt and mirrors, wouldn't fit through the door.",
+    "The fraud was ___ in its complexity, using 90 companies in 14 countries."
+  ],
+  right: [
+    "His excuses grew more baroque each week, and the last one featured a kidnapped goat.",
+    "The pastry chef makes baroque wedding cakes with sugar lace and marzipan cherubs.",
+    "Bach is one of the great baroque composers."
+  ],
+  wrong: [
+    {s: "I'm completely baroque until payday, so can you shout me lunch?", why: "Baroque means highly elaborate, not out of money.", fit: "broke"},
+    {s: "The cabin is baroque, just four log walls and a bed.", why: "Baroque means richly decorated, which this cabin isn't.", fit: "basic"},
+    {s: "The design is baroque and modern, with clean white lines and no clutter.", why: "Baroque means ornate and elaborate. Clean lines are the opposite.", fit: "minimalist"}
+  ]
+},
+
+"Tawdry": {
+  gap: [
+    "The pier was lined with ___ souvenir shops selling plastic dolphins and glitter snow globes.",
+    "The ___ details of the minister's affair came out one sequinned photo at a time.",
+    "The awards night looked ___ up close, with painted cardboard columns and flat sparkling wine.",
+    "She wore a ___ tiara from the two-dollar shop and told everyone it was an heirloom.",
+    "The boxing match was a ___ spectacle, with two faded stars swinging at each other for the money.",
+    "What had looked like Parisian glamour turned out to be a ___ bar with fake chandeliers and sticky seats."
+  ],
+  right: [
+    "The tree was hung with tawdry tinsel that had gone bald in patches.",
+    "It was a tawdry little scandal about a motel, a credit card and a wig.",
+    "The casino's tawdry glamour is best seen after dark and from a distance."
+  ],
+  wrong: [
+    {s: "Two students were tawdry and missed the start of the exam.", why: "Tawdry means cheap and showy, not late.", fit: "tardy"},
+    {s: "He gave his wife a tawdry diamond worth $80,000.", why: "Tawdry means cheap-looking and worthless, so it doesn't suit a fine jewel.", fit: "magnificent"},
+    {s: "The leather was old and tawdry, a lovely shade of brown.", why: "Tawdry means cheap and gaudy, not a warm brown colour.", fit: "tawny"}
+  ]
 }
 
 };
